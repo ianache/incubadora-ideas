@@ -1,0 +1,10 @@
+result: READY
+checks:
+- Comparación C1-C15 con puntuaciones de juicio del autor
+- Diseño recomendado combinado no aprobado; selección humana pendiente
+- 'Decisiones pendientes: D5 ampliar (I2), IMEI vs App Set ID/IDFV (I3), flota 45
+  vs D6 (I4)'
+- C14 diferido; C13 fuera de alcance
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G4/gate-evidence.yaml
+recorded_at: '2026-12-06T13:40:45-05:00'

@@ -1,0 +1,6 @@
+actor: human:kb-owner
+evidence:
+  path: gates/G0/evidence/scope.md
+  sha256: f424d73717961764de4a871e107d8335399e76de9fdbb3e12f617b1d74bc282d
+at: '2026-12-05T10:23:52-05:00'
+actor_authenticated_by_script: false

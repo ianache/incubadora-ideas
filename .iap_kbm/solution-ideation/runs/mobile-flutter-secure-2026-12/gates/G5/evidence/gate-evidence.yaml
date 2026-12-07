@@ -1,0 +1,44 @@
+skill: innovation-experiment-designer
+gate: G5
+task: T05
+outcome: READY
+artifact: design/ideation/mobile-flutter-secure-2026-12/experiment-plan.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/experiment-plan.md
+  - design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+  - design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+  - raw_content/acta_de_entrevistas_de_descubrimiento_y_validaci_n.md
+  - raw_content/dictamen_legal_sobre_base_de_licitud_y_retenci_n_d5.md
+checklist:
+  contrato_entrada: cumplido (G4 aprobado por human:ilver)
+  fuentes_trazables: cumplido; hipótesis separadas de hechos; ningún resultado presentado
+  resultado_matriz_experimentos_riesgos_metricas_umbrales_aprendizaje: cumplido con límites (umbrales de H6, H9, H10 y E8 pendientes de decisión humana)
+  alternativas_trade_offs_riesgos: cumplido (riesgos residuales R1–R9 con mitigación)
+  okf_std_001: cumplido (validate.py OK)
+  outcome_tecnico: READY
+issues:
+  - id: I1
+    summary: Ningún experimento ejecutado. E1, E2, E4, E5 y E9 requieren autorización explícita del propietario antes de ejecutarse.
+    blocks_g6: false
+  - id: I2
+    summary: Decisión sobre ampliar D5 pendiente. Condiciona H11 y C15.
+    blocks_g6: false
+  - id: I3
+    summary: Reducción de IMEI a App Set ID / IDFV pendiente. Condiciona H7.
+    blocks_g6: false
+  - id: I4
+    summary: Flota de 45 unidades vs D6 pendiente. Condiciona la escala de E9.
+    blocks_g6: false
+  - id: I5
+    summary: Umbral de atestación (H6, E6) no fijado.
+    blocks_g6: false
+  - id: I6
+    summary: Umbrales de latencia y coste (H9, H10, E8, E9, E10) no fijados.
+    blocks_g6: false
+  - id: I7
+    summary: Revisión documental de términos de Google Maps para caché (E8a) pendiente.
+    blocks_g6: false
+reviewer: null
+gate_status: PENDING
+note: Outcome técnico READY. No implica aprobación ni autorización de ejecución de experimentos. La aprobación (approve-gate) es necesaria antes de T06.
+claims_verified: false

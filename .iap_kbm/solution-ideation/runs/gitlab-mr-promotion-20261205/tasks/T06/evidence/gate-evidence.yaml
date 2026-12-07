@@ -1,0 +1,33 @@
+skill: innovation-requirements-handoff
+gate: G6
+task: T06
+outcome: READY
+artifact: design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+evidence_paths:
+  - design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+  - design/ideation/gitlab-mr-promotion-20261205/experiment-plan.md
+  - design/ideation/gitlab-mr-promotion-20261205/solution-concepts.md
+  - design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+  - design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+  - design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+issues:
+  - Experimentos E1–E7 no ejecutados; S-A a S-G sin validar.
+  - approvers.yml y approval_gate.py no actualizados a las reglas confirmadas.
+  - Sin contenido real de la KB en el repositorio.
+  - Sin proyecto de pruebas CE 14.0.0.
+  - Aprobaciones de gate registradas como declaración no autenticada.
+  - Preguntas abiertas 1–5 para requirements engineering sin respuesta.
+reviewer: null
+gate_status: PENDING
+claims_verified: false
+accepted_assumptions:
+  decision: opción A (el owner acepta los puntos abiertos como supuestos declarados)
+  accepted_by: human:ilver
+  accepted_on: '2026-12-05'
+  items:
+    - Experimentos E1–E7 no ejecutados; S-A a S-G sin validar.
+    - approvers.yml y approval_gate.py se actualizarán antes de E3.
+    - Sin contenido real de la KB en el repositorio.
+    - Sin proyecto de pruebas CE 14.0.0; E1–E4 pendientes.
+    - Aprobaciones de gate registradas como declaración no autenticada.
+    - Preguntas abiertas 1–5 para requirements engineering sin respuesta; se tratan como supuestos.

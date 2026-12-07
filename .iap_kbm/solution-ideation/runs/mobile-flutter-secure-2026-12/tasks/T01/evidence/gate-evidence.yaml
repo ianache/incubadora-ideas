@@ -1,0 +1,17 @@
+skill: innovation-opportunity-scout
+gate: G1
+task: T01
+task_id: T01
+outcome: CONDITIONAL
+artifact: design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G0/scope.md
+issues:
+  - Sin señales externas de mercado; el alcance G0 limita las fuentes a la solicitud y a documentación pública OWASP.
+  - La edición OWASP "2026" no está verificada; la vigente en la fuente oficial es Mobile Top 10 2024.
+  - Nivel MASVS objetivo, jurisdicción y base legal para IP e identificadores no confirmados.
+  - Proveedor de nube no definido (afecta ISO 27017).
+reviewer: null
+gate_status: PENDING
+claims_verified: false

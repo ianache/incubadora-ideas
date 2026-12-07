@@ -1,0 +1,17 @@
+{
+  "skill": "problem-framing-researcher",
+  "gate": "G2",
+  "outcome": "CONDITIONAL",
+  "evidence_paths": [
+    ".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/problem-framing.md"
+  ],
+  "issues": [
+    "Muestra de tres transcripciones (N=3); una es formación, no reunión de grupo de interés; sin decisiones explícitas detectadas.",
+    "Gmail: solo metadatos de 25 hilos; sin asuntos ni cuerpos leídos. Volumen estimado ~9.900 hilos y alta exposición a terceros.",
+    "Base de tratamiento para datos de terceros (P3) no documentada.",
+    "Especificación OKF v0.3 leída parcialmente (truncada; secciones 12-13 solo en resumen).",
+    "Métricas base no medidas; se proponen para G5."
+  ],
+  "reviewer": null,
+  "approved": false
+}

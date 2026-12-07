@@ -1,0 +1,25 @@
+skill: problem-framing-researcher
+gate: G2
+task: T02
+outcome: READY
+artifact: design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+evidence_paths:
+  - design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G0/scope.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G1/gate-evidence.yaml
+issues:
+  - Baseline no medido (volumen de MR, errores de formato, tiempos de revisión).
+  - Umbrales de criterios de éxito pendientes de fijar por el owner.
+  - Grupos de aprobadores y kb/admins no confirmados; actores de aprobación son supuestos.
+  - Supuestos aceptados en G1 (versión GitLab, ámbito api, carpetas KB ausentes) siguen sin verificar.
+  - Sin fuentes externas; el problema se basa en declaraciones humanas y en el repositorio.
+reviewer: null
+gate_status: PENDING
+claims_verified: false
+accepted_assumptions:
+  decision: opción A (el owner acepta los dos puntos como supuestos declarados)
+  accepted_by: human:kb-owner
+  accepted_on: '2026-12-05'
+  items:
+    - Compatibilidad de workflow:rules, default: e interruptible (dentro de default:) en GitLab 14.0.0 no verificada; comprobar en la instancia antes de desplegar la plantilla.
+    - Mediana (p50) del tiempo de merge no medida; el criterio 7 se evaluará con la media (≈30 min) hasta disponer del dato.

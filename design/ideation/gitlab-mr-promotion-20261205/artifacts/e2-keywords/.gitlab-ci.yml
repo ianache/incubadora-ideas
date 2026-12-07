@@ -1,0 +1,21 @@
+# E2 — prueba de keywords en GitLab CE 14.0.0 (S-B).
+# Objetivo: comprobar que workflow:rules, default: con interruptible y el job
+# se aceptan y se aplican. No es el pipeline de gobierno: solo sirve para E2.
+
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+
+default:
+  interruptible: true
+
+stages:
+  - probe
+
+e2-probe:
+  stage: probe
+  script:
+    - echo "E2 probe ejecutado en $CI_COMMIT_REF_NAME ($CI_COMMIT_SHA)"
+    - sleep 120
+    - echo "E2 probe terminado"

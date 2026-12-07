@@ -1,0 +1,9 @@
+# Run data may contain material derived from third-party sources (Meet transcripts,
+# synced email). Excluded until a legal basis is documented (Q2 in the design doc).
+.iap_kbm/
+
+# Archived working copies duplicate the documents in docs/ and concepts_brief.md.
+_archived/
+
+# Graphify's own output.
+graphify-out/

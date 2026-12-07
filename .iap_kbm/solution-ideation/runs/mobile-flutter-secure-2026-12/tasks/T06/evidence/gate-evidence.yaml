@@ -1,0 +1,46 @@
+skill: innovation-requirements-handoff
+gate: G6
+task: T06
+outcome: CONDITIONAL
+artifact: design/ideation/mobile-flutter-secure-2026-12/requirements-handoff.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/requirements-handoff.md
+  - design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+  - design/ideation/mobile-flutter-secure-2026-12/experiment-plan.md
+  - design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+  - design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+  - raw_content/acta_de_entrevistas_de_descubrimiento_y_validaci_n.md
+  - raw_content/dictamen_legal_sobre_base_de_licitud_y_retenci_n_d5.md
+checklist:
+  contrato_entrada: cumplido con gaps declarados (selección de concepto y umbrales pendientes)
+  fuentes_trazables: cumplido; experimentos no ejecutados declarados
+  resultado_opportunity_brief_concepto_hipotesis_limites_evidencia_riesgos_contrato: cumplido salvo selección de concepto por humano
+  alternativas_trade_offs_riesgos: cumplido (C8–C15 con razón de inclusión, diferimiento o descarte)
+  okf_std_001: cumplido (validate.py OK)
+  outcome_tecnico: CONDITIONAL
+issues:
+  - id: I1
+    summary: Selección del concepto a transferir pendiente de decisión humana.
+    blocks_requirements: true
+  - id: I2
+    summary: Decisión sobre ampliar D5 (batería, señal, permisos, operador, GPS en turno). Afecta a C11 y C15.
+    blocks_requirements: true
+  - id: I3
+    summary: Reducción de IMEI a App Set ID / IDFV pendiente.
+    blocks_requirements: true
+  - id: I4
+    summary: Flota de 45 unidades vs D6 pendiente de confirmación.
+    blocks_requirements: false
+  - id: I5
+    summary: Cierre de jornada como requisito de captura sin decisión formal.
+    blocks_requirements: false
+  - id: I6
+    summary: Umbrales de atestación, latencia y coste no fijados; experimentos no ejecutados.
+    blocks_requirements: false
+  - id: I7
+    summary: Proveedor OIDC, términos de Maps para caché y responsabilidad compartida ISO 27017 pendientes.
+    blocks_requirements: false
+reviewer: null
+gate_status: PENDING
+note: Outcome técnico CONDITIONAL porque falta la selección humana de concepto. No implica aprobación. La aprobación (approve-gate) requiere resolver I1, I2 e I3 o aceptarlos explícitamente.
+claims_verified: false

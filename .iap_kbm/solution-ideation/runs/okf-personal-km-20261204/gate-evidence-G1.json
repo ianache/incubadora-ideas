@@ -1,0 +1,16 @@
+{
+  "skill": "innovation-opportunity-scout",
+  "gate": "G1",
+  "outcome": "CONDITIONAL",
+  "evidence_paths": [
+    ".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/opportunity-map.md"
+  ],
+  "issues": [
+    "Gmail no consultado: el conector requiere reautenticación (/mcp). Sin señales de correo.",
+    "Transcripciones de Meet: solo metadatos inventariados; contenido no leído pendiente de autorización para G2.",
+    "SPEC OKF v0.3 no leído directamente; reglas tomadas de resúmenes públicos.",
+    "No decidido si el espacio personal vive en ea-bundles-skeleton o en un repositorio separado."
+  ],
+  "reviewer": null,
+  "approved": false
+}

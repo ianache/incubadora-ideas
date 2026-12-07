@@ -1,0 +1,8 @@
+result: CONDITIONAL
+checks:
+- Selección de concepto pendiente de decisión humana
+- 'Decisiones pendientes que bloquean requisitos: I2 D5, I3 IMEI'
+- Experimentos H1–H12 no ejecutados
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G6/gate-evidence.yaml
+recorded_at: '2026-12-06T15:21:34-05:00'

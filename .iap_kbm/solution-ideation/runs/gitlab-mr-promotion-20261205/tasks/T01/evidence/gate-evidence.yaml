@@ -1,0 +1,17 @@
+skill: innovation-opportunity-scout
+gate: G1
+task: T01
+outcome: CONDITIONAL
+artifact: design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+evidence_paths:
+  - design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G0/scope.md
+issues:
+  - Sin señales externas (mercado, clientes); alcance G0 limitado a fuentes internas.
+  - Las cinco carpetas de la KB (business, requirements, architecture, testing, design) no existen en el repositorio; las reglas de aprobación no pueden probarse con contenido real.
+  - Versión GitLab 14.x.y y disponibilidad de funciones de CE no verificadas en la instancia.
+  - Grupos reales (kb/business, kb/requirements, kb/architecture, kb/testing, kb/design) y kb/admins no confirmados.
+  - Ámbito del token: tag-release requiere api; read_api no basta para ese job.
+reviewer: null
+gate_status: PENDING
+claims_verified: false

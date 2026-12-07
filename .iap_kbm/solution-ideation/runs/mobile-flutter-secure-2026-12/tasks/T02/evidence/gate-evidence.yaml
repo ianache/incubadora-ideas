@@ -1,0 +1,30 @@
+skill: problem-framing-researcher
+gate: G2
+task: T02
+outcome: CONDITIONAL
+artifact: design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+  - design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G1/gate-evidence.yaml
+checklist:
+  contrato_entrada: cumplido con gaps declarados (baseline no aplica por greenfield)
+  fuentes_trazables: cumplido; JTBD, pains y gains marcados como hipótesis
+  cobertura_problema_jtbd_actores_segmentos_pains_gains_proceso_baseline: parcial (proceso As-Is y baseline no aplican por greenfield; pains y JTBD no validados con usuarios)
+  alternativas_trade_offs_riesgos: parcial (alternativas de solución fuera del alcance de G2; riesgos documentados)
+  okf_std_001: cumplido (validate.py OK)
+  outcome_tecnico: CONDITIONAL
+issues:
+  - id: I1
+    summary: JTBD, pains y gains son hipótesis; falta validación con usuarios reales o datos.
+    blocks_g3: false
+  - id: I2
+    summary: Base legal para IP e ID de equipo pendiente de equipo jurídico.
+    blocks_g3: false
+  - id: I3
+    summary: Preguntas abiertas sobre detección de dispositivo comprometido y federación OCI-Google.
+    blocks_g3: false
+reviewer: null
+gate_status: PENDING
+note: Outcome técnico; no implica aprobación. La aprobación humana (approve-gate) es necesaria antes de T03.
+claims_verified: false

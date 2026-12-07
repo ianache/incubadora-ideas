@@ -1,0 +1,32 @@
+initiative_id: MOB-FLUTTER-SECURE
+scenario: greenfield
+selected_concept_id: null  # PENDIENTE: decisión humana en G4
+sol_path: design/ideation/mobile-flutter-secure-2026-12/requirements-handoff.md
+evidence_refs:
+  - design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  - design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+  - design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+  - design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+  - design/ideation/mobile-flutter-secure-2026-12/experiment-plan.md
+hypotheses: [H1, H2, H3, H4, H5, H6]
+experiment_results: []   # ninguno ejecutado
+open_questions:
+  - Edición OWASP a usar ("2026" no verificada)
+  - Nivel MASVS objetivo
+  - Jurisdicción y base legal para IP e identificadores de equipo
+  - Necesidad de modo offline y de tiempo real
+  - Proveedor de nube y responsabilidad compartida (ISO 27017)
+  - Umbral de falsos positivos de atestación
+constraints:
+  - Android e iOS con Flutter
+  - Google Maps Platform con API Key
+  - Firebase Cloud Messaging
+  - ISO/IEC 27001:2022, ISO/IEC 27017:2015, OWASP MASVS / Mobile Top 10 2024
+stakeholders: [usuario final, administrador, seguridad/cumplimiento, proveedor de Maps, proveedor de FCM]
+success_metrics: [E1-E6 sin fallos críticos, 0 unidades no autorizadas, 0 PII en payloads FCM]
+rejected_alternatives: [C-WebView-hibrida]
+human_decision:
+  status: PENDING
+  actor: null
+  at: null
+requested_next_skill: af-requirements-orchestrator

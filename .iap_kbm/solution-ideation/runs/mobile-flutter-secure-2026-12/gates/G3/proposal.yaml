@@ -1,0 +1,10 @@
+result: READY
+checks:
+- 15 conceptos en 10 ejes; incluye incremental, disruptivo y bajo costo
+- Ningún concepto validado; supuestos pendientes documentados
+- C10 incompatible con D9, solo contraste
+- C7, C11 y C15 dependen de ampliar D5 (decisión humana)
+- C14 requiere análisis de seguridad antes de G4
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G3/gate-evidence.yaml
+recorded_at: '2026-12-06T13:39:18-05:00'

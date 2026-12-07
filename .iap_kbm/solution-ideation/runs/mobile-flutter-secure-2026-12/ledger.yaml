@@ -1,0 +1,245 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: 5dd0118570a54c279eba8b3e09b3885f
+    evidence:
+    - path: tasks/T01/evidence/opportunity-map.md
+      sha256: ec7b542c5e72508a4f802d6ca5f5f9759b2b6bb35cdbd702b528819bdef2067a
+      source: design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+    - path: tasks/T01/evidence/gate-evidence.yaml
+      sha256: 8885871248e845bf30f33f639bcfdd7c6eee41a6bc14dbdb015274949694580c
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/tasks/T01/evidence/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T10:45:28-05:00'
+    first_started_at: '2026-12-05T21:49:55-05:00'
+    execution_count: 1
+    claude_session: 6800219d-023d-487b-a30e-e4f8d9cae15a
+  T02:
+    status: DONE
+    execution_id: 1016b16a691b41b68a5a35ac2a5d804e
+    evidence:
+    - path: tasks/T02/evidence/problem-framing.md
+      sha256: abc1a25ca097bfc4d5fc54b93a60615269a77ba8743747b930264df26d0eee4c
+      source: design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+    - path: tasks/T02/evidence/gate-evidence.yaml
+      sha256: ac3b7c67aa5051cf7e9e40d592afbd55b8bc4b7132239451081841af9f7870b7
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G2/gate-evidence.yaml
+    - path: tasks/T02/evidence/problem-framing.md
+      sha256: abc1a25ca097bfc4d5fc54b93a60615269a77ba8743747b930264df26d0eee4c
+      source: design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+    - path: tasks/T02/evidence/gate-evidence.yaml
+      sha256: ac3b7c67aa5051cf7e9e40d592afbd55b8bc4b7132239451081841af9f7870b7
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G2/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T12:11:49-05:00'
+    first_started_at: '2026-12-06T11:02:12-05:00'
+    execution_count: 1
+    claude_session: 6800219d-023d-487b-a30e-e4f8d9cae15a
+  T03:
+    status: DONE
+    execution_id: 5d377d58b33e438586cd04b4206a94f8
+    evidence:
+    - path: tasks/T03/evidence/concept-portfolio.md
+      sha256: 54897195056b381e9350ad3bb560ac4e3fd62f382f0caa467fac57b2c5e4b03c
+      source: design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+    - path: tasks/T03/evidence/gate-evidence.yaml
+      sha256: 85346cdf08af8b41d50380c54bc636128cbefc0a53bd4f63f4c3de8152aea094
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G3/gate-evidence.yaml
+    - path: tasks/T03/evidence/concept-portfolio.md
+      sha256: 54897195056b381e9350ad3bb560ac4e3fd62f382f0caa467fac57b2c5e4b03c
+      source: design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+    - path: tasks/T03/evidence/gate-evidence.yaml
+      sha256: 85346cdf08af8b41d50380c54bc636128cbefc0a53bd4f63f4c3de8152aea094
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G3/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T13:39:18-05:00'
+  T04:
+    status: DONE
+    execution_id: 03dfdb344d0e4d8b8dbd08d8ef22cc76
+    evidence:
+    - path: tasks/T04/evidence/solution-concepts.md
+      sha256: 4e34503125628b399d0fd674be45d2f353c319c9bd57a1cd27bce55a231e0834
+      source: design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+    - path: tasks/T04/evidence/gate-evidence.yaml
+      sha256: 639b1d6c874abd8d49b5936fe2c2071e1b3edc3ea06d45abe701658427843b13
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G4/gate-evidence.yaml
+    - path: tasks/T04/evidence/solution-concepts.md
+      sha256: 4e34503125628b399d0fd674be45d2f353c319c9bd57a1cd27bce55a231e0834
+      source: design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+    - path: tasks/T04/evidence/gate-evidence.yaml
+      sha256: 639b1d6c874abd8d49b5936fe2c2071e1b3edc3ea06d45abe701658427843b13
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G4/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T13:40:44-05:00'
+  T05:
+    status: DONE
+    execution_id: 1cf52c20d36846fa8c2800e2b03db8cc
+    evidence:
+    - path: tasks/T05/evidence/experiment-plan.md
+      sha256: efad2a4271d7e877a9cab9dfb8c1e0c856e5dd6b0bb130cee43be88c387e1fd9
+      source: design/ideation/mobile-flutter-secure-2026-12/experiment-plan.md
+    - path: tasks/T05/evidence/gate-evidence.yaml
+      sha256: 6ce0d9bf1f1bc1c4dd434770f67b3f5e2b4b7e15f8c90f86895f7d8eac5f86b4
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G5/gate-evidence.yaml
+    - path: tasks/T05/evidence/experiment-plan.md
+      sha256: efad2a4271d7e877a9cab9dfb8c1e0c856e5dd6b0bb130cee43be88c387e1fd9
+      source: design/ideation/mobile-flutter-secure-2026-12/experiment-plan.md
+    - path: tasks/T05/evidence/gate-evidence.yaml
+      sha256: 6ce0d9bf1f1bc1c4dd434770f67b3f5e2b4b7e15f8c90f86895f7d8eac5f86b4
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G5/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T14:52:09-05:00'
+  T06:
+    status: DONE
+    execution_id: 20241cabb404477e8d3b7890a0ec8573
+    evidence:
+    - path: tasks/T06/evidence/requirements-handoff.md
+      sha256: 30c6a7b77b6a740afa2cda99b438c39a930377f5fd3c00defbfbd26d01bbdc49
+      source: design/ideation/mobile-flutter-secure-2026-12/requirements-handoff.md
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: 45f501e5fdb1d92d16671be0268ff0a697ee4768b52b0603ea9ac56afe755d9d
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G6/gate-evidence.yaml
+    - path: tasks/T06/evidence/requirements-handoff.md
+      sha256: 30c6a7b77b6a740afa2cda99b438c39a930377f5fd3c00defbfbd26d01bbdc49
+      source: design/ideation/mobile-flutter-secure-2026-12/requirements-handoff.md
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: 45f501e5fdb1d92d16671be0268ff0a697ee4768b52b0603ea9ac56afe755d9d
+      source: .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G6/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T15:21:33-05:00'
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T21:49:55-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T10:43:37-05:00'
+  actor: human:ilver
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-06T10:45:28-05:00'
+  actor: human:ilver
+  reason: Aprobación humana de T01 solicitada por el usuario
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-06T11:02:12-05:00'
+  actor: process:run-core
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: FAILED
+  at: '2026-12-06T11:22:51-05:00'
+  actor: human:ilver
+  reason: Cancelada a petición del usuario; se reinicia T02
+- task: T02
+  from: FAILED
+  to: IN_PROGRESS
+  at: '2026-12-06T11:22:51-05:00'
+  actor: human:ilver
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: FAILED
+  at: '2026-12-06T12:00:53-05:00'
+  actor: human:ilver
+  reason: Reinicio de T02 tras aprobación de G1 con alcance actualizado (D1-D9)
+- task: T02
+  from: FAILED
+  to: IN_PROGRESS
+  at: '2026-12-06T12:00:54-05:00'
+  actor: human:ilver
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T12:11:48-05:00'
+  actor: human:ilver
+  reason: Revisión tras completar entregable
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-06T12:11:49-05:00'
+  actor: human:ilver
+  reason: Entregable problem-framing.md v0.2.0 completado con alcance D1-D9; validate.py
+    OK; outcome técnico CONDITIONAL
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-06T13:38:03-05:00'
+  actor: human:ilver
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T13:39:17-05:00'
+  actor: human:ilver
+  reason: Revisión tras completar portafolio
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-06T13:39:18-05:00'
+  actor: human:ilver
+  reason: Portafolio C1-C15 v0.2.0 con restricciones G1/G2 y entrevistas
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-06T13:39:59-05:00'
+  actor: human:ilver
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T13:40:44-05:00'
+  actor: human:ilver
+  reason: Revisión tras completar solution-concepts
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-06T13:40:44-05:00'
+  actor: human:ilver
+  reason: Conceptos C1-C15 comparados y diseño combinado v0.2.0
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-06T14:51:30-05:00'
+  actor: human:ilver
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T14:52:09-05:00'
+  actor: human:ilver
+  reason: Revisión tras completar plan de experimentos
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-06T14:52:09-05:00'
+  actor: human:ilver
+  reason: Plan de experimentos H1-H12, E1-E10 y riesgos R1-R9 v0.2.0; ningún experimento
+    ejecutado
+- task: T06
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-06T15:20:59-05:00'
+  actor: human:ilver
+  reason: null
+- task: T06
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T15:21:33-05:00'
+  actor: human:ilver
+  reason: Revisión tras completar handoff
+- task: T06
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-06T15:21:33-05:00'
+  actor: human:ilver
+  reason: Handoff v0.2.0 con decisiones G0-G5; selección de concepto pendiente

@@ -1,0 +1,300 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: 99b1dc6a3ffa4f1d9d7bb7c4fbcda280
+    evidence:
+    - path: tasks/T01/evidence/opportunity-map.md
+      sha256: f3d2ab16e001f024c3546376bf0ead9a51a005c365576c9a142e30366514d802
+      source: design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+    - path: tasks/T01/evidence/gate-evidence.yaml
+      sha256: 211ed5fb62c84811050e6a8d938ae1d5be7193f79feb5ebd77f9abe7cf904367
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G1/gate-evidence.yaml
+    - path: tasks/T01/evidence/opportunity-map.md
+      sha256: f3d2ab16e001f024c3546376bf0ead9a51a005c365576c9a142e30366514d802
+      source: design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+    - path: tasks/T01/evidence/gate-evidence.yaml
+      sha256: 211ed5fb62c84811050e6a8d938ae1d5be7193f79feb5ebd77f9abe7cf904367
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G1/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-05T10:34:38-05:00'
+  T02:
+    status: DONE
+    execution_id: 7519754418654f0d92c1a57b1e91bcd7
+    evidence:
+    - path: tasks/T02/evidence/problem-framing.md
+      sha256: e64c72c739f9e734c9b554e6428b1312c74911309a7de58a1a41054e2caa075c
+      source: design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+    - path: tasks/T02/evidence/gate-evidence.yaml
+      sha256: 7b5f8292eaafab26b2cea3ebdf80fccceaf03b7b72503610ad0c1bb1bfbd0421
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G2/gate-evidence.yaml
+    - path: tasks/T02/evidence/problem-framing.md
+      sha256: e64c72c739f9e734c9b554e6428b1312c74911309a7de58a1a41054e2caa075c
+      source: design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+    - path: tasks/T02/evidence/gate-evidence.yaml
+      sha256: 7b5f8292eaafab26b2cea3ebdf80fccceaf03b7b72503610ad0c1bb1bfbd0421
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G2/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-05T11:03:23-05:00'
+  T03:
+    status: DONE
+    execution_id: d49a3dfd5dae4a2a904327540836fb87
+    evidence:
+    - path: tasks/T03/evidence/concept-portfolio-2.md
+      sha256: 68220b922100df9cbac3b203b86576f3beb4724684439d512027ae286525d47f
+      source: design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+    - path: tasks/T03/evidence/gate-evidence.yaml
+      sha256: e2dd92c678063df5855d17254257aa32f625de2da5bf3fc9a24f77fb057bd7c4
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T03/evidence/gate-evidence.yaml
+    - path: tasks/T03/evidence/concept-portfolio-2.md
+      sha256: 68220b922100df9cbac3b203b86576f3beb4724684439d512027ae286525d47f
+      source: design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+    - path: tasks/T03/evidence/gate-evidence.yaml
+      sha256: e2dd92c678063df5855d17254257aa32f625de2da5bf3fc9a24f77fb057bd7c4
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T03/evidence/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-05T13:29:02-05:00'
+    previous_evidence:
+    - path: tasks/T03/evidence/concept-portfolio.md
+      sha256: bb061267c1863b0a63a92c76721d2f82df65738ffc030dda44dc77449a64c173
+      source: design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+    - path: tasks/T03/evidence/concept-portfolio.md
+      sha256: bb061267c1863b0a63a92c76721d2f82df65738ffc030dda44dc77449a64c173
+      source: design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+  T04:
+    status: DONE
+    execution_id: 4c6d039dbe7544c3873111aff1a35ad7
+    evidence:
+    - path: tasks/T04/evidence/solution-concepts.md
+      sha256: 133e416fe1069cc17064ec084e5b5b426ad23ca12106e237aaeaa07c6e56ba6b
+      source: design/ideation/gitlab-mr-promotion-20261205/solution-concepts.md
+    - path: tasks/T04/evidence/gate-evidence.yaml
+      sha256: 760c979694124c8b5200a8e6257137ac00cecff0358b6b7cba527ba27d696a91
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T04/evidence/gate-evidence.yaml
+    - path: tasks/T04/evidence/solution-concepts.md
+      sha256: 133e416fe1069cc17064ec084e5b5b426ad23ca12106e237aaeaa07c6e56ba6b
+      source: design/ideation/gitlab-mr-promotion-20261205/solution-concepts.md
+    - path: tasks/T04/evidence/gate-evidence.yaml
+      sha256: 760c979694124c8b5200a8e6257137ac00cecff0358b6b7cba527ba27d696a91
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T04/evidence/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-05T14:09:44-05:00'
+  T05:
+    status: DONE
+    execution_id: 9ea101251e004c94a95d598670f0ccc5
+    evidence:
+    - path: tasks/T05/evidence/experiment-plan.md
+      sha256: f597c80989f5c81394bd16af462fbef3cadcfca88ba74f753821cf9f22bb9a48
+      source: design/ideation/gitlab-mr-promotion-20261205/experiment-plan.md
+    - path: tasks/T05/evidence/gate-evidence.yaml
+      sha256: c4801a55c70cfd6cadd71897797b85ed88970e4aec8754dcb948491d2db7ab13
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T05/evidence/gate-evidence.yaml
+    - path: tasks/T05/evidence/experiment-plan.md
+      sha256: f597c80989f5c81394bd16af462fbef3cadcfca88ba74f753821cf9f22bb9a48
+      source: design/ideation/gitlab-mr-promotion-20261205/experiment-plan.md
+    - path: tasks/T05/evidence/gate-evidence.yaml
+      sha256: c4801a55c70cfd6cadd71897797b85ed88970e4aec8754dcb948491d2db7ab13
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T05/evidence/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-05T15:31:21-05:00'
+  T06:
+    status: DONE
+    execution_id: eb402879eaac4d6c9ded451054252db5
+    evidence:
+    - path: tasks/T06/evidence/requirements-handoff-2.md
+      sha256: ffb6ea9196db1b4f9f3feaa218278090afab49765401d7dd2f27f0ca4cb37652
+      source: design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: a40880fb154ae8bc54a5193806b36712c7672384be19dc2230ddb11623185d11
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T06/evidence/gate-evidence.yaml
+    - path: tasks/T06/evidence/requirements-handoff-2.md
+      sha256: ffb6ea9196db1b4f9f3feaa218278090afab49765401d7dd2f27f0ca4cb37652
+      source: design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: a40880fb154ae8bc54a5193806b36712c7672384be19dc2230ddb11623185d11
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T06/evidence/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-05T16:09:39-05:00'
+    claude_session: 6607f554-32f3-4710-8237-2b67adc12304
+    previous_evidence:
+    - path: tasks/T06/evidence/requirements-handoff.md
+      sha256: 475304d0a380d27bb2cc8278ac3c66b1c101f794dfe433b5333eed2d08d510a7
+      source: design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: 19bd6212576d462c478ddad8764b0e5475ede323e6cb126fd05325d21d170a4c
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T06/evidence/gate-evidence.yaml
+    - path: tasks/T06/evidence/requirements-handoff.md
+      sha256: 475304d0a380d27bb2cc8278ac3c66b1c101f794dfe433b5333eed2d08d510a7
+      source: design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: 19bd6212576d462c478ddad8764b0e5475ede323e6cb126fd05325d21d170a4c
+      source: .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T06/evidence/gate-evidence.yaml
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T10:33:28-05:00'
+  actor: process:solution-ideation-orchestrator
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T10:34:38-05:00'
+  actor: process:solution-ideation-orchestrator
+  reason: 'Revisión de contrato G1: salida opportunity-map.md y gate-evidence.yaml'
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T10:34:38-05:00'
+  actor: process:solution-ideation-orchestrator
+  reason: null
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T11:02:28-05:00'
+  actor: human:kb-owner
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T11:03:23-05:00'
+  actor: process:solution-ideation
+  reason: null
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T11:03:23-05:00'
+  actor: process:solution-ideation
+  reason: null
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T12:58:09-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T13:25:08-05:00'
+  actor: human:ilver
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T13:25:29-05:00'
+  actor: human:ilver
+  reason: null
+- task: T03
+  from: DONE
+  to: PENDING
+  at: '2026-12-05T13:27:04-05:00'
+  actor: human:ilver
+  reason: Relanzar T03 por petición del owner
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T13:27:04-05:00'
+  actor: human:ilver
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T13:29:02-05:00'
+  actor: human:ilver
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T13:29:02-05:00'
+  actor: human:ilver
+  reason: null
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T13:29:56-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T14:09:44-05:00'
+  actor: human:ilver
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T14:09:44-05:00'
+  actor: human:ilver
+  reason: null
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T14:43:13-05:00'
+  actor: process:run-core
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: BLOCKED
+  at: '2026-12-05T15:16:05-05:00'
+  actor: human:ilver
+  reason: reiniciar
+- task: T05
+  from: BLOCKED
+  to: IN_PROGRESS
+  at: '2026-12-05T15:28:43-05:00'
+  actor: human:ilver
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T15:31:20-05:00'
+  actor: human:ilver
+  reason: null
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T15:31:21-05:00'
+  actor: human:ilver
+  reason: null
+- task: T06
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T15:40:02-05:00'
+  actor: process:run-core
+  reason: null
+- task: T06
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T16:02:33-05:00'
+  actor: human:ilver
+  reason: null
+- task: T06
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T16:02:33-05:00'
+  actor: human:ilver
+  reason: null
+- task: T06
+  from: DONE
+  to: PENDING
+  at: '2026-12-05T16:04:20-05:00'
+  actor: human:ilver
+  reason: Volver a ejecutar T06 por petición del owner
+- task: T06
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-05T16:04:21-05:00'
+  actor: human:ilver
+  reason: null
+- task: T06
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-05T16:09:38-05:00'
+  actor: human:ilver
+  reason: null
+- task: T06
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-05T16:09:39-05:00'
+  actor: human:ilver
+  reason: null

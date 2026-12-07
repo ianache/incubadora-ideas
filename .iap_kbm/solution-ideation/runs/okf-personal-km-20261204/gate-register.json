@@ -1,0 +1,28 @@
+{
+  "run_id": "okf-personal-km-20261204",
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "iniciativa y alcance",
+      "skill": "solution-ideation-orchestrator",
+      "outcome": "CONDITIONAL",
+      "evidence_paths": [
+        ".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/execution-plan.json",
+        ".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/hypotheses.json"
+      ],
+      "issues": [
+        "Autorización explícita pendiente: confirmar que se puede leer correo sincronizado y transcripciones de Meet para investigar.",
+        "Datos de terceros (grupos de interés): definir minimización, exclusión de contenido sensible y consentimiento antes de ingerir.",
+        "Google OKF v0.3 no verificado contra el SPEC canónico; okf_version y license del repositorio son marcadores."
+      ],
+      "reviewer": "usuario (confirmación en sesión, 2026-12-05; declarada, no autenticada)",
+      "approved": true
+    },
+    { "gate": "G1", "name": "oportunidades", "skill": "innovation-opportunity-scout", "outcome": "CONDITIONAL", "evidence_paths": [".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/gate-evidence-G1.json", ".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/opportunity-map.md"], "issues": ["SPEC OKF v0.3 no leído directamente (verificación pendiente)", "Gmail no consultado aún en G1; disponible tras reconexión"], "reviewer": "usuario (aprobación en sesión, 2026-12-05; declarada, no autenticada)", "approved": true },
+    { "gate": "G2", "name": "problem framing", "skill": "problem-framing-researcher", "outcome": "CONDITIONAL", "evidence_paths": [".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/gate-evidence-G2.json", ".iap_kbm/solution-ideation/runs/okf-personal-km-20261204/problem-framing.md"], "issues": ["Muestra N=1 de transcripción", "Gmail no leído en G2", "Base de tratamiento de terceros no documentada", "SPEC v0.3 leído parcialmente"], "reviewer": null, "approved": false },
+    { "gate": "G3", "name": "diversidad creativa", "skill": "creative-concept-explorer", "outcome": "PENDING", "evidence_paths": [], "issues": [], "reviewer": null, "approved": false },
+    { "gate": "G4", "name": "conceptos y alternativas", "skill": "solution-concept-architect", "outcome": "PENDING", "evidence_paths": [], "issues": [], "reviewer": null, "approved": false },
+    { "gate": "G5", "name": "experimentos y riesgos", "skill": "innovation-experiment-designer", "outcome": "PENDING", "evidence_paths": [], "issues": [], "reviewer": null, "approved": false },
+    { "gate": "G6", "name": "handoff aceptable", "skill": "innovation-requirements-handoff", "outcome": "PENDING", "evidence_paths": [], "issues": [], "reviewer": null, "approved": false }
+  ]
+}

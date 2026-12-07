@@ -1,0 +1,7 @@
+result: CONDITIONAL
+checks:
+- contrato de entrada satisfecho
+- fuentes trazables; hipótesis separadas de hechos
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T01/evidence/gate-evidence.yaml
+recorded_at: '2026-12-06T21:59:49-05:00'

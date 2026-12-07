@@ -1,0 +1,6 @@
+result: READY
+checks:
+- g0-objetivo-limites-fuentes-y-preguntas-respondidas
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G0/scope.md
+recorded_at: '2026-12-05T10:23:52-05:00'

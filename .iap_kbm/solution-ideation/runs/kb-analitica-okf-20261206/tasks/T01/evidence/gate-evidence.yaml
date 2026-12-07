@@ -1,0 +1,12 @@
+skill: innovation-opportunity-scout
+gate: G1
+outcome: CONDITIONAL
+evidence_paths:
+  - design/ideation/kb-analitica-okf-20261206/opportunity-map.md
+issues:
+  - "Sin validación con usuarios ni datos: oportunidades O1-O5 son hipótesis."
+  - "Métricas Scrum tomadas de conocimiento general, no verificadas en esta sesión."
+  - "SPEC OKF v0.3 leído por subagente de fetch; no verificado de forma independiente."
+  - "Sin fuentes de datos reales (fuera de alcance según G0)."
+reviewer: null
+gate_status: PENDING

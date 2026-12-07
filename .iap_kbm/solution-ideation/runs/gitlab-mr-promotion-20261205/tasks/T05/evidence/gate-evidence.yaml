@@ -1,0 +1,27 @@
+skill: innovation-experiment-designer
+gate: G5
+task: T05
+outcome: READY
+artifact: design/ideation/gitlab-mr-promotion-20261205/experiment-plan.md
+evidence_paths:
+  - design/ideation/gitlab-mr-promotion-20261205/experiment-plan.md
+  - design/ideation/gitlab-mr-promotion-20261205/solution-concepts.md
+  - design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+  - design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+issues:
+  - Todos los experimentos (E1–E7) no ejecutados; ningún resultado validado.
+  - Requiere un proyecto de pruebas CE 14.0.0 para E1–E4; sin él el plan no es ejecutable.
+  - E5 y E7 usan datos sintéticos: no hay contenido real de la KB en el repositorio.
+  - La instancia de prueba puede no reflejar la configuración de producción.
+reviewer: null
+gate_status: PENDING
+claims_verified: false
+accepted_assumptions:
+  decision: opción A (el owner acepta las incertidumbres como supuestos declarados)
+  accepted_by: human:ilver
+  accepted_on: '2026-12-05'
+  items:
+    - Experimentos E1–E7 no ejecutados; se ejecutarán antes del despliegue de la plantilla.
+    - E1–E4 requieren un proyecto de pruebas CE 14.0.0, aún no creado.
+    - E5 y E7 con datos sintéticos; no hay contenido real de la KB.
+    - La instancia de prueba puede no reflejar la configuración de producción.

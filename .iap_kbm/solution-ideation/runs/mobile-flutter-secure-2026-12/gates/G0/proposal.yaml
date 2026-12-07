@@ -1,0 +1,6 @@
+result: READY
+checks:
+- g0-alcance-autorizacion-y-limites-eticos
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G0/scope.md
+recorded_at: '2026-12-05T21:48:17-05:00'

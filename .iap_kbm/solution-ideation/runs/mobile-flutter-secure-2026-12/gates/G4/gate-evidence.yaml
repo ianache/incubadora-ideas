@@ -1,0 +1,41 @@
+skill: solution-concept-architect
+gate: G4
+task: T04
+outcome: READY
+artifact: design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/solution-concepts.md
+  - design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+  - design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+  - raw_content/acta_de_entrevistas_de_descubrimiento_y_validaci_n.md
+  - raw_content/dictamen_legal_sobre_base_de_licitud_y_retenci_n_d5.md
+checklist:
+  contrato_entrada: cumplido (G3 aprobado por human:ilver)
+  fuentes_trazables: cumplido; puntuaciones declaradas como juicio del autor, no mediciones
+  resultado_concept_cards_storyboards_blueprint_capacidades_opciones: cumplido con límites (3 escenarios de uso, mapa de capacidades, diseño combinado; sin service blueprint detallado)
+  alternativas_trade_offs_riesgos: cumplido (C10, C13 y C14 descartados o diferidos con razón; riesgos y límites documentados)
+  okf_std_001: cumplido (validate.py OK)
+  outcome_tecnico: READY
+issues:
+  - id: I1
+    summary: Puntuaciones de juicio del autor; costes de Google Maps, latencia de FCM y cómputo de C12 no medidos.
+    blocks_g5: false
+  - id: I2
+    summary: Decisión sobre ampliar D5 (I3 de G2) pendiente. Condiciona C7, C11 y C15 y la captura de batería, señal, permisos y GPS en turno.
+    blocks_g5: false
+  - id: I3
+    summary: Reducción de IMEI a App Set ID / IDFV pendiente de decisión humana (I6).
+    blocks_g5: false
+  - id: I4
+    summary: Confirmar si la flota de 45 unidades cambia D6 (I5 de G2).
+    blocks_g5: false
+  - id: I5
+    summary: C14 diferido; requiere análisis de seguridad y privacidad antes de considerarse.
+    blocks_g5: false
+  - id: I6
+    summary: Términos de Google Maps Platform para caché de mapas (C6) no verificados.
+    blocks_g5: false
+reviewer: null
+gate_status: PENDING
+note: Outcome técnico READY. No implica aprobación ni selección de conceptos. La aprobación (approve-gate) es necesaria antes de T05.
+claims_verified: false

@@ -1,0 +1,6 @@
+actor: human:kb-owner
+evidence:
+  path: gates/G1/evidence/gate-evidence.yaml
+  sha256: 9323f0cdce86c8cc9c7f3afbc5d8039245bfc15f413dd83075cfc3347ace46b7
+at: '2026-12-05T10:51:48-05:00'
+actor_authenticated_by_script: false

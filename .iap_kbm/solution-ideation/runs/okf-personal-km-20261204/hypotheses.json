@@ -1,0 +1,34 @@
+{
+  "run_id": "okf-personal-km-20261204",
+  "note": "Hipótesis sin validar. Ninguna tiene evidencia; el estado 'untested' no es aprobación.",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Un bundle OKF v0.3 con index.md y conceptos de tipos estándar basta para organizar el conocimiento personal sin extensiones x-*.",
+      "falsification": "Si al clasificar una muestra de correos o reuniones más del 30% de los elementos no encaja en los tipos existentes, la hipótesis es falsa.",
+      "depends_on": ["verificación de Google OKF v0.3"],
+      "status": "untested"
+    },
+    {
+      "id": "H2",
+      "statement": "Extraer decisiones, acuerdos y acciones de hilos de correo produce conceptos que el propietario acepta sin reescritura mayor.",
+      "falsification": "Si en una muestra revisada a mano menos del 60% de los conceptos propuestos se aceptan tal cual, la hipótesis es falsa.",
+      "depends_on": ["G0 aprobado", "muestra de correo autorizada"],
+      "status": "untested"
+    },
+    {
+      "id": "H3",
+      "statement": "Las transcripciones de Meet aportan más decisiones verificables que el correo para los grupos de interés.",
+      "falsification": "Si el número de decisiones verificables por hora de reunión no supera al de hilos de correo equivalentes, la hipótesis es falsa.",
+      "depends_on": ["disponibilidad de transcripciones de Meet"],
+      "status": "untested"
+    },
+    {
+      "id": "H4",
+      "statement": "Los participantes de los grupos de interés aceptan que sus mensajes se procesen en un espacio personal si se aplica minimización y exclusión de contenido sensible.",
+      "falsification": "Si el propietario no puede documentar una base de tratamiento o consentimiento para una fuente, esa fuente queda excluida y la hipótesis se reformula.",
+      "depends_on": ["revisión humana de G0"],
+      "status": "untested"
+    }
+  ]
+}

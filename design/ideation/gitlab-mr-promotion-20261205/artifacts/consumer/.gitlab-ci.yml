@@ -1,0 +1,11 @@
+# .gitlab-ci.yml del proyecto KB (consumidor). Toda la lógica de gobierno vive en la plantilla central.
+# Cambiar la plantilla requiere un nuevo tag en el repositorio de plantillas y actualizar `ref` aquí.
+include:
+  - project: "kb/ci-templates"
+    ref: "v1.0.0"
+    file: "kb-promotion.gitlab-ci.yml"
+
+# Solo parámetros propios de este proyecto. KB_TEMPLATES_REF debe coincidir con el ref del include.
+variables:
+  KB_ROOTS: "business requirements architecture testing design"
+  KB_TEMPLATES_REF: "v1.0.0"

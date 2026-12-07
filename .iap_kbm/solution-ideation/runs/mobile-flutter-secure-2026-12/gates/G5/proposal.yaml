@@ -1,0 +1,9 @@
+result: READY
+checks:
+- Plan de experimentos diseñado; ningún experimento ejecutado
+- E1, E2, E4, E5, E9 requieren autorización del propietario antes de ejecutar
+- 'Decisiones pendientes: I2 D5, I3 IMEI, I4 flota 45, I5 y I6 umbrales, I7 términos
+  de Maps'
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G5/gate-evidence.yaml
+recorded_at: '2026-12-06T14:52:10-05:00'

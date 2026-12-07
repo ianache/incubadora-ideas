@@ -1,0 +1,15 @@
+{
+  "run_id": "okf-personal-km-20261204",
+  "note": "Ideas semilla sin validar. No son conceptos seleccionados ni cuentan para G3 hasta que se desarrollen en creative-concept-explorer.",
+  "ideas": [
+    { "id": "I1", "axis": "captura", "title": "Ingesta manual por etiqueta de Gmail (p. ej. 'okf') que solo procesa hilos marcados", "status": "seed" },
+    { "id": "I2", "axis": "captura", "title": "Resumen semanal de transcripciones de Meet por grupo de interés", "status": "seed" },
+    { "id": "I3", "axis": "estructura", "title": "Un bundle OKF por grupo de interés, con index.md que enlaza a conceptos de personas, temas y decisiones", "status": "seed" },
+    { "id": "I4", "axis": "estructura", "title": "Un bundle OKF por tema transversal (proyectos, personas, decisiones) con enlaces a las fuentes", "status": "seed" },
+    { "id": "I5", "axis": "revisión", "title": "Cola de revisión humana: ningún concepto se publica sin aceptación explícita", "status": "seed" },
+    { "id": "I6", "axis": "revisión", "title": "Clasificación de confianza por concepto (confirmado, inferido, dudoso) con enlace a la fuente", "status": "seed" },
+    { "id": "I7", "axis": "recuperación", "title": "Consulta en lenguaje natural sobre el bundle con respuesta citando conceptos y fuentes", "status": "seed" },
+    { "id": "I8", "axis": "gobierno", "title": "Registro de consentimiento y exclusiones por grupo de interés dentro del propio bundle", "status": "seed" },
+    { "id": "I9", "axis": "evolución", "title": "Detectar cambios de decisiones entre reuniones y marcarlos como revisión de conceptos existentes", "status": "seed" }
+  ]
+}

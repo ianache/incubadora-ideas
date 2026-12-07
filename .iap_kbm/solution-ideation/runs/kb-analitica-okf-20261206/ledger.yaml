@@ -1,0 +1,76 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: IN_REVIEW
+    execution_id: 459addbf52b94dc38177dddfd1156737
+    evidence:
+    - path: tasks/T01/evidence/opportunity-map.md
+      sha256: 6e04275c36d438df7208cd4e79161fc818295ba60e230a1ac0caa2c887346111
+      source: design/ideation/kb-analitica-okf-20261206/opportunity-map.md
+    - path: tasks/T01/evidence/gate-evidence.yaml
+      sha256: 729ed29fa6a9e4b0e698c01a6c8ce8e6628940ac5a937aec9bd17f5d12c8667d
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T01/evidence/gate-evidence.yaml
+    at_risk: null
+    updated_at: '2026-12-06T21:59:43-05:00'
+    first_started_at: '2026-12-06T21:50:31-05:00'
+    finished_at: null
+    execution_count: 1
+    claude_session: 2b080a19-af54-41b5-8d90-7a3ddc0a4461
+  T02:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-06T21:21:23-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T03:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-06T21:21:23-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T04:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-06T21:21:23-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T05:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-06T21:21:23-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T06:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-06T21:21:23-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-06T21:50:31-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-06T21:59:43-05:00'
+  actor: process:orchestrator
+  reason: entrega de T01 para revisión de G1

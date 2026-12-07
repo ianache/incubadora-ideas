@@ -1,0 +1,7 @@
+result: READY
+checks:
+- g1-decisiones-humanas-registradas-D1-D9
+- g1-supuestos-declarados
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G1/gate-evidence.yaml
+recorded_at: '2026-12-06T11:58:32-05:00'

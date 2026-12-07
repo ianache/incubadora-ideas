@@ -1,0 +1,92 @@
+# ci/approvers.yml — control de aprobaciones por carpeta del proyecto KB.
+# Leído por approval_gate.py desde la RAMA DESTINO (origin/<target>), nunca desde el MR.
+# Sin regla que cubra un fichero cambiado => el gate falla (default deny).
+# Cada carpeta KB tiene su grupo GitLab (full_path). Se usan miembros directos y heredados.
+# users: usernames de GitLab; vacío por defecto porque la gobernanza va por grupos.
+# Pendiente de confirmar: nombre del grupo de administradores (kb/admins) y número de
+# aprobaciones de `design/` (se mantiene 1 en develop y main, como en la propuesta).
+version: 1
+
+rules:
+  # Gobierno del pipeline y de este fichero: 2 administradores.
+  - path: ci/
+    targets: [develop, main]
+    approvals_required: 2
+    approvers:
+      users: []
+      groups: [kb/admins]
+
+  - path: .gitlab-ci.yml
+    targets: [develop, main]
+    approvals_required: 2
+    approvers:
+      users: []
+      groups: [kb/admins]
+
+  # business/: 1 en develop, 2 en main.
+  - path: business/
+    targets: [develop]
+    approvals_required: 1
+    approvers:
+      users: []
+      groups: [kb/business]
+
+  - path: business/
+    targets: [main]
+    approvals_required: 2
+    approvers:
+      users: []
+      groups: [kb/business]
+
+  # requirements/: 1 en develop, 2 en main.
+  - path: requirements/
+    targets: [develop]
+    approvals_required: 1
+    approvers:
+      users: []
+      groups: [kb/requirements]
+
+  - path: requirements/
+    targets: [main]
+    approvals_required: 2
+    approvers:
+      users: []
+      groups: [kb/requirements]
+
+  # architecture/: 1 en develop, 2 en main.
+  - path: architecture/
+    targets: [develop]
+    approvals_required: 1
+    approvers:
+      users: []
+      groups: [kb/architecture]
+
+  - path: architecture/
+    targets: [main]
+    approvals_required: 2
+    approvers:
+      users: []
+      groups: [kb/architecture]
+
+  # testing/: 1 en develop, 2 en main.
+  - path: testing/
+    targets: [develop]
+    approvals_required: 1
+    approvers:
+      users: []
+      groups: [kb/testing]
+
+  - path: testing/
+    targets: [main]
+    approvals_required: 2
+    approvers:
+      users: []
+      groups: [kb/testing]
+
+  # design/ (SOL e ideación): 1 en develop y main.
+  - path: design/
+    targets: [develop, main]
+    approvals_required: 1
+    approvers:
+      users: []
+      groups: [kb/design]

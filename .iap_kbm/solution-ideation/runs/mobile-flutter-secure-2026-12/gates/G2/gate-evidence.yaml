@@ -1,0 +1,46 @@
+skill: problem-framing-researcher
+gate: G2
+task: T02
+outcome: READY
+artifact: design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+  - design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  - raw_content/acta_de_entrevistas_de_descubrimiento_y_validaci_n.md
+  - raw_content/dictamen_legal_sobre_base_de_licitud_y_retenci_n_d5.md
+  - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G1/gate-evidence.yaml
+  - https://www.osiptel.gob.pe/media/g3obasmt/informe328-oaj-2022.pdf
+  - https://www.osiptel.gob.pe/media/oaxlfcun/informe095-dprc-2023.pdf
+checklist:
+  contrato_entrada: cumplido con gaps declarados (baseline no aplica por greenfield)
+  fuentes_trazables: cumplido; JTBD y pains con 3 entrevistas (una por rol), dictamen legal y fuentes OSIPTEL
+  cobertura_problema_jtbd_actores_segmentos_pains_gains_proceso_baseline: cumplido con límites (muestra de 3 entrevistas; frecuencias no validadas; As-Is y baseline no aplican por greenfield)
+  alternativas_trade_offs_riesgos: cumplido con límites (riesgos documentados; alternativas de solución fuera del alcance de G2)
+  okf_std_001: cumplido (validate.py OK)
+  outcome_tecnico: READY
+issues:
+  - id: I1
+    summary: Muestra de 3 entrevistas (una por rol); sin frecuencias ni porcentajes validados.
+    blocks_g3: false
+  - id: I2
+    summary: Base legal de IP e ID de equipo resuelta por dictamen legal (Ley 29733, alineado con RGPD). Retención fijada en 90 días (sesión) y 12 meses (logs).
+    blocks_g3: false
+  - id: I3
+    summary: Desfase entre D5 y telemetría aceptada en entrevistas (batería, señal, permisos, operador, GPS en turno). Requiere decisión humana.
+    blocks_g3: false
+  - id: I4
+    summary: Cierre de jornada como requisito de captura sin decisión formal.
+    blocks_g3: false
+  - id: I5
+    summary: Flota de 45 unidades en entrevista vs. D6 (hasta 20 por cliente final). Confirmar.
+    blocks_g3: false
+  - id: I6
+    summary: Dictamen recomienda identificador reseteable (App Set ID / IDFV) frente a IMEI. Requiere decisión humana para actualizar D5.
+    blocks_g3: false
+  - id: I7
+    summary: Condición de cierre en producción: aviso de privacidad en pantalla de login con captura de IP e identificador. Requisito para G5 o despliegue.
+    blocks_g3: false
+reviewer: null
+gate_status: PENDING
+note: Outcome técnico READY con issues no bloqueantes que requieren decisiones humanas (I3, I4, I5, I6). No implica aprobación; la aprobación (approve-gate) es necesaria antes de T03.
+claims_verified: false

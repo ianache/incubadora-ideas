@@ -1,0 +1,35 @@
+skill: creative-concept-explorer
+gate: G3
+task: T03
+outcome: READY
+artifact: design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/concept-portfolio.md
+  - design/ideation/mobile-flutter-secure-2026-12/problem-framing.md
+  - design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  - raw_content/acta_de_entrevistas_de_descubrimiento_y_validaci_n.md
+  - raw_content/dictamen_legal_sobre_base_de_licitud_y_retenci_n_d5.md
+checklist:
+  contrato_entrada: cumplido (G2 aprobado por human:ilver)
+  fuentes_trazables: cumplido; conceptos vinculados a problemas, decisiones, entrevistas y dictamen
+  diversidad_no_convergencia: cumplido; 15 conceptos en 10 ejes, incluye incremental, disruptivo y bajo costo; ningún concepto exige IA
+  alternativas_trade_offs_riesgos: cumplido; riesgo, contraargumento y supuesto por concepto
+  okf_std_001: cumplido (validate.py OK)
+  outcome_tecnico: READY
+issues:
+  - id: I1
+    summary: Ningún concepto validado; supuestos pendientes (latencia FCM, coste de Maps, términos de caché de Google Maps, exclusión por atestación, cómputo de C12).
+    blocks_g4: false
+  - id: I2
+    summary: C10 incompatible con D9; se conserva solo como contraste.
+    blocks_g4: false
+  - id: I3
+    summary: C7, C11 y C15 dependen de ampliar D5 (batería, señal, permisos, GPS en turno). Decisión humana pendiente.
+    blocks_g4: false
+  - id: I4
+    summary: C14 (relevo entre dispositivos) requiere análisis de seguridad y privacidad antes de considerarse en G4.
+    blocks_g4: false
+reviewer: null
+gate_status: PENDING
+note: Outcome técnico READY. No implica aprobación. La aprobación (approve-gate) es necesaria antes de T04.
+claims_verified: false

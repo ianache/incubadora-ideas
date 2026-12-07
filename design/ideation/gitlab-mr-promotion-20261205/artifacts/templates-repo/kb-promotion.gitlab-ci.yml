@@ -1,0 +1,156 @@
+# kb-promotion.gitlab-ci.yml — PLANTILLA CENTRAL de promoción feat/* -> develop -> main para KB OKF.
+# Repositorio de plantillas (p. ej. kb/ci-templates), versionado con tags (v1.0.0, ...).
+# Los proyectos KB la importan con `include: project:` fijado a un tag; NO se copia en cada proyecto.
+# Destino: GitLab Community Edition 14.x (self-hosted). Sin funciones de EE.
+# Estado: BORRADOR de diseño (no aplicado a ningún repositorio).
+#
+# Los scripts de gobierno se descargan desde ESTE repositorio (scripts/*.py) en el mismo tag
+# que el include, para que la lógica no dependa del contenido del proyecto consumidor.
+#
+# Variables a definir en el proyecto consumidor o en el grupo (Settings > CI/CD > Variables):
+#   GITLAB_API_TOKEN  (protegida, enmascarada; read_api; cuenta de servicio, no personal)
+#   KB_TEMPLATES_PROJECT / KB_TEMPLATES_REF  (las define la plantilla; el consumidor debe
+#                      mantener KB_TEMPLATES_REF igual al ref del include)
+# Ajustes de proyecto necesarios:
+#   - Protected branches: develop y main sin push directo; main con merge solo Maintainers.
+#   - Merge settings: "Pipelines must succeed" activado.
+
+stages:
+  - guard
+  - lint
+  - approvals
+  - release
+  - audit
+
+variables:
+  KB_TEMPLATES_PROJECT: "kb%2Fci-templates"  # ruta URL-codificada del repositorio de plantillas
+  KB_TEMPLATES_REF: "v1.0.0"                 # debe coincidir con el ref del include
+  KB_ROOTS: "business requirements architecture testing design"  # carpetas KB (el consumidor puede sobrescribir)
+  PYTHON_IMAGE: "python:3.11-slim"           # usar el registro/imagen interna si aplica
+  GIT_DEPTH: "0"                             # necesario para git diff contra la rama destino
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == "develop" || $CI_COMMIT_BRANCH == "main"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+    - when: never
+
+default:
+  image: $PYTHON_IMAGE
+  interruptible: true
+  before_script:
+    - pip install --quiet "pyyaml>=6,<7"
+    # Descarga los scripts de gobierno del repositorio de plantillas, en el ref fijado.
+    - |
+      mkdir -p .kb-gov && python - <<'PY'
+      import os, urllib.parse, urllib.request
+      api = os.environ["CI_API_V4_URL"].rstrip("/")
+      proj = os.environ["KB_TEMPLATES_PROJECT"]
+      ref = os.environ["KB_TEMPLATES_REF"]
+      for name in ("approval_gate.py", "kb_checks.py", "validate_okf.py"):
+          path = urllib.parse.quote("scripts/" + name, safe="")
+          url = f"{api}/projects/{proj}/repository/files/{path}/raw?ref={ref}"
+          req = urllib.request.Request(url, headers={"PRIVATE-TOKEN": os.environ["GITLAB_API_TOKEN"]})
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              open(os.path.join(".kb-gov", name), "wb").write(resp.read())
+      PY
+
+# ---------------------------------------------------------------- guard
+branch-policy:
+  stage: guard
+  image: alpine:3.19
+  before_script: []
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  script:
+    - |
+      case "$CI_MERGE_REQUEST_TARGET_BRANCH_NAME" in
+        develop)
+          echo "$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME" | grep -Eq '^feat/[a-z0-9][a-z0-9._-]*$' \
+            || { echo "Origen hacia develop debe ser feat/<nombre>"; exit 1; } ;;
+        main)
+          [ "$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME" = "develop" ] \
+            || { echo "Solo develop puede promocionar a main"; exit 1; } ;;
+        *)
+          echo "Destino '$CI_MERGE_REQUEST_TARGET_BRANCH_NAME' no gobernado"; exit 1 ;;
+      esac
+
+# ---------------------------------------------------------------- lint
+yaml-lint:
+  stage: lint
+  needs: []
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == "develop" || $CI_COMMIT_BRANCH == "main"
+  script:
+    - pip install --quiet "yamllint>=1.35,<2"
+    - 'yamllint -s -d "{extends: default, rules: {line-length: {max: 160}}}" .gitlab-ci.yml ci/approvers.yml'
+
+kb-validate:
+  stage: lint
+  needs: []
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+      variables:
+        PUBLICATION_FLAG: "--publication"   # main exige cumplir el perfil de publicación
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event" || $CI_COMMIT_BRANCH == "develop"
+      variables:
+        PUBLICATION_FLAG: ""
+  script:
+    - python .kb-gov/kb_checks.py --roots $KB_ROOTS $PUBLICATION_FLAG
+
+# ---------------------------------------------------------------- approvals
+approval-gate:
+  stage: approvals
+  needs: []
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  script:
+    - python .kb-gov/approval_gate.py
+  # Si falla por aprobaciones insuficientes, aprobar en GitLab y usar "Retry" en este job.
+
+# ---------------------------------------------------------------- release
+kb-snapshot:
+  stage: release
+  needs: [kb-validate]
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  script:
+    - mkdir -p release
+    - tar -czf "release/kb-$CI_COMMIT_SHORT_SHA.tar.gz" $KB_ROOTS
+    - |
+      cat > release/manifest.txt <<EOF
+      commit=$CI_COMMIT_SHA
+      pipeline=$CI_PIPELINE_ID
+      date=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+      EOF
+  artifacts:
+    paths: [release/]
+    expire_in: 1 year
+
+tag-release:
+  stage: release
+  needs: [kb-snapshot]
+  image: alpine:3.19
+  before_script: []
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+      when: manual          # decisión humana explícita; nunca automática
+  script:
+    - apk add --no-cache curl >/dev/null
+    - TAG="kb-$(date -u +%Y%m%d%H%M%S)"
+    - >
+      curl -sf --request POST --header "PRIVATE-TOKEN: $GITLAB_API_TOKEN"
+      "$CI_API_V4_URL/projects/$CI_PROJECT_ID/repository/tags?tag_name=$TAG&ref=$CI_COMMIT_SHA"
+    - echo "Etiqueta creada: $TAG"
+
+# ---------------------------------------------------------------- audit
+nightly-audit:
+  stage: audit
+  needs: []
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" && $CI_COMMIT_BRANCH == "main"
+  script:
+    - python .kb-gov/kb_checks.py --roots $KB_ROOTS --publication
+  # Control detectivo: revalida main cada noche (cubre cambios que saltaron el pipeline de MR).

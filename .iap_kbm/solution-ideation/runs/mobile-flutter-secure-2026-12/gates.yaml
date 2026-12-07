@@ -1,0 +1,162 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g0-alcance-autorizacion-y-limites-eticos
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G0/scope.md
+    recorded_at: '2026-12-05T21:48:17-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G0/evidence/scope.md
+      sha256: e946a0ca9b3d5b4c1ad51180b6e213aa8384c81a22167b0b6fa7d7794190c758
+    at: '2026-12-05T21:49:42-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g1-decisiones-humanas-registradas-D1-D9
+    - g1-supuestos-declarados
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G1/gate-evidence.yaml
+    recorded_at: '2026-12-06T11:58:32-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G1/evidence/gate-evidence.yaml
+      sha256: 0df42acc7dabd347a3dfe82aec4ef2cf38f7d925726dde4e4c134df136ab5a6a
+    at: '2026-12-06T11:59:46-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: human:ilver
+    at: '2026-12-06T11:37:52-05:00'
+    reason: 'Nuevo alcance: marca y modelo del dispositivo, capturados durante el
+      login del usuario'
+    demoted: []
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - g1-decisiones-humanas-registradas
+        - g1-supuestos-declarados
+        evidence_refs:
+        - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G1/gate-evidence.yaml
+        recorded_at: '2026-12-06T10:59:57-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G1/evidence/gate-evidence.yaml
+          sha256: 0df42acc7dabd347a3dfe82aec4ef2cf38f7d925726dde4e4c134df136ab5a6a
+        at: '2026-12-06T11:00:39-05:00'
+        actor_authenticated_by_script: false
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - JTBD y pains confirmados por 3 entrevistas (una por rol); frecuencias no validadas
+    - Base legal de IP e ID de equipo resuelta por dictamen legal (Ley 29733); retención
+      90 días y 12 meses
+    - 'Pendientes de decisión humana no bloqueantes: D5 ampliar (I3), cierre de jornada
+      (I4), flota 45 vs D6 (I5), identificador reseteable (I6)'
+    - 'Condición de producción: aviso de privacidad en login (I7)'
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G2/gate-evidence.yaml
+    recorded_at: '2026-12-06T13:33:31-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G2/evidence/gate-evidence.yaml
+      sha256: 977879be1e59a36dfd62dbffc00a30e6b7a19a18e4041b42235ae4d02ebe87a6
+    at: '2026-12-06T13:35:49-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - 15 conceptos en 10 ejes; incluye incremental, disruptivo y bajo costo
+    - Ningún concepto validado; supuestos pendientes documentados
+    - C10 incompatible con D9, solo contraste
+    - C7, C11 y C15 dependen de ampliar D5 (decisión humana)
+    - C14 requiere análisis de seguridad antes de G4
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G3/gate-evidence.yaml
+    recorded_at: '2026-12-06T13:39:18-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G3/evidence/gate-evidence.yaml
+      sha256: 85346cdf08af8b41d50380c54bc636128cbefc0a53bd4f63f4c3de8152aea094
+    at: '2026-12-06T13:39:36-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G4:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Comparación C1-C15 con puntuaciones de juicio del autor
+    - Diseño recomendado combinado no aprobado; selección humana pendiente
+    - 'Decisiones pendientes: D5 ampliar (I2), IMEI vs App Set ID/IDFV (I3), flota
+      45 vs D6 (I4)'
+    - C14 diferido; C13 fuera de alcance
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G4/gate-evidence.yaml
+    recorded_at: '2026-12-06T13:40:45-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G4/evidence/gate-evidence.yaml
+      sha256: 639b1d6c874abd8d49b5936fe2c2071e1b3edc3ea06d45abe701658427843b13
+    at: '2026-12-06T14:50:01-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G5:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Plan de experimentos diseñado; ningún experimento ejecutado
+    - E1, E2, E4, E5, E9 requieren autorización del propietario antes de ejecutar
+    - 'Decisiones pendientes: I2 D5, I3 IMEI, I4 flota 45, I5 y I6 umbrales, I7 términos
+      de Maps'
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G5/gate-evidence.yaml
+    recorded_at: '2026-12-06T14:52:10-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G5/evidence/gate-evidence.yaml
+      sha256: 6ce0d9bf1f1bc1c4dd434770f67b3f5e2b4b7e15f8c90f86895f7d8eac5f86b4
+    at: '2026-12-06T15:10:57-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G6:
+  status: PROPOSED
+  proposal:
+    result: CONDITIONAL
+    checks:
+    - Selección de concepto pendiente de decisión humana
+    - 'Decisiones pendientes que bloquean requisitos: I2 D5, I3 IMEI'
+    - Experimentos H1–H12 no ejecutados
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G6/gate-evidence.yaml
+    recorded_at: '2026-12-06T15:21:34-05:00'
+  decision: null
+  artifacts: []
+  at_risk: null

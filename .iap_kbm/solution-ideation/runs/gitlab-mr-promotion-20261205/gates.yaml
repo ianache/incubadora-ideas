@@ -1,0 +1,128 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g0-objetivo-limites-fuentes-y-preguntas-respondidas
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G0/scope.md
+    recorded_at: '2026-12-05T10:23:52-05:00'
+  decision:
+    actor: human:kb-owner
+    evidence:
+      path: gates/G0/evidence/scope.md
+      sha256: f424d73717961764de4a871e107d8335399e76de9fdbb3e12f617b1d74bc282d
+    at: '2026-12-05T10:23:52-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g1-supuestos-declarados-aceptados-por-owner
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G1/gate-evidence.yaml
+    recorded_at: '2026-12-05T10:46:25-05:00'
+  decision:
+    actor: human:kb-owner
+    evidence:
+      path: gates/G1/evidence/gate-evidence.yaml
+      sha256: 9323f0cdce86c8cc9c7f3afbc5d8039245bfc15f413dd83075cfc3347ace46b7
+    at: '2026-12-05T10:51:48-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g2-supuestos-declarados-aceptados-por-owner
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G2/gate-evidence.yaml
+    recorded_at: '2026-12-05T12:46:07-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G2/evidence/gate-evidence.yaml
+      sha256: 71547a4a485dd44cabc92ab59d33d3333b2c12796a0461fdba452f3a4ffdc0cf
+    at: '2026-12-05T12:57:50-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g3-supuestos-declarados-aceptados-por-owner
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T03/evidence/gate-evidence.yaml
+    recorded_at: '2026-12-05T13:29:27-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G3/evidence/gate-evidence.yaml
+      sha256: fd561e3c866fc51bed2a090fae214f987024b3575659789ddb02ac32d42ec54a
+    at: '2026-12-05T13:29:46-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G4:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g4-supuestos-declarados-aceptados-por-owner
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T04/evidence/gate-evidence.yaml
+    recorded_at: '2026-12-05T14:25:15-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G4/evidence/gate-evidence.yaml
+      sha256: 68b4332307de57bca524a0027e613f311150749881074280cfd89b60cc464f72
+    at: '2026-12-05T14:42:07-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G5:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g5-supuestos-declarados-aceptados-por-owner
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T05/evidence/gate-evidence.yaml
+    recorded_at: '2026-12-05T15:38:05-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G5/evidence/gate-evidence.yaml
+      sha256: bdc6fbfc775ccd79f537358250b398b6b9ccf26e996d282e65f89f8d09910d5d
+    at: '2026-12-05T15:38:27-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G6:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - g6-supuestos-declarados-aceptados-por-owner
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T06/evidence/gate-evidence.yaml
+    recorded_at: '2026-12-05T16:10:22-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G6/evidence/gate-evidence.yaml
+      sha256: 16b0567c1927a3d01135fc414e8f7a6ffb3414c3b6b181aadcf84bd8963d62b0
+    at: '2026-12-05T16:10:45-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: design/ideation/gitlab-mr-promotion-20261205/requirements-handoff.md
+    sha256: 33e52e38212a562def1e356d446a4d3f9ed6b33b4db8f8e89cf7630054efe6d7
+  at_risk: null

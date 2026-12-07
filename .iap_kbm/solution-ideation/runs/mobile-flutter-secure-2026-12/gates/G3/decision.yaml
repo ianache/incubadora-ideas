@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G3/evidence/gate-evidence.yaml
+  sha256: 85346cdf08af8b41d50380c54bc636128cbefc0a53bd4f63f4c3de8152aea094
+at: '2026-12-06T13:39:36-05:00'
+actor_authenticated_by_script: false

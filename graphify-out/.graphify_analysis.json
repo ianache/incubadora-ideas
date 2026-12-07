@@ -1,0 +1,221 @@
+{
+  "communities": {
+    "0": [
+      "concepts_brief_action_buttons_removed",
+      "concepts_brief_content_read_log",
+      "concepts_brief_default_deny_allowlist",
+      "concepts_brief_meet_transcripts",
+      "concepts_brief_next_action_text",
+      "concepts_brief_read_only_constraint",
+      "concepts_brief_server_rendered_html",
+      "concepts_brief_state_json_policy_conflict",
+      "concepts_brief_third_party_content_policy",
+      "concepts_brief_viewer_allowlist_json",
+      "docs_designs_iap_kbm_run_viewer_third_party_policy"
+    ],
+    "1": [
+      "docs_designs_iap_kbm_run_viewer_design_acceptance_test",
+      "docs_designs_iap_kbm_run_viewer_design_alternative_b_chosen",
+      "docs_designs_iap_kbm_run_viewer_design_alternative_e_yaml_parser",
+      "docs_designs_iap_kbm_run_viewer_design_cuj_broken_json",
+      "docs_designs_iap_kbm_run_viewer_design_cuj_run_status",
+      "docs_designs_iap_kbm_run_viewer_design_cuj_unsupported_layout",
+      "docs_designs_iap_kbm_run_viewer_design_d3_legacy_layout_coverage",
+      "docs_designs_iap_kbm_run_viewer_design_document",
+      "docs_designs_iap_kbm_run_viewer_design_latency_target",
+      "docs_designs_iap_kbm_run_viewer_design_legacy_reader_py",
+      "docs_designs_iap_kbm_run_viewer_design_torn_read_retry"
+    ],
+    "2": [
+      "docs_designs_iap_kbm_run_viewer_design_allowlist_py",
+      "docs_designs_iap_kbm_run_viewer_design_build_phases",
+      "docs_designs_iap_kbm_run_viewer_design_d1_global_allowlist",
+      "docs_designs_iap_kbm_run_viewer_design_diagnose_py",
+      "docs_designs_iap_kbm_run_viewer_design_discovery_py",
+      "docs_designs_iap_kbm_run_viewer_design_hashing_py",
+      "docs_designs_iap_kbm_run_viewer_design_hashing_tests",
+      "docs_designs_iap_kbm_run_viewer_design_six_hash_states",
+      "docs_designs_iap_kbm_run_viewer_design_viewer_hashes_json"
+    ],
+    "3": [
+      "docs_designs_iap_kbm_run_viewer_design_csp_header",
+      "docs_designs_iap_kbm_run_viewer_design_cuj_write_attempt",
+      "docs_designs_iap_kbm_run_viewer_design_d2_server_rendered_html",
+      "docs_designs_iap_kbm_run_viewer_design_main_py",
+      "docs_designs_iap_kbm_run_viewer_design_paths_py",
+      "docs_designs_iap_kbm_run_viewer_design_server_py",
+      "docs_designs_iap_kbm_run_viewer_design_server_security_tests",
+      "docs_designs_iap_kbm_run_viewer_design_views_py"
+    ],
+    "4": [
+      "concepts_brief_design_canvas",
+      "concepts_brief_design_sample_data",
+      "concepts_brief_egm_reviewer_panel",
+      "concepts_brief_gate_outcomes",
+      "concepts_brief_legacy_json_format",
+      "concepts_brief_okf_personal_km_20261204",
+      "concepts_brief_source_disagreements"
+    ],
+    "5": [
+      "concepts_brief_cli_validator",
+      "concepts_brief_iap_kbm_run_viewer",
+      "concepts_brief_run_core",
+      "concepts_brief_sha256_hash_states",
+      "concepts_brief_static_html_export"
+    ],
+    "6": [
+      "docs_designs_iap_kbm_run_viewer_brief_document",
+      "docs_designs_iap_kbm_run_viewer_localhost_security",
+      "docs_designs_iap_kbm_run_viewer_stdlib_only_constraint",
+      "docs_designs_iap_kbm_run_viewer_stdlib_yaml_conflict",
+      "docs_designs_iap_kbm_run_viewer_upstream_spec"
+    ],
+    "7": [
+      "concepts_brief_acceptance_tests",
+      "concepts_brief_staged_roadmap",
+      "concepts_brief_stdlib_only_constraint",
+      "concepts_brief_yaml_parser_decision"
+    ],
+    "8": [
+      "concepts_brief_host_header_check",
+      "concepts_brief_localhost_security",
+      "concepts_brief_path_confinement"
+    ],
+    "9": [
+      "concepts_brief_legacy_layout_only",
+      "concepts_brief_solution_ideation_layout",
+      "concepts_brief_std_run_001"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2,
+    "1": 0.2727272727272727,
+    "2": 0.3055555555555556,
+    "3": 0.32142857142857145,
+    "4": 0.3333333333333333,
+    "5": 0.5,
+    "6": 0.6,
+    "7": 0.5,
+    "8": 0.6666666666666666,
+    "9": 0.6666666666666666
+  },
+  "gods": [
+    {
+      "id": "docs_designs_iap_kbm_run_viewer_design_document",
+      "label": "IAP KBM run viewer design document",
+      "degree": 14
+    },
+    {
+      "id": "concepts_brief_iap_kbm_run_viewer",
+      "label": "IAP KBM run viewer concept brief",
+      "degree": 10
+    },
+    {
+      "id": "concepts_brief_okf_personal_km_20261204",
+      "label": "okf-personal-km-20261204 run",
+      "degree": 7
+    },
+    {
+      "id": "docs_designs_iap_kbm_run_viewer_design_server_py",
+      "label": "server.py HTTP layer",
+      "degree": 7
+    },
+    {
+      "id": "concepts_brief_third_party_content_policy",
+      "label": "Third-party content policy",
+      "degree": 6
+    },
+    {
+      "id": "concepts_brief_localhost_security",
+      "label": "Localhost server security",
+      "degree": 6
+    },
+    {
+      "id": "docs_designs_iap_kbm_run_viewer_brief_document",
+      "label": "IAP KBM run viewer brief (designs copy)",
+      "degree": 6
+    },
+    {
+      "id": "docs_designs_iap_kbm_run_viewer_design_hashing_py",
+      "label": "hashing.py",
+      "degree": 6
+    },
+    {
+      "id": "docs_designs_iap_kbm_run_viewer_design_legacy_reader_py",
+      "label": "legacy_reader.py",
+      "degree": 5
+    },
+    {
+      "id": "docs_designs_iap_kbm_run_viewer_design_diagnose_py",
+      "label": "diagnose.py CLI diagnostic",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Standard library only constraint",
+      "target": "Standard library only constraint",
+      "source_files": [
+        "docs/designs/iap-kbm-run-viewer.md",
+        "concepts_brief.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Third-party content policy",
+      "target": "Third-party content policy",
+      "source_files": [
+        "docs/designs/iap-kbm-run-viewer.md",
+        "concepts_brief.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `Third-party content policy` unexpectedly reaches hub `Third-party content policy`"
+    },
+    {
+      "source": "IAP KBM run viewer design document",
+      "target": "IAP KBM run viewer brief (designs copy)",
+      "source_files": [
+        "docs/designs/iap-kbm-run-viewer-design.md",
+        "docs/designs/iap-kbm-run-viewer.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `IAP KBM run viewer design document` connect `Community 1` to `Community 2`, `Community 3`, `Community 6`?",
+      "why": "High betweenness centrality (0.593) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `server.py HTTP layer` (e.g. with `D2 server-rendered HTML decision` and `paths.py path confinement module`) actually correct?",
+      "why": "`server.py HTTP layer` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Host header check against DNS rebinding`, `Evidence path confinement`, `run_core` to the rest of the system?",
+      "why": "10 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `IAP KBM run viewer brief (designs copy)` connect `Community 6` to `Community 0`, `Community 1`?",
+      "why": "High betweenness centrality (0.534) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 4 inferred relationships involving `Third-party content policy` (e.g. with `Meet transcripts` and `Five-state sha256 status`) actually correct?",
+      "why": "`Third-party content policy` has 4 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Third-party content policy` connect `Community 0` to `Community 5`?",
+      "why": "High betweenness centrality (0.356) - this node is a cross-community bridge."
+    }
+  ]
+}

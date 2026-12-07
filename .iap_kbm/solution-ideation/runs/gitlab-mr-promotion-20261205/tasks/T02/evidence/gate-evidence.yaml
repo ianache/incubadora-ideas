@@ -1,0 +1,18 @@
+skill: problem-framing-researcher
+gate: G2
+task: T02
+outcome: CONDITIONAL
+artifact: design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+evidence_paths:
+  - design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G0/scope.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G1/gate-evidence.yaml
+issues:
+  - Baseline no medido (volumen de MR, errores de formato, tiempos de revisión).
+  - Umbrales de criterios de éxito pendientes de fijar por el owner.
+  - Grupos de aprobadores y kb/admins no confirmados; actores de aprobación son supuestos.
+  - Supuestos aceptados en G1 (versión GitLab, ámbito api, carpetas KB ausentes) siguen sin verificar.
+  - Sin fuentes externas; el problema se basa en declaraciones humanas y en el repositorio.
+reviewer: null
+gate_status: PENDING
+claims_verified: false

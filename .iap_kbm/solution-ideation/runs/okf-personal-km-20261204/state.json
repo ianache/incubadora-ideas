@@ -1,0 +1,19 @@
+{
+  "run_id": "okf-personal-km-20261204",
+  "scenario": "greenfield",
+  "current_gate": "G2",
+  "current_status": "awaiting_human_review",
+  "approved_gates": ["G0", "G1"],
+  "decisions": {
+    "meet_content_access": "autorizado por el usuario (2026-12-05); alcance: transcripciones .vtt de Meet en Drive; minimizar y no guardar contenido en bruto",
+    "repo_location": "dentro de ea-bundles-skeleton (interpretación de la respuesta 'si' del usuario)",
+    "third_party_basis": "opción C (2026-12-05): procesar contenido completo de terceros solo con base de consentimiento o contractual documentada por grupo de interés; sin documentar, no se ingiere",
+    "interest_groups": "pendiente: el usuario no ha definido los grupos ni las reuniones",
+    "email_targeted_search": "no autorizada (2026-12-05)"
+  },
+  "completed_steps": ["G0 scope y registro inicial", "G0 aprobado por el usuario (2026-12-05)", "G1 exploración parcial: metadatos Drive y documentación pública", "G1 aprobado por el usuario (2026-12-05)", "Gmail reconectado vía /mcp"],
+  "next_action": "Bloqueado hasta que el usuario defina los grupos de interés y documente la base de tratamiento por grupo (opción C). Después, revisión humana de G2. No leer más contenido de terceros hasta entonces.",
+  "blocked_by": ["verificación de OKF v0.3 contra SPEC canónico"],
+  "created_at": "2026-12-04",
+  "updated_at": "2026-12-05"
+}

@@ -1,0 +1,55 @@
+{
+  "initiative_id": "okf-personal-km",
+  "run_id": "okf-personal-km-20261204",
+  "scenario": "greenfield",
+  "objective": "Diseñar un espacio personal de gestión de conocimiento basado en Google OKF v0.3, alimentado inicialmente desde correo electrónico sincronizado y desde Meet con grupos de interés.",
+  "audience": "Propietario del espacio (uso personal) y grupos de interés cuyas comunicaciones pueden aparecer en las fuentes.",
+  "product": "Producto nuevo: espacio personal de conocimiento en bundles OKF v0.3.",
+  "sources_initial": [
+    "Correo electrónico sincronizado (Gmail)",
+    "Meet: transcripciones o notas de reuniones con grupos de interés (fuente a confirmar)"
+  ],
+  "innovation_criteria": [
+    "Captura desde comunicaciones existentes con mínima fricción y con revisión humana antes de publicar conocimiento.",
+    "Conceptos nativos OKF (bundles, index.md, enlaces relativos) sin tipos inventados fuera de gobierno.",
+    "Trazabilidad de cada concepto hasta su fuente (mensaje o reunión) con nivel de confianza."
+  ],
+  "uncertainties": [
+    "Especificación exacta de Google OKF v0.3: el repositorio marca okf_version y license como marcadores sin verificar.",
+    "Permisos y consentimiento de terceros presentes en correos y reuniones de los grupos de interés.",
+    "Disponibilidad y calidad de transcripciones de Meet en la cuenta del propietario.",
+    "Volumen y tipo de correo que aportará valor real (no se ha leído ninguna fuente)."
+  ],
+  "steps": [
+    {
+      "skill": "innovation-opportunity-scout",
+      "gate": "G1",
+      "status": "pending"
+    },
+    {
+      "skill": "problem-framing-researcher",
+      "gate": "G2",
+      "status": "pending"
+    },
+    {
+      "skill": "creative-concept-explorer",
+      "gate": "G3",
+      "status": "pending"
+    },
+    {
+      "skill": "solution-concept-architect",
+      "gate": "G4",
+      "status": "pending"
+    },
+    {
+      "skill": "innovation-experiment-designer",
+      "gate": "G5",
+      "status": "pending"
+    },
+    {
+      "skill": "innovation-requirements-handoff",
+      "gate": "G6",
+      "status": "pending"
+    }
+  ]
+}

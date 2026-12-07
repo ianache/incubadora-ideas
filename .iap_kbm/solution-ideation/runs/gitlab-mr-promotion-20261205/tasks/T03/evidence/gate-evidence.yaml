@@ -1,0 +1,30 @@
+skill: creative-concept-explorer
+gate: G3
+task: T03
+outcome: READY
+artifact: design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+evidence_paths:
+  - design/ideation/gitlab-mr-promotion-20261205/concept-portfolio.md
+  - design/ideation/gitlab-mr-promotion-20261205/problem-framing.md
+  - design/ideation/gitlab-mr-promotion-20261205/opportunity-map.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G0/scope.md
+  - .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/gates/G2/gate-evidence.yaml
+issues:
+  - Semántica de "2 aprobaciones por carpeta" en MR que tocan varias carpetas no confirmada.
+  - Exclusión del autor como aprobador (C12) no confirmada.
+  - Sin datos de ejecución de pipelines; el criterio p95 <= 10 min no está probado.
+  - Hipótesis H1 y H2 de opportunity-map.md sin prueba.
+  - workflow:rules, default: e interruptible en 14.0.0 sin verificar (supuesto aceptado en G2).
+reviewer: null
+gate_status: PENDING
+claims_verified: false
+accepted_assumptions:
+  decision: opción A (el owner acepta las incertidumbres como supuestos declarados)
+  accepted_by: human:ilver
+  accepted_on: '2026-12-05'
+  items:
+    - Semántica de 2 aprobaciones por carpeta en MR multi-carpeta: sin confirmar; se definirá antes de G4.
+    - Exclusión del autor como aprobador (C12): sin confirmar.
+    - p95 <= 10 min sin datos de pipelines; se medirá en la prueba.
+    - H1 y H2 de opportunity-map.md sin prueba.
+    - workflow:rules, default: e interruptible en 14.0.0: pendientes de verificar en la instancia.

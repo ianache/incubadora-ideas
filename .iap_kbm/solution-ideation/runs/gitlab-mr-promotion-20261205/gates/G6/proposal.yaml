@@ -1,0 +1,6 @@
+result: READY
+checks:
+- g6-supuestos-declarados-aceptados-por-owner
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/gitlab-mr-promotion-20261205/tasks/T06/evidence/gate-evidence.yaml
+recorded_at: '2026-12-05T16:10:22-05:00'

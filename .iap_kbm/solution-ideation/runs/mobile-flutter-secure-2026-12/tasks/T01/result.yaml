@@ -1,0 +1,7 @@
+task_id: T01
+execution_id: 5dd0118570a54c279eba8b3e09b3885f
+status: IN_REVIEW
+artifacts:
+- path: design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  sha256: ec7b542c5e72508a4f802d6ca5f5f9759b2b6bb35cdbd702b528819bdef2067a
+recorded_at: '2026-12-06T10:43:37-05:00'

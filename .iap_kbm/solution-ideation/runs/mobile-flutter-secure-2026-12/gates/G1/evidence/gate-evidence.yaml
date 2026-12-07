@@ -1,0 +1,34 @@
+skill: innovation-opportunity-scout
+gate: G1
+task: T01
+outcome: READY
+artifact: design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+evidence_paths:
+  - design/ideation/mobile-flutter-secure-2026-12/opportunity-map.md
+  - .iap_kbm/solution-ideation/runs/mobile-flutter-secure-2026-12/gates/G0/scope.md
+decisions:
+  - id: D1
+    topic: Edición OWASP
+    answer: A - Mobile Top 10 2024 + MASVS 2.1 (MASTG como guía de pruebas)
+    decided_by: human:ilver
+  - id: D2
+    topic: Nivel MASVS objetivo
+    answer: B - L2, con controles R puntuales (pinning y atestación)
+    decided_by: human:ilver
+  - id: D3
+    topic: Jurisdicción y base legal
+    answer: B - RGPD como base común, con norma local encima
+    decided_by: human:ilver
+  - id: D4
+    topic: Proveedor de nube
+    answer: Oracle OKE y OCI, con Google Maps y FCM como servicios externos de Google
+    decided_by: human:ilver
+accepted_assumptions:
+  - Sin señales externas de mercado; el alcance G0 se limita a fuentes internas y documentación pública.
+  - La base legal para IP e identificadores la confirma el equipo jurídico; esta evidencia no la valida.
+  - El certificado ISO/IEC 27017 vigente de Oracle y su matriz de responsabilidad compartida no están verificados.
+  - La arquitectura es multi-nube (OCI + servicios de Google). Latencia, salida de datos y federación de identidad quedan por validar en G5.
+  - Las cifras de cumplimiento ISO 27001:2022 Anexo A son orientativas y deben validarlas el equipo de cumplimiento.
+reviewer: null
+gate_status: PENDING
+claims_verified: false
