@@ -1,0 +1,29 @@
+{
+  "gate": "G3",
+  "task": "T02",
+  "skill": "af-user-story-designer",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "requirements/context-packs/user-stories/RCP-001-US-001.md",
+    "requirements/context-packs/user-stories/RCP-001-US-002.md",
+    "requirements/context-packs/user-stories/RCP-001-US-003.md",
+    "requirements/context-packs/user-stories/RCP-001-US-004.md",
+    "requirements/context-packs/user-stories/RCP-001-US-005.md",
+    "requirements/context-packs/user-stories/RCP-001-US-006.md",
+    "requirements/context-packs/user-stories/RCP-001-US-007.md",
+    "requirements/context-packs/user-stories/RCP-001-US-008.md",
+    "requirements/context-packs/user-stories/RCP-001-US-009.md",
+    "requirements/context-packs/epics/RCP-001-EPC-001.md",
+    "requirements/context-packs/epics/RCP-001-EPC-002.md",
+    "requirements/context-packs/epics/RCP-001-EPC-003.md"
+  ],
+  "checks": {
+    "us_ids_check": "0 errores, 0 avisos (9 US y 3 EPC; --git-ref origin/master y origin/feature/kb-analitica-okf-ideation; --also codebase/analitica-okf)",
+    "validate_okf": "12 documentos OK (sin aprobación humana)"
+  },
+  "stories": 9,
+  "epics": 3,
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": ["RQ-05 / IM-Q7 (delegación de aprobación en RCP-001-US-005)", "IM-Q8 (MR cerrado sin aprobar, CA-4 de US-005)", "RQ-03 (repositorio de prueba para MR reales)", "RQ-01 (umbrales de E4)"]
+}
