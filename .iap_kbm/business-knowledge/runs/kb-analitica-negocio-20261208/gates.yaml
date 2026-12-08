@@ -187,8 +187,23 @@ G5:
     sha256: ebd2102ca58cb84c23b0028e114afb1a40b0b6ddbfd3cc548402e58a51a2c475
   at_risk: null
 G6:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T06 CONDITIONAL aceptado por human:ianache; condiciones en gates/G6/decision-note.md
+    - 'check_pack.py: 0 errores, 0 avisos'
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T06/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T14:05:46-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G6/evidence/decision-note.md
+      sha256: 3fc76e9f549ded537c6a661b0cca20f48c08f1579fc8dbd45fc29862aab83393
+    at: '2026-12-08T14:05:47-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/context-packs/BCP-001-kb-analitica-kpi.md
+    sha256: 742cdb3b892251fd60ceaa42a23165b70150bafa17db8954469a5319cf9d39c6
   at_risk: null

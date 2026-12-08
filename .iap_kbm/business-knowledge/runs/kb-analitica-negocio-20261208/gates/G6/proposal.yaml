@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T06 CONDITIONAL aceptado por human:ianache; condiciones en gates/G6/decision-note.md
+- 'check_pack.py: 0 errores, 0 avisos'
+evidence_refs:
+- .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T06/evidence/gate-evidence.json
+recorded_at: '2026-12-08T14:05:46-05:00'

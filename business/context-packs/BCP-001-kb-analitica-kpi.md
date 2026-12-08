@@ -4,7 +4,7 @@ id: "BCP-001"
 title: "Business Context Pack — KB de KPI trazable para analítica de datos"
 description: "Problema, objetivo, alcance, restricciones, riesgos y preguntas abiertas para una base de conocimiento OKF que vincula objetivos de negocio, métricas y KPI. Basado en documentos de ideación; sin fuentes de negocio gobernadas todavía."
 version: "0.1.0"
-status: draft
+status: stable
 owner: "team:bi-analytics"
 classification: internal
 tags: [business, bcp, kpi, okf]

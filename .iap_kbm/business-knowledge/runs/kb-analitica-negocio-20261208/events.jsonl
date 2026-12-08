@@ -38,3 +38,7 @@
 {"task": "T06", "to": "IN_PROGRESS", "at": "2026-12-08T13:59:55-05:00"}
 {"task": "T06", "to": "IN_REVIEW", "at": "2026-12-08T14:00:55-05:00"}
 {"task": "T06", "to": "DONE", "at": "2026-12-08T14:00:56-05:00"}
+{"gate": "G6", "proposed": "CONDITIONAL", "at": "2026-12-08T14:05:32-05:00"}
+{"gate": "G6", "proposed": "READY", "at": "2026-12-08T14:05:46-05:00"}
+{"run_status": "DONE", "at": "2026-12-08T14:05:47-05:00"}
+{"gate": "G6", "approved_by": "human:ianache", "at": "2026-12-08T14:05:47-05:00"}
