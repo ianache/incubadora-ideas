@@ -39,9 +39,23 @@ G1:
     sha256: bbf1474b350bd084a5eb247523765b76f2a44de4e4edb0538a4e17fac25e67be
   at_risk: null
 G2:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Handoff G6 de business-knowledge aprobado con condiciones (BCP-001 stable);
+      condiciones en gates/G2/decision-note.md
+    - 'check_pack.py: 0 errores, 0 avisos'
+    evidence_refs:
+    - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G2/decision-note.md
+    recorded_at: '2026-12-08T14:22:20-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G2/evidence/decision-note.md
+      sha256: 25a5b6363411b2510164b534ba10aa6ffa3a5a36f0a828e506a0798dad6ab509
+    at: '2026-12-08T14:22:21-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G3:
