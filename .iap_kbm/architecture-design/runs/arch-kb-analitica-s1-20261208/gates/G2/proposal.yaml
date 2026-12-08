@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T02 CONDITIONAL aceptado por human:ianache; condiciones en gates/G2/decision-note.md
+- validate_okf PASS (4 documentos) y validate_pathmap PASS (ASR x3, DASP)
+evidence_refs:
+- .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/gate-evidence.json
+recorded_at: '2026-12-08T18:42:52-05:00'

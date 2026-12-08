@@ -39,10 +39,29 @@ G1:
     sha256: 703ef9c53a6d256282d315529c28df8f88661a90a2e092ece5f0bc4d8b048e3c
   at_risk: null
 G2:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T02 CONDITIONAL aceptado por human:ianache; condiciones en gates/G2/decision-note.md
+    - validate_okf PASS (4 documentos) y validate_pathmap PASS (ASR x3, DASP)
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T18:42:52-05:00'
+  decision:
+    actor: human:ianache
+    evidence: gates/G2/evidence/decision-note.md
+    at: '2026-12-08T18:42:52-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/asrs/ASR-KBA-001-integridad-gobierno.md
+    sha256: bf62d2c3a4db64e50a6fddabc0cf978e4f2e39a35fba6de06994c207d73473bb
+  - path: architecture/asrs/ASR-KBA-002-localizacion-definicion.md
+    sha256: 549b5684eaedaefa0dfb2f5f384c3f802fc871085ec209a74b1e3e18daaf5f68
+  - path: architecture/asrs/ASR-KBA-003-integridad-sin-calculo.md
+    sha256: 5a1da05e91e2110478e98412013e757f27397b332e76f8b7a5e90a9315f8007b
+  - path: architecture/solutions/DASP-KBA-S1-solucion.md
+    sha256: 56df00d11bd1e598a474b2d3af2984afa0a007f457359f32b08e47b71f18e9b5
   at_risk: null
 G3:
   status: PENDING
