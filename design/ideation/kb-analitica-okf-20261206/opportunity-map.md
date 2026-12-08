@@ -64,7 +64,9 @@ Validar conformidad OKF v0.3 (frontmatter parseable, `type` presente, `index.md`
 ### O5. Dominio Scrum como caso de validación
 Usar métricas Scrum como ejemplo para probar el modelo genérico.
 - Señal: G0 acepta Scrum como ejemplo ilustrativo.
-- Riesgo: un solo dominio puede sesgar el modelo. Confirmar si se necesita un segundo caso.
+- Convención de datos (confirmada por el humano): cada producto tiene un repositorio GitLab. Los issues se clasifican por label: `Task` = tarea planificada (Sprint Planning) que cubre una User Story; `User Story` = historia dentro de un sprint; `Bug` = defecto reportado sobre el producto. El sprint es el Milestone de GitLab. La US y sus Tasks comparten milestone.
+- Implicación: las métricas Scrum se calculan sobre labels y milestones por repositorio. Un KPI por producto o un agregado multi-repo es una decisión pendiente para T02.
+- Riesgo: un solo dominio puede sesgar el modelo. Se añade un segundo dominio (ver Respuestas humanas).
 
 ## Restricciones
 - Sin fuentes de datos reales (G0, punto 3).
@@ -82,7 +84,8 @@ Usar métricas Scrum como ejemplo para probar el modelo genérico.
   - Implicación: el dominio Scrum se alimenta de horas registradas en issues. Las métricas que dependen de horas (p. ej. esfuerzo real frente a estimado, compromiso por horas) quedan condicionadas a esa fuente.
   - Método de registro: los colaboradores registran horas invertidas con el comando rápido `/spend` en cada issue.
   - Implicación para el modelo: cada registro tiene autor, issue y duración. Permite agregar horas por colaborador, por issue y por periodo, y es la base de la medición de esfuerzo.
-  - Pendiente de verificar: sintaxis exacta de `/spend` (formatos de duración, uso de fecha y valores negativos), versión y edición de GitLab, y acceso a la API de time tracking. No se ha comprobado en esta sesión.
+  - Sintaxis confirmada por el humano: `/spend xhym [yyyy-mm-dd]` (x horas, y minutos; p. ej. `4h30m`; fecha opcional para imputar a un día pasado). Se usa en la sección de comentarios del issue. Coincide con la documentación pública de GitLab (time tracking): valores negativos restan tiempo sin bajar de 0; fecha futura falla.
+  - Pendiente de comprobar en la instancia: combinación de valor negativo con fecha, y versión y edición de GitLab. Acceso a la API de time tracking no verificado.
   - Sin cambio de alcance: no se conecta GitLab ni se leen issues en este run.
 
 ## Recomendación sobre un segundo dominio (pendiente de decisión humana)
@@ -91,13 +94,15 @@ Usar métricas Scrum como ejemplo para probar el modelo genérico.
 - Qué probar con él: que la cadena objetivo → métrica → KPI → medición → visualización funcione sin cambios en el modelo base, y que la regla de visualización por naturaleza del indicador (O2) cubra los tipos nuevos.
 - Coste: un segundo caso de validación en T02 y T03. No cambia el alcance de G0.
 
+- **Segundo dominio (resuelve pregunta abierta 1):** Scrum + ciclo de soporte con SLA. Decidido por el humano. Forma de datos distinta a Scrum (proporción y objetivo frente a real).
+- **Mantenimiento de la KB (resuelve pregunta abierta 2):** equipo BI; las definiciones de KPI cambian bajo demanda, no con una cadencia fija. Decidido por el humano.
+
 ## Preguntas abiertas
-- ¿Confirmas el segundo dominio (y cuál prefieres) o te quedas solo con Scrum?
-- ¿Quién mantiene la KB y con qué frecuencia cambian las definiciones de KPI?
+- Ninguna pendiente de respuesta humana. Quedan como riesgos para T02: definición de KPI por producto frente a agregado multi-repo, y comprobación en la instancia GitLab de `/spend` con valor negativo y fecha.
 
 ## Evidencias y decisiones
 - No se declara ninguna validación con usuarios ni con datos.
-- Gate G1 pendiente de revisión técnica y de aprobación humana. Este documento no aprueba nada.
+- Gate G1 aprobado con condiciones por `human:ilver` (declaración, no autenticada). Las condiciones de la revisión quedan como riesgos abiertos en `gates/G1/decision-note.md` del run. Este documento no aprueba nada por sí mismo.
 
 ## Handoff y trazabilidad
 - Oportunidades O1 a O5 alimentan T02 (`problem-framing-researcher`, G2).

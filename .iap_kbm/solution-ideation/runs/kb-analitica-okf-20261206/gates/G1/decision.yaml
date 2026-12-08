@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G1/evidence/decision-note.md
+  sha256: 4af45b0c1c668be5751e1860d5d3326b824036662960c8d8bfe5c7f6caab9a74
+at: '2026-12-08T11:15:47-05:00'
+actor_authenticated_by_script: false

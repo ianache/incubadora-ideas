@@ -1,0 +1,12 @@
+skill: solution-concept-architect
+gate: G4
+outcome: CONDITIONAL
+evidence_paths:
+  - design/ideation/kb-analitica-okf-20261206/solution-concepts.md
+issues:
+  - "Cuatro opciones (S1–S4) agrupan C01–C11; ninguna seleccionada: selección humana pendiente."
+  - "Coste, riesgo y encaje son hipótesis cualitativas, no medidas."
+  - "S2 depende de la consulta de GitLab para horas por registro, no verificada."
+  - "Restricción de privacidad de DuckDB (solo ianache en MVP) debe confirmarse si se elige S2."
+reviewer: null
+gate_status: PENDING

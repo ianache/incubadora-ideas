@@ -1,0 +1,12 @@
+skill: innovation-experiment-designer
+gate: G5
+outcome: CONDITIONAL
+evidence_paths:
+  - design/ideation/kb-analitica-okf-20261206/experiment-plan.md
+issues:
+  - "Cinco experimentos (E0–E4) diseñados; todos en not-tested. Ningún resultado existe."
+  - "Umbrales y tamaños de muestra son propuestas de diseño, pendientes de confirmación humana."
+  - "Reclutamiento de participantes y repositorio de prueba para E3 no definidos."
+  - "Muestras pequeñas: resultados orientativos, no concluyentes."
+reviewer: null
+gate_status: PENDING

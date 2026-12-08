@@ -1,7 +1,7 @@
 schema_version: 1.0.0
 tasks:
   T01:
-    status: IN_REVIEW
+    status: DONE
     execution_id: 459addbf52b94dc38177dddfd1156737
     evidence:
     - path: tasks/T01/evidence/opportunity-map.md
@@ -10,57 +10,122 @@ tasks:
     - path: tasks/T01/evidence/gate-evidence.yaml
       sha256: 729ed29fa6a9e4b0e698c01a6c8ce8e6628940ac5a937aec9bd17f5d12c8667d
       source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T01/evidence/gate-evidence.yaml
+    - path: tasks/T01/evidence/opportunity-map-2.md
+      sha256: 00d6232802520b984aabfe154e872e0a62bd1b671bd6252c70573b2046097496
+      source: design/ideation/kb-analitica-okf-20261206/opportunity-map.md
     at_risk: null
-    updated_at: '2026-12-06T21:59:43-05:00'
+    updated_at: '2026-12-08T11:06:36-05:00'
     first_started_at: '2026-12-06T21:50:31-05:00'
-    finished_at: null
+    finished_at: '2026-12-08T11:06:36-05:00'
     execution_count: 1
     claude_session: 2b080a19-af54-41b5-8d90-7a3ddc0a4461
   T02:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: DONE
+    execution_id: eab4296069d5445da566b18657a35ad1
+    evidence:
+    - path: tasks/T02/evidence/problem-framing.md
+      sha256: 67e86b7652e833548d57a10a9cfce08dd0bb99969113e2219252b69e0ceb6b13
+      source: design/ideation/kb-analitica-okf-20261206/problem-framing.md
+    - path: tasks/T02/evidence/gate-evidence.yaml
+      sha256: 9507c27e1c9e7577052724d91ac7716ee6c50af69e3ebe3ebed53719d327dfc4
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T02/evidence/gate-evidence.yaml
+    - path: tasks/T02/evidence/problem-framing-2.md
+      sha256: 6d7665c7fea181dd89fe50adeacf92a2ad92bbf8a4a90c6ad4f5baa873861fc9
+      source: design/ideation/kb-analitica-okf-20261206/problem-framing.md
+    - path: tasks/T02/evidence/decision-note.md
+      sha256: 4fad700f95779dd3c33780382a6662de1739eb7f1db5c55ea92ccc87fe07e343
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G2/decision-note.md
     at_risk: null
-    updated_at: '2026-12-06T21:21:23-05:00'
-    first_started_at: null
-    finished_at: null
-    execution_count: 0
+    updated_at: '2026-12-08T11:27:04-05:00'
+    first_started_at: '2026-12-08T11:16:20-05:00'
+    finished_at: '2026-12-08T11:27:04-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T03:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: DONE
+    execution_id: 9363487d4ada4a49890c85d34a45942a
+    evidence:
+    - path: tasks/T03/evidence/concept-portfolio.md
+      sha256: c2f5c4d2c2dd2473b2065c76e589be179a9a7aeb3a7f3581af8ee8dfb8a29dc8
+      source: design/ideation/kb-analitica-okf-20261206/concept-portfolio.md
+    - path: tasks/T03/evidence/gate-evidence.yaml
+      sha256: 3c29d79d2317fb09079b9753d9de200c3f028c8e0500a4558fa0558d4a643b46
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T03/evidence/gate-evidence.yaml
+    - path: tasks/T03/evidence/concept-portfolio-2.md
+      sha256: c918badb6a17a9f0cbb5cd62b53fe4d9c36147e62ba2af2df3c58bb87cca8db2
+      source: design/ideation/kb-analitica-okf-20261206/concept-portfolio.md
+    - path: tasks/T03/evidence/decision-note.md
+      sha256: 3595471d1eb5809dc468864ecfac884388594c31d6d54b5f79c814ecdc037a14
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G3/decision-note.md
     at_risk: null
-    updated_at: '2026-12-06T21:21:23-05:00'
-    first_started_at: null
-    finished_at: null
-    execution_count: 0
+    updated_at: '2026-12-08T11:40:12-05:00'
+    first_started_at: '2026-12-08T11:30:27-05:00'
+    finished_at: '2026-12-08T11:40:12-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T04:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: DONE
+    execution_id: a27d2f74032c49e683e9e3d27610274d
+    evidence:
+    - path: tasks/T04/evidence/solution-concepts.md
+      sha256: b42e8f8a17c02b154516d5e151637579d19285d114a4c9eacf62d1dd38aa1bcb
+      source: design/ideation/kb-analitica-okf-20261206/solution-concepts.md
+    - path: tasks/T04/evidence/gate-evidence.yaml
+      sha256: 78424c3e8968cd48b8870df951f2c24a380565c2205de5faefc2e12f9e5f23ec
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T04/evidence/gate-evidence.yaml
+    - path: tasks/T04/evidence/solution-concepts-2.md
+      sha256: f0f91870fc0355e8b239d89d4f26d7b9017bb8ea46d093c92b68c4dd085fd0cf
+      source: design/ideation/kb-analitica-okf-20261206/solution-concepts.md
+    - path: tasks/T04/evidence/decision-note.md
+      sha256: a83b1a6ea4fb906d26ae85430106608a225df63577ebd877a2afe3a2677b9146
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G4/decision-note.md
     at_risk: null
-    updated_at: '2026-12-06T21:21:23-05:00'
-    first_started_at: null
-    finished_at: null
-    execution_count: 0
+    updated_at: '2026-12-08T11:53:16-05:00'
+    first_started_at: '2026-12-08T11:46:15-05:00'
+    finished_at: '2026-12-08T11:53:16-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T05:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: DONE
+    execution_id: fd5c769429434010896283d497a26ac4
+    evidence:
+    - path: tasks/T05/evidence/experiment-plan.md
+      sha256: c2bf0f7429496989d0e85ca52e4b24895fdf10a7033b5164d7e8a48b571d03a2
+      source: design/ideation/kb-analitica-okf-20261206/experiment-plan.md
+    - path: tasks/T05/evidence/gate-evidence.yaml
+      sha256: 8fff511bf4986564946dc8c912090b763b75a14eb1b1741a870c76128f8090c3
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T05/evidence/gate-evidence.yaml
+    - path: tasks/T05/evidence/experiment-plan.md
+      sha256: c2bf0f7429496989d0e85ca52e4b24895fdf10a7033b5164d7e8a48b571d03a2
+      source: design/ideation/kb-analitica-okf-20261206/experiment-plan.md
+    - path: tasks/T05/evidence/decision-note.md
+      sha256: 1bd2959c7a5d4d90b9371bffc63bdc91f87f86cf7581636e9be3ec5025ae7bdb
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G5/decision-note.md
     at_risk: null
-    updated_at: '2026-12-06T21:21:23-05:00'
-    first_started_at: null
-    finished_at: null
-    execution_count: 0
+    updated_at: '2026-12-08T11:57:17-05:00'
+    first_started_at: '2026-12-08T11:53:47-05:00'
+    finished_at: '2026-12-08T11:57:17-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T06:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: IN_REVIEW
+    execution_id: 54e3988141cc474a91279e8788506fb2
+    evidence:
+    - path: tasks/T06/evidence/requirements-handoff.md
+      sha256: 9903d614ad9cbcfc21c58381c5aa8e18b42362f35a0bc2c45e3c7c2c361fd15d
+      source: design/ideation/kb-analitica-okf-20261206/requirements-handoff.md
+    - path: tasks/T06/evidence/handoff.yaml
+      sha256: 7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc
+      source: design/ideation/kb-analitica-okf-20261206/handoff.yaml
+    - path: tasks/T06/evidence/gate-evidence.yaml
+      sha256: 5c46f7f304fbfa7c8f6d8aff27aa731c8dc2b8f4adbbecd6c8d8eec4726bd54d
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T06/evidence/gate-evidence.yaml
     at_risk: null
-    updated_at: '2026-12-06T21:21:23-05:00'
-    first_started_at: null
+    updated_at: '2026-12-08T11:59:19-05:00'
+    first_started_at: '2026-12-08T11:58:43-05:00'
     finished_at: null
-    execution_count: 0
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
 history:
 - task: T01
   from: PENDING
@@ -74,3 +139,93 @@ history:
   at: '2026-12-06T21:59:43-05:00'
   actor: process:orchestrator
   reason: entrega de T01 para revisión de G1
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T11:06:36-05:00'
+  actor: human:ilver
+  reason: 'Revisión humana de G1: entregable aceptado con condiciones'
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T11:16:20-05:00'
+  actor: human:ilver
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T11:17:07-05:00'
+  actor: process:problem-framing-researcher
+  reason: Entregable G2 listo para revisión humana
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T11:27:04-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G2: entregable aceptado con condiciones'
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T11:30:27-05:00'
+  actor: human:ianache
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T11:31:03-05:00'
+  actor: process:creative-concept-explorer
+  reason: Portafolio G3 listo para revisión humana
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T11:40:12-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G3: portafolio aceptado con condiciones'
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T11:46:15-05:00'
+  actor: human:ianache
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T11:46:45-05:00'
+  actor: process:solution-concept-architect
+  reason: Opciones S1–S4 listas para selección humana en G4
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T11:53:16-05:00'
+  actor: human:ianache
+  reason: Selección humana S1 para primer incremento
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T11:53:47-05:00'
+  actor: human:ianache
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T11:54:19-05:00'
+  actor: process:innovation-experiment-designer
+  reason: Plan de experimentos listo para revisión humana (not-tested)
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T11:57:17-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G5: plan aceptado con condiciones'
+- task: T06
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T11:58:43-05:00'
+  actor: human:ianache
+  reason: null
+- task: T06
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T11:59:19-05:00'
+  actor: process:innovation-requirements-handoff
+  reason: Handoff listo para revisión humana de G6

@@ -1,0 +1,88 @@
+schema_version: 1.0.0
+initiative_id: kb-analitica-okf-20261206
+scenario: greenfield
+product: KBA
+selected_concept_id: S1
+selected_concept_components: [C01, C02, C05, C10]
+sol_path: design/ideation/kb-analitica-okf-20261206/requirements-handoff.md
+evidence_refs:
+  - design/ideation/kb-analitica-okf-20261206/opportunity-map.md
+  - design/ideation/kb-analitica-okf-20261206/problem-framing.md
+  - design/ideation/kb-analitica-okf-20261206/concept-portfolio.md
+  - design/ideation/kb-analitica-okf-20261206/solution-concepts.md
+  - design/ideation/kb-analitica-okf-20261206/experiment-plan.md
+  - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G0/scope.md
+  - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G1/decision-note.md
+  - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G2/decision-note.md
+  - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G3/decision-note.md
+  - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G4/decision-note.md
+  - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G5/decision-note.md
+hypotheses:
+  - id: H1
+    statement: "Al menos el 80 % de BI Analysts localiza definición, objetivo y medición de un KPI en menos de 2 minutos con documento OKF."
+    status: not-tested
+    experiment: E1
+  - id: H2
+    statement: "Al menos 4 de 5 Business Users identifican el objetivo de un KPI en el visor."
+    status: not-tested
+    experiment: E2
+  - id: H3
+    statement: "Tres cambios de prueba completan el flujo develop, release, main con log.md y superseded_by."
+    status: not-tested
+    experiment: E3
+  - id: H4
+    statement: "Los ejemplos con valor esperado detectan el 100 % de errores sembrados."
+    status: not-tested
+    experiment: E4
+experiment_results: []
+open_questions:
+  - "Confirmar umbrales y tamaños de muestra de E1–E4."
+  - "Reclutar participantes para E0–E2 con consentimiento."
+  - "Elegir el repositorio de prueba para E3."
+  - "Verificar la combinación de /spend negativo con fecha (no aplica a S1 sin DuckDB)."
+  - "Definir el criterio de cambio de opción (S1 a S2) y la restricción de acceso a DuckDB si se elige S2."
+constraints:
+  - "Sin fuentes de datos reales en este run (G0)."
+  - "Visualización en Node.js/JavaScript (G0)."
+  - "OKF v0.3 con STD-OKF-001 v0.4.0-stable como gobierno (G0)."
+  - "Repositorio Git central de definiciones; repos GitLab de producto solo como fuentes de medición."
+  - "Flujo git-flow: develop abierto a colaboradores; release y main solo human:ianache."
+  - "Sin mediciones de KPI en S1."
+stakeholders:
+  - role: sponsor
+    identity: "human:ianache (Jefe de Área de Desarrollo)"
+    declared: true
+  - role: user
+    identity: BI Analysts
+    declared: false
+  - role: user
+    identity: Business Users
+    declared: false
+  - role: operator
+    identity: "team:bi-analytics"
+    declared: false
+success_metrics:
+  - "E1: porcentaje de tareas de localización en menos de 2 minutos (umbral propuesto 80 %)."
+  - "E2: participantes que identifican el objetivo (umbral propuesto 4 de 5)."
+  - "E3: cambios de prueba que completan el flujo (umbral propuesto 3 de 3)."
+  - "E4: errores sembrados detectados (umbral propuesto 100 %)."
+rejected_alternatives:
+  - id: S2
+    reason: "Requiere acceso a DuckDB con horas por colaborador y consulta de GitLab no verificada; se mantiene como opción posterior."
+  - id: S3
+    reason: "Depende de aceptación de fichas en lugar de tableros; no incluido en el primer incremento."
+  - id: S4
+    reason: "Mínimo sin resolver P3; línea base, no incremento."
+  - id: C06
+    reason: "Definiciones en repos de producto; sustituido por repo central."
+  - id: C11_central
+    reason: "Base de datos central de KPI descartada; el repo central guarda definiciones, no mediciones."
+human_decision:
+  G1: {actor: "human:ilver", result: APPROVED_WITH_CONDITIONS, declared: true}
+  G2: {actor: "human:ianache", result: APPROVED_WITH_CONDITIONS, declared: true}
+  G3: {actor: "human:ianache", result: APPROVED_WITH_CONDITIONS, declared: true}
+  G4: {actor: "human:ianache", result: APPROVED_WITH_CONDITIONS, selection: S1, declared: true}
+  G5: {actor: "human:ianache", result: APPROVED_WITH_CONDITIONS, declared: true}
+  G6: {actor: null, result: PENDING, declared: false}
+requested_next_skill: af-requirements-orchestrator
+note: "Este handoff no afirma que Requirements haya aceptado nada. Las User Stories y Business Rules no existen aquí; el RCP lo reconstruye el receptor."

@@ -1,0 +1,13 @@
+skill: creative-concept-explorer
+gate: G3
+outcome: CONDITIONAL
+evidence_paths:
+  - design/ideation/kb-analitica-okf-20261206/concept-portfolio.md
+issues:
+  - "Diez conceptos (C01–C10), tres técnicas aplicadas; no validados con usuarios ni datos."
+  - "Encuadre base A con variantes B y C: elección del encuadre pendiente de confirmación humana."
+  - "Privacidad de horas por colaborador (C09) requiere decisión humana."
+  - "Dependencia de que cada repo mantenga sus definiciones (C06, C10) no comprobada con los equipos."
+  - "Accesibilidad de visualizaciones (C03, C04) no evaluada."
+reviewer: null
+gate_status: PENDING

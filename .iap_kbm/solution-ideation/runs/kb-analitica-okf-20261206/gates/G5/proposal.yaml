@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Condiciones de T05 aceptadas por human:ianache
+- Experimentos en not-tested, sin resultados inventados
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G5/decision-note.md
+recorded_at: '2026-12-08T11:57:17-05:00'

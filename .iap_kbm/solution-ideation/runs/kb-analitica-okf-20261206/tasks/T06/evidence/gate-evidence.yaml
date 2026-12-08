@@ -1,0 +1,13 @@
+skill: innovation-requirements-handoff
+gate: G6
+outcome: CONDITIONAL
+evidence_paths:
+  - design/ideation/kb-analitica-okf-20261206/requirements-handoff.md
+  - design/ideation/kb-analitica-okf-20261206/handoff.yaml
+issues:
+  - "Handoff sin User Stories ni Business Rules; el receptor reconstruye el RCP."
+  - "Hipótesis H1–H4 en not-tested; experiment_results vacío."
+  - "Preguntas abiertas: umbrales, reclutamiento, repo de prueba de E3, criterio S1 a S2."
+  - "G6 requiere decisión humana; este handoff no la registra."
+reviewer: null
+gate_status: PENDING

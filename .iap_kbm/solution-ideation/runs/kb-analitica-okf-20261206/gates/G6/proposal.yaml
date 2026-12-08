@@ -1,0 +1,8 @@
+result: CONDITIONAL
+checks:
+- Handoff con concepto, hipótesis, límites, evidencia, riesgos y contrato
+- Hipótesis not-tested, sin resultados inventados
+- Sin User Stories ni Business Rules validadas
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T06/evidence/gate-evidence.yaml
+recorded_at: '2026-12-08T11:59:19-05:00'
