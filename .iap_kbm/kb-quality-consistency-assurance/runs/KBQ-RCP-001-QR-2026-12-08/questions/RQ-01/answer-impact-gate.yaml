@@ -1,0 +1,8 @@
+gate_id: G5
+condition: blocked
+verdict: NOT_READY
+producer_tasks: [T-IMP-001]
+required_outputs: [answer-impact-report.md]
+evidence: [E-001, E-002, E-003, E-004, E-005]
+blocking_findings: [IMP-CONT-001 sobre experiment-plan.md línea 32 y RCP-001 G-06]
+reviewed_by: null

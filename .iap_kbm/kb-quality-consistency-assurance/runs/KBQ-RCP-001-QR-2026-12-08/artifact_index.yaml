@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "source_id": "kb-analitica-okf",
+  "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686",
+  "artifacts": [
+    {
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "sha256": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "path": "design/ideation/kb-analitica-okf-20261206/handoff.yaml",
+      "sha256": "sha256:7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc"
+    },
+    {
+      "path": "design/ideation/kb-analitica-okf-20261206/requirements-handoff.md",
+      "sha256": "sha256:2530567935caa1ce72099a3eed6649a7ed36e72133a859c814d394bbe855f632"
+    },
+    {
+      "path": "codebase/analitica-okf/README.md",
+      "sha256": "sha256:9a0fa779416197b64997dc7629a8f58f6451a2f7860eba52792ecebf122f90c0"
+    },
+    {
+      "path": ".iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md",
+      "sha256": "sha256:04dfd20c5e9c46bec1e6ed7e0f619415abfc687aa14a304927d5099ca6d26e2d"
+    },
+    {
+      "path": "business/context-packs/BCP-001-kb-analitica-kpi.md",
+      "sha256": "sha256:742cdb3b892251fd60ceaa42a23165b70150bafa17db8954469a5319cf9d39c6"
+    },
+    {
+      "path": "business/information-model/IMD-001-kpi-trazable.md",
+      "sha256": "sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f"
+    },
+    {
+      "path": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+      "sha256": "sha256:ebd2102ca58cb84c23b0028e114afb1a40b0b6ddbfd3cc548402e58a51a2c475"
+    },
+    {
+      "path": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+      "sha256": "sha256:bbf1474b350bd084a5eb247523765b76f2a44de4e4edb0538a4e17fac25e67be"
+    },
+    {
+      "path": "requirements/context-packs/user-stories/RCP-001-US-005.md",
+      "sha256": "sha256:39059837a3d370217429053a7032baf4e14bc37346017907729bf5981dd4d7fe"
+    }
+  ],
+  "generation": "mecánico: rutas de evidencia del RCP-001 y sus hashes en el commit indicado"
+}

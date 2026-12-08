@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "source_id": "kb-analitica-okf",
+  "repository": "https://github.com/ianache/incubadora-ideas.git",
+  "branch": "feature/kb-analitica-okf-ideation",
+  "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686",
+  "okf_version": "0.3",
+  "profile": "STD-OKF-001@v0.4.0-stable",
+  "paths": [
+    "design/",
+    "business/",
+    "requirements/",
+    "codebase/analitica-okf/",
+    ".iap_kbm/"
+  ],
+  "limitation": "RCP-001 y business/ están en el commit; requirements/context-packs/user-stories/ NO está commiteado: se cita como fuente de trabajo sin ancla de SHA"
+}

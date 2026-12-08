@@ -4,7 +4,7 @@ ideation_stage: experiment
 id: "KBA-SOL-005"
 title: "Plan de experimentos: validación de S1 (definiciones versionadas y visor de solo lectura)"
 description: "Experimentos de bajo coste y falsables para el primer incremento S1 (C01, C02, C05, C10). Ningún experimento está ejecutado; todos están en estado not-tested. Sin datos reales ni resultados inventados."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -29,7 +29,7 @@ related:
 # Plan de experimentos (S1)
 
 ## Justificación de creación original y fuentes
-Diseño de validación para el incremento S1 de `solution-concepts.md`. Ningún resultado existe todavía: todos los experimentos están en **not-tested**. Las cifras de umbral son propuestas de diseño y deben confirmarse antes de ejecutar.
+Diseño de validación para el incremento S1 de `solution-concepts.md`. Ningún resultado existe todavía: todos los experimentos están en **not-tested**. Las cifras de umbral fueron confirmadas por human:ianache el 2026-12-08 como criterio de paso (RQ-01).
 
 ## Alcance y restricciones
 - Alcance: C01 (definiciones OKF), C02 (visor de árbol), C05 (gobierno por MR), C10 (ejemplos verificables). Excluidos: C03, C04, C07, C08, C09, C11 y DuckDB.
@@ -150,4 +150,4 @@ Diseño de validación para el incremento S1 de `solution-concepts.md`. Ningún 
 
 ## Handoff y trazabilidad
 - Trazabilidad: S1 (G4) → H1–H4 (este plan) → T06 (`innovation-requirements-handoff`, G6), que solo recibirá resultados ejecutados o incertidumbre explícita.
-- Preguntas abiertas: confirmar umbrales, reclutar participantes y elegir el repositorio de prueba para E3.
+- Preguntas abiertas: reclutar participantes. Umbrales confirmados por human:ianache el 2026-12-08 (RQ-01). Repositorio de prueba para E3: merges locales; los MR reales de GitLab quedan fuera de S1 (RQ-03).

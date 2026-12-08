@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686",
+  "edges": [
+    {
+      "from": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+      "to": "business/rules/CTLG-BR.md",
+      "kind": "related"
+    },
+    {
+      "from": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+      "to": "business/information-model/IMD-001-kpi-trazable.md",
+      "kind": "related"
+    },
+    {
+      "from": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+      "to": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+      "kind": "related"
+    },
+    {
+      "from": "requirements/context-packs/user-stories/RCP-001-US-005.md",
+      "to": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+      "kind": "related"
+    },
+    {
+      "from": "requirements/context-packs/user-stories/RCP-001-US-005.md",
+      "to": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+      "kind": "related"
+    },
+    {
+      "from": "business/information-model/IMD-001-kpi-trazable.md",
+      "to": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+      "kind": "related"
+    }
+  ],
+  "generation": "mecánico: referencias 'related' del RCP-001 y de US-005 (la US no está en el commit)"
+}

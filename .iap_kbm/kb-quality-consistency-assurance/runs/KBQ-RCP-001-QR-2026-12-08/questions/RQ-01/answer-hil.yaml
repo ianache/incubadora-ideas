@@ -1,0 +1,9 @@
+schema_version: '1.0'
+question_id: Q-0001
+decision:
+  mode: candidate
+  candidate_id: C-1
+  custom_answer: null
+rationale: 'Decisión declarada por el usuario en la sesión: mantener los umbrales de E1 a E4 tal como están en el plan y confirmarlos como criterio de paso. Sin justificación adicional registrada.'
+decided_by: 'human:ianache (declaración del usuario en la sesión)'
+approved: true

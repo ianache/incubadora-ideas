@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0003",
+  "source": {
+    "source_id": "kb-analitica-okf",
+    "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686"
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:77",
+      "excerpt": "Diseño: dry-run en un repositorio de prueba (no el repo central de producción): tres cambios de definición con MR, aprobación y entrada en log.md.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-002",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:132",
+      "excerpt": "Límites: merges locales, no MR de GitLab. La aprobación de release y main por human:ianache queda en el mensaje del merge; no se impone.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-003",
+      "path": "codebase/analitica-okf/README.md",
+      "location": "line:41",
+      "excerpt": "E3: son merges locales. No hay MR de GitLab ni aprobación real.",
+      "hash": "sha256:9a0fa779416197b64997dc7629a8f58f6451a2f7860eba52792ecebf122f90c0"
+    }
+  ],
+  "gaps": [
+    "No se nombra ningún repositorio de prueba concreto",
+    "No hay regla de GitLab que imponga la aprobación de release y main en el repo de prueba"
+  ],
+  "condition": "complete"
+}

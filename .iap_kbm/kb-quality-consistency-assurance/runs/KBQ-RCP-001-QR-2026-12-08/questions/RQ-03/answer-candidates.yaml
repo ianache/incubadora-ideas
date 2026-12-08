@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0003",
+  "candidates": [
+    {
+      "candidate_id": "C-1",
+      "answer": "Crear un repositorio GitLab de prueba separado del central, con reglas de protección que impongan la aprobación de release y main, y repetir E3 con MR reales.",
+      "evidence_refs": [
+        "E-001",
+        "E-002"
+      ],
+      "condition": "suspected",
+      "confidence": 0.7,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+          "doc_type": null,
+          "summary": "Registrar el repositorio de prueba y la regla de protección usada."
+        }
+      ],
+      "risks": [
+        "Crear un repositorio en GitLab es una acción fuera de la KB que requiere autorización del owner."
+      ]
+    },
+    {
+      "candidate_id": "C-2",
+      "answer": "Mantener E3 con merges locales y declarar H3 cumplida solo en repositorio local.",
+      "evidence_refs": [
+        "E-002",
+        "E-003"
+      ],
+      "condition": "confirmed",
+      "confidence": 0.8,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+          "doc_type": null,
+          "summary": "Mantener H3 como ejecutada solo en sintético (EVD-09) y no como validada con GitLab."
+        }
+      ],
+      "risks": [
+        "La regla de aprobación no queda impuesta; depende de la disciplina del equipo (ver C-03 del RCP)."
+      ]
+    }
+  ],
+  "recommended": null
+}
