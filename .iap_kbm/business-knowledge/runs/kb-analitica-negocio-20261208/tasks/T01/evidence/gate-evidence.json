@@ -1,0 +1,12 @@
+{
+  "gate": "G1",
+  "skill": "biz-context-objectives-analyst",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/context-packs/BCP-001-kb-analitica-kpi.md",
+    "business/objectives/BO-001-trazabilidad-objetivo-kpi.md"
+  ],
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": ["BOQ-01", "BOQ-02"]
+}

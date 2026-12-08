@@ -1,0 +1,19 @@
+{
+  "gate": "G5",
+  "task": "T07",
+  "skill": "biz-scenario-modeler",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md"
+  ],
+  "checks": {
+    "check_scenario": "OK",
+    "validate_okf": "OK (perfil documental; sin aprobación humana)",
+    "links_verified": true,
+    "ids_verified_against": ["business/rules/CTLG-BR.md", "business/information-model/IMD-001-kpi-trazable.md"]
+  },
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": [],
+  "open_questions": ["BSN-Q1 (=IM-Q7, BRISK-02)"]
+}

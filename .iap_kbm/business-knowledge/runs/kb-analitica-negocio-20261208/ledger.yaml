@@ -1,0 +1,493 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: 806ade1c2d094fffac358e64a2c96ec7
+    evidence:
+    - path: tasks/T01/evidence/BCP-001-kb-analitica-kpi.md
+      sha256: 1a86289af297331ebad7bb461474808a0526b356f7681694bd23f33d7dcb43fe
+      source: business/context-packs/BCP-001-kb-analitica-kpi.md
+    - path: tasks/T01/evidence/BO-001-trazabilidad-objetivo-kpi.md
+      sha256: 787c5eaf81bffe720ecd15f5ea5773d229c84a23bcef9ffbf3fbf97c41463274
+      source: business/objectives/BO-001-trazabilidad-objetivo-kpi.md
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: b7c64f57b2aeb9c9878bff05285239948e1ebaa7fe39aa07b5664a241c05048a
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/BCP-001-kb-analitica-kpi.md
+      sha256: 1a86289af297331ebad7bb461474808a0526b356f7681694bd23f33d7dcb43fe
+      source: business/context-packs/BCP-001-kb-analitica-kpi.md
+    - path: tasks/T01/evidence/BO-001-trazabilidad-objetivo-kpi.md
+      sha256: 787c5eaf81bffe720ecd15f5ea5773d229c84a23bcef9ffbf3fbf97c41463274
+      source: business/objectives/BO-001-trazabilidad-objetivo-kpi.md
+    - path: tasks/T01/evidence/decision-note.md
+      sha256: eedb13de89da78e65be94f1e64f950c424b881fbb3223b8fef765620703bd384
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G1/decision-note.md
+    at_risk: null
+    updated_at: '2026-12-08T12:25:46-05:00'
+    first_started_at: '2026-12-08T12:23:40-05:00'
+    finished_at: '2026-12-08T12:25:46-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T02:
+    status: DONE
+    execution_id: d0d701025f0e4f4b9b469df6249c18d1
+    evidence:
+    - path: tasks/T02/evidence/BCAP-001-gestion-definiciones-kpi.md
+      sha256: c51641082f7b7eece770ec2bcbecc48a99a20f4709f33472cbc3f2202f03b642
+      source: business/capabilities/BCAP-001-gestion-definiciones-kpi.md
+    - path: tasks/T02/evidence/BCAP-002-planificacion-y-registro-gitlab.md
+      sha256: 9c808bd639ac346b9bfd271bbd313c0ff03da6fe735e2750ef26d97da0351467
+      source: business/capabilities/BCAP-002-planificacion-y-registro-gitlab.md
+    - path: tasks/T02/evidence/STK-001-patrocinador.md
+      sha256: 0f9b412fb4df0fb35da828921442a3a7900b0fa0fd08ed827cc463ffe33666ce
+      source: business/stakeholders/STK-001-patrocinador.md
+    - path: tasks/T02/evidence/STK-002-equipo-bi.md
+      sha256: 55ce3e36f892bc4058c92aaca73bca0da42dd42966e780f911118f9911b5d106
+      source: business/stakeholders/STK-002-equipo-bi.md
+    - path: tasks/T02/evidence/STK-003-bi-analyst.md
+      sha256: e5c8ccf924941ac2d4ca4f96c4dfc37c50d8f1a9920720359e1c615b48096253
+      source: business/stakeholders/STK-003-bi-analyst.md
+    - path: tasks/T02/evidence/STK-004-business-user.md
+      sha256: 9b9fad8914819a01072e81b8339bd0b20925ee79c0a199c54d8440d3a98715b9
+      source: business/stakeholders/STK-004-business-user.md
+    - path: tasks/T02/evidence/STK-005-equipos-producto.md
+      sha256: 1ce618e2e1c8b75766f8bc2a41eaaee6f69d87891019912be906a6a046d15a8c
+      source: business/stakeholders/STK-005-equipos-producto.md
+    - path: tasks/T02/evidence/gate-evidence.json
+      sha256: 80959dd85ad1a45ee7a37e89654b06bc33df05e7311138346c15362f84c958b9
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T02/evidence/gate-evidence.json
+    - path: tasks/T02/evidence/STK-001-patrocinador.md
+      sha256: 0f9b412fb4df0fb35da828921442a3a7900b0fa0fd08ed827cc463ffe33666ce
+      source: business/stakeholders/STK-001-patrocinador.md
+    - path: tasks/T02/evidence/STK-002-equipo-bi.md
+      sha256: 55ce3e36f892bc4058c92aaca73bca0da42dd42966e780f911118f9911b5d106
+      source: business/stakeholders/STK-002-equipo-bi.md
+    - path: tasks/T02/evidence/STK-003-bi-analyst.md
+      sha256: e5c8ccf924941ac2d4ca4f96c4dfc37c50d8f1a9920720359e1c615b48096253
+      source: business/stakeholders/STK-003-bi-analyst.md
+    - path: tasks/T02/evidence/STK-004-business-user.md
+      sha256: 9b9fad8914819a01072e81b8339bd0b20925ee79c0a199c54d8440d3a98715b9
+      source: business/stakeholders/STK-004-business-user.md
+    - path: tasks/T02/evidence/STK-005-equipos-producto.md
+      sha256: 1ce618e2e1c8b75766f8bc2a41eaaee6f69d87891019912be906a6a046d15a8c
+      source: business/stakeholders/STK-005-equipos-producto.md
+    - path: tasks/T02/evidence/BCAP-001-gestion-definiciones-kpi.md
+      sha256: c51641082f7b7eece770ec2bcbecc48a99a20f4709f33472cbc3f2202f03b642
+      source: business/capabilities/BCAP-001-gestion-definiciones-kpi.md
+    - path: tasks/T02/evidence/BCAP-002-planificacion-y-registro-gitlab.md
+      sha256: 9c808bd639ac346b9bfd271bbd313c0ff03da6fe735e2750ef26d97da0351467
+      source: business/capabilities/BCAP-002-planificacion-y-registro-gitlab.md
+    - path: tasks/T02/evidence/decision-note.md
+      sha256: 280d14076ab1894e03014be41b5f443ed2bbbd164fdc6431e3243f58dfd3fa48
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G2/decision-note.md
+    at_risk: null
+    updated_at: '2026-12-08T13:26:26-05:00'
+    first_started_at: '2026-12-08T12:27:47-05:00'
+    finished_at: '2026-12-08T13:26:26-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T03:
+    status: DONE
+    execution_id: 48c612db62494b7681a5b5d5dcf3c9e1
+    evidence:
+    - path: tasks/T03/evidence/CTLG-TRM.md
+      sha256: 38e62edb664ca59026603ed78eedcc9ecbec6cbc59dfeae6cbaae49d0bcc8861
+      source: business/terms/CTLG-TRM.md
+    - path: tasks/T03/evidence/TRM-001-kpi.md
+      sha256: 94f8ed22b7ddaf5e5b63952578488a209dee8d2a3ea0758550b3f5317c11ef3d
+      source: business/terms/TRM-001-kpi.md
+    - path: tasks/T03/evidence/TRM-002-objetivo-de-negocio.md
+      sha256: d91209fbfe42e0486ce1ff85de3a660e253f23056c1da8e84c9830e7289b277e
+      source: business/terms/TRM-002-objetivo-de-negocio.md
+    - path: tasks/T03/evidence/TRM-003-medicion.md
+      sha256: 4c7b28f12c43f5615b91d2dcf35bca034dd3fbf772297b8444bf5f01b86ce247
+      source: business/terms/TRM-003-medicion.md
+    - path: tasks/T03/evidence/TRM-004-definicion-de-kpi.md
+      sha256: c454c04d2ab6438c28764732694c32c0ec32cf4cdb0a29df58ff9793ceb20338
+      source: business/terms/TRM-004-definicion-de-kpi.md
+    - path: tasks/T03/evidence/TRM-005-repositorio-central-de-definiciones.md
+      sha256: a15269ddcaf59b4759a0011943ce21466a354530dbd50c59685c73f1c9d87e28
+      source: business/terms/TRM-005-repositorio-central-de-definiciones.md
+    - path: tasks/T03/evidence/TRM-006-repositorio-de-producto.md
+      sha256: 7cdb197b3fd42459c29a405affb9f850e437acc5ca0159cce44d3729df86755a
+      source: business/terms/TRM-006-repositorio-de-producto.md
+    - path: tasks/T03/evidence/TRM-007-label-task.md
+      sha256: 673ee879ce9df830d227f4825f5a6cde348d6de2312ab469e6b337263fe2a3c1
+      source: business/terms/TRM-007-label-task.md
+    - path: tasks/T03/evidence/TRM-008-label-user-story.md
+      sha256: c142de7125ab8d1a560a31f650102b3c888fb9ba304de66184b882547681275b
+      source: business/terms/TRM-008-label-user-story.md
+    - path: tasks/T03/evidence/TRM-009-label-bug.md
+      sha256: bd11ed1c4a70f03bf0386b714feef5105fab813e0b1ea842a02efbe31a10a7dc
+      source: business/terms/TRM-009-label-bug.md
+    - path: tasks/T03/evidence/TRM-010-milestone-sprint.md
+      sha256: 99d27edb9add27e30ba9a2237050013375f5b9f91b9a1f25e835944311622d16
+      source: business/terms/TRM-010-milestone-sprint.md
+    - path: tasks/T03/evidence/TRM-011-defectos-escapados.md
+      sha256: d729f5cf52daed5756d00d85aeb6c0d82aaee588d570b93f97bc689c34a88144
+      source: business/terms/TRM-011-defectos-escapados.md
+    - path: tasks/T03/evidence/TRM-012-horas-registradas.md
+      sha256: fb602b22d1f3a82f3a99355766d6cf7253a87b2257541e5c99bea43e9d39eaae
+      source: business/terms/TRM-012-horas-registradas.md
+    - path: tasks/T03/evidence/TRM-013-lead-time.md
+      sha256: ed87f08b04a4c551ea5490df36ede07fd270ea75f07d3115c69bbaa538a4b555
+      source: business/terms/TRM-013-lead-time.md
+    - path: tasks/T03/evidence/TRM-014-sla.md
+      sha256: 339d08d3ccbd76808b7f306d180111507a492d6db2b03ba1cd6df2834b8ee2a9
+      source: business/terms/TRM-014-sla.md
+    - path: tasks/T03/evidence/TRM-015-bi-analyst.md
+      sha256: 8bdd030852892332836ab3dcc5f3ccd808a284a7e06333f6d01127d5be4ba3c1
+      source: business/terms/TRM-015-bi-analyst.md
+    - path: tasks/T03/evidence/TRM-016-business-user.md
+      sha256: 94d8d176b836dd981581f4c3876c7432ac80fd2bbc5270ae0cc73b701b09b03a
+      source: business/terms/TRM-016-business-user.md
+    - path: tasks/T03/evidence/TRM-017-patrocinador.md
+      sha256: d44d1cd2ac57133cd55276fa5728e71deaaf194997ab11e2f5a4f294d1ebf7f2
+      source: business/terms/TRM-017-patrocinador.md
+    - path: tasks/T03/evidence/TRM-018-bcp.md
+      sha256: 234959ae19bd361a8abae5b333db817cda26d92e968d425c13d0569e807ee9c9
+      source: business/terms/TRM-018-bcp.md
+    - path: tasks/T03/evidence/TRM-019-okf.md
+      sha256: 59fefebe4de0a9e8d7aaffdf1f93c41b42bf50fd0be8f2fbfb166482c07d1365
+      source: business/terms/TRM-019-okf.md
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: ce62c05dd9205eb40b20fb856814708372acfbe645f842ddd84d6fcbbd74d5ef
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/CTLG-TRM.md
+      sha256: 38e62edb664ca59026603ed78eedcc9ecbec6cbc59dfeae6cbaae49d0bcc8861
+      source: business/terms/CTLG-TRM.md
+    - path: tasks/T03/evidence/TRM-001-kpi.md
+      sha256: 94f8ed22b7ddaf5e5b63952578488a209dee8d2a3ea0758550b3f5317c11ef3d
+      source: business/terms/TRM-001-kpi.md
+    - path: tasks/T03/evidence/TRM-002-objetivo-de-negocio.md
+      sha256: d91209fbfe42e0486ce1ff85de3a660e253f23056c1da8e84c9830e7289b277e
+      source: business/terms/TRM-002-objetivo-de-negocio.md
+    - path: tasks/T03/evidence/TRM-003-medicion.md
+      sha256: 4c7b28f12c43f5615b91d2dcf35bca034dd3fbf772297b8444bf5f01b86ce247
+      source: business/terms/TRM-003-medicion.md
+    - path: tasks/T03/evidence/TRM-004-definicion-de-kpi.md
+      sha256: c454c04d2ab6438c28764732694c32c0ec32cf4cdb0a29df58ff9793ceb20338
+      source: business/terms/TRM-004-definicion-de-kpi.md
+    - path: tasks/T03/evidence/TRM-005-repositorio-central-de-definiciones.md
+      sha256: a15269ddcaf59b4759a0011943ce21466a354530dbd50c59685c73f1c9d87e28
+      source: business/terms/TRM-005-repositorio-central-de-definiciones.md
+    - path: tasks/T03/evidence/TRM-006-repositorio-de-producto.md
+      sha256: 7cdb197b3fd42459c29a405affb9f850e437acc5ca0159cce44d3729df86755a
+      source: business/terms/TRM-006-repositorio-de-producto.md
+    - path: tasks/T03/evidence/TRM-007-label-task.md
+      sha256: 673ee879ce9df830d227f4825f5a6cde348d6de2312ab469e6b337263fe2a3c1
+      source: business/terms/TRM-007-label-task.md
+    - path: tasks/T03/evidence/TRM-008-label-user-story.md
+      sha256: c142de7125ab8d1a560a31f650102b3c888fb9ba304de66184b882547681275b
+      source: business/terms/TRM-008-label-user-story.md
+    - path: tasks/T03/evidence/TRM-009-label-bug.md
+      sha256: bd11ed1c4a70f03bf0386b714feef5105fab813e0b1ea842a02efbe31a10a7dc
+      source: business/terms/TRM-009-label-bug.md
+    - path: tasks/T03/evidence/TRM-010-milestone-sprint.md
+      sha256: 99d27edb9add27e30ba9a2237050013375f5b9f91b9a1f25e835944311622d16
+      source: business/terms/TRM-010-milestone-sprint.md
+    - path: tasks/T03/evidence/TRM-011-defectos-escapados.md
+      sha256: d729f5cf52daed5756d00d85aeb6c0d82aaee588d570b93f97bc689c34a88144
+      source: business/terms/TRM-011-defectos-escapados.md
+    - path: tasks/T03/evidence/TRM-012-horas-registradas.md
+      sha256: fb602b22d1f3a82f3a99355766d6cf7253a87b2257541e5c99bea43e9d39eaae
+      source: business/terms/TRM-012-horas-registradas.md
+    - path: tasks/T03/evidence/TRM-013-lead-time.md
+      sha256: ed87f08b04a4c551ea5490df36ede07fd270ea75f07d3115c69bbaa538a4b555
+      source: business/terms/TRM-013-lead-time.md
+    - path: tasks/T03/evidence/TRM-014-sla.md
+      sha256: 339d08d3ccbd76808b7f306d180111507a492d6db2b03ba1cd6df2834b8ee2a9
+      source: business/terms/TRM-014-sla.md
+    - path: tasks/T03/evidence/TRM-015-bi-analyst.md
+      sha256: 8bdd030852892332836ab3dcc5f3ccd808a284a7e06333f6d01127d5be4ba3c1
+      source: business/terms/TRM-015-bi-analyst.md
+    - path: tasks/T03/evidence/TRM-016-business-user.md
+      sha256: 94d8d176b836dd981581f4c3876c7432ac80fd2bbc5270ae0cc73b701b09b03a
+      source: business/terms/TRM-016-business-user.md
+    - path: tasks/T03/evidence/TRM-017-patrocinador.md
+      sha256: d44d1cd2ac57133cd55276fa5728e71deaaf194997ab11e2f5a4f294d1ebf7f2
+      source: business/terms/TRM-017-patrocinador.md
+    - path: tasks/T03/evidence/TRM-018-bcp.md
+      sha256: 234959ae19bd361a8abae5b333db817cda26d92e968d425c13d0569e807ee9c9
+      source: business/terms/TRM-018-bcp.md
+    - path: tasks/T03/evidence/TRM-019-okf.md
+      sha256: 59fefebe4de0a9e8d7aaffdf1f93c41b42bf50fd0be8f2fbfb166482c07d1365
+      source: business/terms/TRM-019-okf.md
+    - path: tasks/T03/evidence/decision-note.md
+      sha256: b72e76191c0750ce2d4b7d6bf500a0df851cce085d4dac1e5dcb23e68ce24c8a
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G3/decision-note.md
+    at_risk: null
+    updated_at: '2026-12-08T13:34:03-05:00'
+    first_started_at: '2026-12-08T13:29:29-05:00'
+    finished_at: '2026-12-08T13:34:03-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T04:
+    status: DONE
+    execution_id: 313da1fc25c9441f98cb91bbf9d99eb4
+    evidence:
+    - path: tasks/T04/evidence/BR-001.md
+      sha256: b8e702379dd291765caf492d9bd7fb1df4baf8aac014a25136d6c5cb04c10565
+      source: business/rules/BR-001.md
+    - path: tasks/T04/evidence/BR-002.md
+      sha256: a2ef67c31bcbbb648bc53746a5225f9ea54f519848217bfef0e0c7559e8a04f5
+      source: business/rules/BR-002.md
+    - path: tasks/T04/evidence/BR-003.md
+      sha256: ee2fde146419e4c8d68a3e39d361f44fd25629dd84a29d007ccae007279c5023
+      source: business/rules/BR-003.md
+    - path: tasks/T04/evidence/BR-004.md
+      sha256: ac7040fefbb263cafa9f748f86a28f83d9c2cb9027a3d5b0728be86b86ed264e
+      source: business/rules/BR-004.md
+    - path: tasks/T04/evidence/BR-005.md
+      sha256: 51cac911acfc30ae44ab470af626b5f3a77d35170fd8f4bedb1303f2def6e445
+      source: business/rules/BR-005.md
+    - path: tasks/T04/evidence/BR-006.md
+      sha256: a9ca7220dabee99f10908155715bf8bdee76c953851c31722a5f06db490f1128
+      source: business/rules/BR-006.md
+    - path: tasks/T04/evidence/BR-007.md
+      sha256: 59fc28eb33768a0e28d15417b0bec64d1d8eefb22884e370a4377b5197006625
+      source: business/rules/BR-007.md
+    - path: tasks/T04/evidence/BR-008.md
+      sha256: 1545536e29fad87e8fcaa8a1ae6fbe82b132549af55903c4c8efb92a7b245169
+      source: business/rules/BR-008.md
+    - path: tasks/T04/evidence/BR-009.md
+      sha256: 1a980169d8c944b1015bd50316d065d337d10d0fafb7ed92ee0693ba89b10e03
+      source: business/rules/BR-009.md
+    - path: tasks/T04/evidence/BR-010.md
+      sha256: 108f8f01ff46a6fd4f0c08672c2151f92fc1d0755c9671c997306d59c7f5af00
+      source: business/rules/BR-010.md
+    - path: tasks/T04/evidence/BR-011.md
+      sha256: 9046973199dedb4383ace250bf4dfb22e470f8e2b8643880c0650182efecf0c2
+      source: business/rules/BR-011.md
+    - path: tasks/T04/evidence/CTLG-BR.md
+      sha256: d09c1a4282c836de414cb2c7ea89fc278e5f80049d6b03dbda67a3508bf7512d
+      source: business/rules/CTLG-BR.md
+    - path: tasks/T04/evidence/gate-evidence.json
+      sha256: 97df11ce5f97f4ad8a81dee98e67674d9aa30ee5e579460d1772ea15eaae1598
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T04/evidence/gate-evidence.json
+    - path: tasks/T04/evidence/BR-001.md
+      sha256: b8e702379dd291765caf492d9bd7fb1df4baf8aac014a25136d6c5cb04c10565
+      source: business/rules/BR-001.md
+    - path: tasks/T04/evidence/BR-002.md
+      sha256: a2ef67c31bcbbb648bc53746a5225f9ea54f519848217bfef0e0c7559e8a04f5
+      source: business/rules/BR-002.md
+    - path: tasks/T04/evidence/BR-003.md
+      sha256: ee2fde146419e4c8d68a3e39d361f44fd25629dd84a29d007ccae007279c5023
+      source: business/rules/BR-003.md
+    - path: tasks/T04/evidence/BR-004.md
+      sha256: ac7040fefbb263cafa9f748f86a28f83d9c2cb9027a3d5b0728be86b86ed264e
+      source: business/rules/BR-004.md
+    - path: tasks/T04/evidence/BR-005.md
+      sha256: 51cac911acfc30ae44ab470af626b5f3a77d35170fd8f4bedb1303f2def6e445
+      source: business/rules/BR-005.md
+    - path: tasks/T04/evidence/BR-006.md
+      sha256: a9ca7220dabee99f10908155715bf8bdee76c953851c31722a5f06db490f1128
+      source: business/rules/BR-006.md
+    - path: tasks/T04/evidence/BR-007.md
+      sha256: 59fc28eb33768a0e28d15417b0bec64d1d8eefb22884e370a4377b5197006625
+      source: business/rules/BR-007.md
+    - path: tasks/T04/evidence/BR-008.md
+      sha256: 1545536e29fad87e8fcaa8a1ae6fbe82b132549af55903c4c8efb92a7b245169
+      source: business/rules/BR-008.md
+    - path: tasks/T04/evidence/BR-009.md
+      sha256: 1a980169d8c944b1015bd50316d065d337d10d0fafb7ed92ee0693ba89b10e03
+      source: business/rules/BR-009.md
+    - path: tasks/T04/evidence/BR-010.md
+      sha256: 108f8f01ff46a6fd4f0c08672c2151f92fc1d0755c9671c997306d59c7f5af00
+      source: business/rules/BR-010.md
+    - path: tasks/T04/evidence/BR-011.md
+      sha256: 9046973199dedb4383ace250bf4dfb22e470f8e2b8643880c0650182efecf0c2
+      source: business/rules/BR-011.md
+    - path: tasks/T04/evidence/CTLG-BR.md
+      sha256: d09c1a4282c836de414cb2c7ea89fc278e5f80049d6b03dbda67a3508bf7512d
+      source: business/rules/CTLG-BR.md
+    - path: tasks/T04/evidence/decision-note.md
+      sha256: 682936b39a53696deef1a8120b0f6cdf91e9b3f3e019b29378c3b8f6153bb4d9
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G4/decision-note.md
+    at_risk: null
+    updated_at: '2026-12-08T13:38:16-05:00'
+    first_started_at: '2026-12-08T13:34:38-05:00'
+    finished_at: '2026-12-08T13:38:16-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T05:
+    status: DONE
+    execution_id: 99c81f5b93024047b6e740c1a78b441e
+    evidence:
+    - path: tasks/T05/evidence/IMD-001-kpi-trazable.md
+      sha256: 6d1dcb3ef4b0cd411f91696c9b9a216343028619f7546d104d5ae54ef187611c
+      source: business/information-model/IMD-001-kpi-trazable.md
+    - path: tasks/T05/evidence/gate-evidence.json
+      sha256: c78a4ebccf45f0e82399aa06bdeb2276aeb996a97ae988b19814a27fe7eb7d14
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T05/evidence/gate-evidence.json
+    - path: tasks/T05/evidence/IMD-001-kpi-trazable.md
+      sha256: 6d1dcb3ef4b0cd411f91696c9b9a216343028619f7546d104d5ae54ef187611c
+      source: business/information-model/IMD-001-kpi-trazable.md
+    - path: tasks/T05/evidence/decision-note.md
+      sha256: 473a1e6c42a8e879c8707c76ce438fb38596f3eb2861ef4d9b175e7b846eb5be
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G5/decision-note.md
+    at_risk: null
+    updated_at: '2026-12-08T13:51:57-05:00'
+    first_started_at: '2026-12-08T13:45:25-05:00'
+    finished_at: '2026-12-08T13:51:57-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T07:
+    status: DONE
+    execution_id: 42d0f6ee30154571a1b9aaf471cd0af4
+    evidence:
+    - path: tasks/T07/evidence/gate-evidence.json
+      sha256: d1d0d484579b29962ec6d98f5a48a7fa4b5b1dda93133ddb363945a0627b06f1
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T07/evidence/gate-evidence.json
+    - path: tasks/T07/evidence/gate-evidence.json
+      sha256: d1d0d484579b29962ec6d98f5a48a7fa4b5b1dda93133ddb363945a0627b06f1
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T07/evidence/gate-evidence.json
+    at_risk: null
+    updated_at: '2026-12-08T13:57:20-05:00'
+    first_started_at: '2026-12-08T13:55:12-05:00'
+    finished_at: '2026-12-08T13:57:20-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T06:
+    status: DONE
+    execution_id: 4855cca377024ab3972b2b5c0ec60855
+    evidence:
+    - path: tasks/T06/evidence/gate-evidence.json
+      sha256: 8a1dc0ac675ed4d3c12cc372c1b27d0246fac851e98dd7510786a22857a575e0
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T06/evidence/gate-evidence.json
+    - path: tasks/T06/evidence/gate-evidence.json
+      sha256: 8a1dc0ac675ed4d3c12cc372c1b27d0246fac851e98dd7510786a22857a575e0
+      source: .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T06/evidence/gate-evidence.json
+    at_risk: null
+    updated_at: '2026-12-08T14:00:56-05:00'
+    first_started_at: '2026-12-08T13:59:55-05:00'
+    finished_at: '2026-12-08T14:00:56-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T12:23:40-05:00'
+  actor: human:ianache
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T12:24:34-05:00'
+  actor: process:biz-context-objectives-analyst
+  reason: BCP y BO listos para revisión humana de G1
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T12:25:46-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G1: BCP y BO aceptados con condiciones'
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T12:27:47-05:00'
+  actor: human:ianache
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T12:29:08-05:00'
+  actor: process:biz-stakeholder-capability-mapper
+  reason: STK y BCAP listos para revisión humana de G2
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T13:26:26-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G2: STK y BCAP aceptados con condiciones'
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T13:29:29-05:00'
+  actor: human:ianache
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T13:31:44-05:00'
+  actor: process:biz-glossary-curator
+  reason: Glosario TRM (19 términos) listo para revisión humana de G3
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T13:34:03-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G3: glosario aceptado con condiciones'
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T13:34:38-05:00'
+  actor: human:ianache
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T13:35:47-05:00'
+  actor: process:biz-rules-modeler
+  reason: 11 BR listas para revisión humana de G4
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T13:38:16-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G4: reglas aceptadas con condiciones'
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T13:45:25-05:00'
+  actor: human:ianache
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T13:46:47-05:00'
+  actor: process:biz-information-model-designer
+  reason: IMD-001 listo para revisión humana de G5
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T13:51:57-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G5: IMD aceptado con condiciones'
+- task: T07
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T13:55:12-05:00'
+  actor: human:ianache
+  reason: null
+- task: T07
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T13:57:00-05:00'
+  actor: process:run-core
+  reason: null
+- task: T07
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T13:57:20-05:00'
+  actor: human:ianache
+  reason: null
+- task: T06
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T13:59:55-05:00'
+  actor: human:ianache
+  reason: null
+- task: T06
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T14:00:55-05:00'
+  actor: process:run-core
+  reason: null
+- task: T06
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T14:00:56-05:00'
+  actor: human:ianache
+  reason: null

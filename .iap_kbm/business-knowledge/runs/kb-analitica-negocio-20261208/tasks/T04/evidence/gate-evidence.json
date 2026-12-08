@@ -1,0 +1,13 @@
+{
+  "gate": "G4",
+  "skill": "biz-rules-modeler",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/rules/CTLG-BR.md",
+    "business/rules/BR-001.md",
+    "business/rules/BR-011.md"
+  ],
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": []
+}

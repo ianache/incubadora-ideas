@@ -1,0 +1,6 @@
+actor: human:ianache
+evidence:
+  path: gates/G0/evidence/scope.md
+  sha256: c23d056b85ef860a16eeac5a68af6e86a13aac99b3ad35dbace337fc85446fc9
+at: '2026-12-08T12:22:16-05:00'
+actor_authenticated_by_script: false

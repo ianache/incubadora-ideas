@@ -1,0 +1,6 @@
+result: READY
+checks:
+- Condiciones de T05 aceptadas por human:ianache
+evidence_refs:
+- .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G5/decision-note.md
+recorded_at: '2026-12-08T13:51:57-05:00'
