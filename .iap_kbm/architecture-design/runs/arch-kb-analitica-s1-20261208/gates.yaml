@@ -1,14 +1,42 @@
 G0:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Alcance greenfield aceptado por human:ianache; condiciones en gates/G0/decision-note.md
+    - 'scope.yaml sin fuentes: condición registrada'
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/gates/G0/decision-note.md
+    recorded_at: '2026-12-08T16:42:43-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G0/evidence/decision-note.md
+      sha256: 8414c9b7bb29782635daef5236d9ee70fd2a47a816604daa1e3ed78b1d11551f
+    at: '2026-12-08T16:43:05-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G1:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T01 CONDITIONAL aceptado por human:ianache; condiciones en gates/G1/decision-note.md
+    - validate_okf PASS y validate_pathmap PASS (C4)
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T16:55:37-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G1/evidence/decision-note.md
+      sha256: 23484bade04c63c5a88aa0aca076e12701237126961f79e7240cbebc0bdb3fa2
+    at: '2026-12-08T16:55:37-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/views/c4/C4-KBA-S1-contexto.md
+    sha256: 703ef9c53a6d256282d315529c28df8f88661a90a2e092ece5f0bc4d8b048e3c
   at_risk: null
 G2:
   status: PENDING

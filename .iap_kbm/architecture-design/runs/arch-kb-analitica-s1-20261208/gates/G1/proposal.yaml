@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T01 CONDITIONAL aceptado por human:ianache; condiciones en gates/G1/decision-note.md
+- validate_okf PASS y validate_pathmap PASS (C4)
+evidence_refs:
+- .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+recorded_at: '2026-12-08T16:55:37-05:00'

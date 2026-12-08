@@ -1,6 +1,20 @@
 schema_version: '2.0'
 scenario: greenfield
-sources: []
+sources:
+  - id: RCP-001
+    path: requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md
+    status: stable
+  - id: DSP-001
+    path: requirements/scope-packs/DSP-001-kb-analitica-s1.md
+    status: stable
+  - id: IMP-KBA-S1-001
+    path: requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md
+    status: stable
+  - id: BCP-001
+    path: business/context-packs/BCP-001-kb-analitica-kpi.md
+    status: stable
+  - id: BSN-001
+    path: business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md
+    status: stable
 adr_refs: []
-missing_sources:
-- Add approved sources before G0 approval
+missing_sources: []

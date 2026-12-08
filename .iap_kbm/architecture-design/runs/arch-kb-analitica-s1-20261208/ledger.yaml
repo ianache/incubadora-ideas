@@ -1,14 +1,27 @@
 schema_version: 1.0.0
 tasks:
   T01:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: DONE
+    execution_id: 23769fa0affe413bb0490d572ad9e912
+    evidence:
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: f8dbe0a2e137bd4c703f8554377f9f4f8db550d44a0844bf8de70573eb4c97fc
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/output-manifest.json
+      sha256: 390b00c6f187250bd63dc628f02a4c467474e031450a8fb56da1359754bbef2e
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/output-manifest.json
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: f8dbe0a2e137bd4c703f8554377f9f4f8db550d44a0844bf8de70573eb4c97fc
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/output-manifest.json
+      sha256: 390b00c6f187250bd63dc628f02a4c467474e031450a8fb56da1359754bbef2e
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/output-manifest.json
     at_risk: null
-    updated_at: '2026-12-08T16:40:49-05:00'
-    first_started_at: null
-    finished_at: null
-    execution_count: 0
+    updated_at: '2026-12-08T16:47:18-05:00'
+    first_started_at: '2026-12-08T16:46:23-05:00'
+    finished_at: '2026-12-08T16:47:18-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T02:
     status: PENDING
     execution_id: null
@@ -36,4 +49,22 @@ tasks:
     first_started_at: null
     finished_at: null
     execution_count: 0
-history: []
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T16:46:23-05:00'
+  actor: human:ianache
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T16:47:18-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T16:47:18-05:00'
+  actor: human:ianache
+  reason: null

@@ -1,0 +1,18 @@
+{
+  "producer": "architecture-context-and-evidence-designer",
+  "gate": "G1",
+  "status": "draft",
+  "inputs": [
+    {"id": "RCP-001", "path": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md", "status": "stable"},
+    {"id": "DSP-001", "path": "requirements/scope-packs/DSP-001-kb-analitica-s1.md", "status": "stable"},
+    {"id": "IMP-KBA-S1-001", "path": "requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md", "status": "stable"},
+    {"id": "BSN-001", "path": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md", "status": "stable"},
+    {"id": "IMD-001", "path": "business/information-model/IMD-001-kpi-trazable.md", "status": "stable"}
+  ],
+  "outputs": [
+    {"type": "C4", "id": "KBA-C4-CTX-001", "path": "architecture/views/c4/C4-KBA-S1-contexto.md", "status": "draft", "validate_okf": "PASS", "validate_pathmap": "PASS"}
+  ],
+  "sources": ["RCP-001", "DSP-001", "IMP-KBA-S1-001", "BSN-001", "IMD-001"],
+  "open_questions": ["RQ-05 / IM-Q7 (delegación de aprobación)", "RQ-06 / IM-Q8 (MR cerrado sin aprobar)", "I-13 (formato de log.md)", "Tecnología del visor (decisión de arquitectura)"],
+  "blocked_types": [{"type": "RCP", "reason": "no mapeado en pathmap.json; el pathmap prohíbe generar RCP desde arquitectura (es propiedad de requisitos)"}]
+}

@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Alcance greenfield aceptado por human:ianache; condiciones en gates/G0/decision-note.md
+- 'scope.yaml sin fuentes: condición registrada'
+evidence_refs:
+- .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/gates/G0/decision-note.md
+recorded_at: '2026-12-08T16:42:43-05:00'
