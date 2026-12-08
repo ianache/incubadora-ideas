@@ -1,0 +1,102 @@
+schema_version: 1.0.0
+run_id: kb-analitica-okf-re-20261208
+revision: 0
+tasks:
+- id: T01
+  skill: af-evidence-context-designer
+  gate: G1
+  depends_on: []
+  requires_gates:
+  - G0
+  outputs:
+  - type: RCP
+    path: requirements/context-packs
+- id: T02
+  skill: af-user-story-designer
+  gate: G3
+  depends_on:
+  - T01
+  requires_gates:
+  - G2
+  outputs:
+  - type: US
+    path: requirements/context-packs/user-stories
+  - type: EPC
+    path: requirements/context-packs/epics
+- id: T03
+  skill: af-acceptance-quality-reviewer
+  gate: G4
+  depends_on:
+  - T02
+  requires_gates:
+  - G3
+  outputs:
+  - type: acceptance-review
+    path: requirements/acceptance-review
+- id: T04
+  skill: af-functional-impact-mapper
+  gate: G5
+  depends_on:
+  - T03
+  requires_gates:
+  - G4
+  outputs:
+  - type: IMP
+    path: requirements/impact-analysis
+- id: T05
+  skill: af-requirements-pack-publisher
+  gate: G6
+  depends_on:
+  - T04
+  requires_gates:
+  - G5
+  outputs:
+  - type: DSP
+    path: requirements/scope-packs
+gates:
+- id: G0
+  title: G0
+  after: []
+  proposal: optional
+  requires: []
+- id: G1
+  title: G1
+  after:
+  - T01
+  proposal: optional
+  requires:
+  - G0
+- id: G2
+  title: G2
+  after: []
+  proposal: optional
+  requires:
+  - G1
+- id: G3
+  title: G3
+  after:
+  - T02
+  proposal: optional
+  requires:
+  - G2
+- id: G4
+  title: G4
+  after:
+  - T03
+  proposal: optional
+  requires:
+  - G3
+- id: G5
+  title: G5
+  after:
+  - T04
+  proposal: optional
+  requires:
+  - G4
+- id: G6
+  title: G6
+  after:
+  - T05
+  proposal: optional
+  requires:
+  - G5

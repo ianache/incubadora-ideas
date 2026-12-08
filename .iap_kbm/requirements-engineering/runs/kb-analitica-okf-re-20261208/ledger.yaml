@@ -1,0 +1,73 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: db55e62ec5774c88af736cddb1381801
+    evidence:
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: 99e4ba44eac150393a5930ad867596410b5c1b1e30b64e37070569a5daccd527
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: 99e4ba44eac150393a5930ad867596410b5c1b1e30b64e37070569a5daccd527
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T01/evidence/gate-evidence.json
+    at_risk: null
+    updated_at: '2026-12-08T14:10:10-05:00'
+    first_started_at: '2026-12-08T14:08:54-05:00'
+    finished_at: '2026-12-08T14:10:10-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T02:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-08T12:19:42-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T03:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-08T12:19:42-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T04:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-08T12:19:42-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+  T05:
+    status: PENDING
+    execution_id: null
+    evidence: []
+    at_risk: null
+    updated_at: '2026-12-08T12:19:42-05:00'
+    first_started_at: null
+    finished_at: null
+    execution_count: 0
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T14:08:54-05:00'
+  actor: human:ianache
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T14:10:10-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T14:10:10-05:00'
+  actor: human:ianache
+  reason: null

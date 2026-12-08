@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Alcance S1 aceptado tal como está por human:ianache
+- 'Bloqueo G2 pendiente: se elige opción A (business-knowledge primero)'
+evidence_refs:
+- .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md
+recorded_at: '2026-12-08T12:21:09-05:00'

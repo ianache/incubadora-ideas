@@ -1,0 +1,25 @@
+{
+  "gate": "G1",
+  "task": "T01",
+  "skill": "af-evidence-context-designer",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md"
+  ],
+  "evidence_register": {
+    "EVD-01": "hecho (decisión humana)", "EVD-02": "hecho (decisión humana)",
+    "EVD-03": "hecho", "EVD-04": "hecho", "EVD-05": "hecho", "EVD-06": "hecho",
+    "EVD-07": "hipótesis not-tested (E1)", "EVD-08": "hipótesis not-tested (E2)",
+    "EVD-09": "ejecutada, sintética (E3)", "EVD-10": "ejecutada, sintética (E4)",
+    "EVD-11": "supuesto de dominio", "EVD-12": "decisión humana"
+  },
+  "contradictions": ["C-01", "C-02", "C-03"],
+  "gaps": ["G-01", "G-02", "G-03", "G-04", "G-05", "G-06", "G-07", "G-08", "G-09", "G-10", "G-11"],
+  "checks": {
+    "validate_okf": "OK (perfil documental; sin aprobación humana)",
+    "validate_pathmap": "valid: true (type RCP)"
+  },
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": ["RQ-05 (BRISK-02)"]
+}
