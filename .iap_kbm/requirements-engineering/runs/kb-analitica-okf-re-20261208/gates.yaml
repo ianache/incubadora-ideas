@@ -59,10 +59,47 @@ G2:
   artifacts: []
   at_risk: null
 G3:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T02 CONDITIONAL aceptado por human:ianache; condiciones en gates/G3/decision-note.md
+    - validate_okf 12/12 OK; us_ids check 0 errores
+    evidence_refs:
+    - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T02/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T15:53:45-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G3/evidence/decision-note.md
+      sha256: f25542eb826b8541a0f88baecccfa28964a785608b2af471d19065c28e90ada0
+    at: '2026-12-08T15:53:45-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/context-packs/user-stories/RCP-001-US-001.md
+    sha256: 919c5169f58c39a23ec8df3f52a64341359c64cdbda72d97c87bc7ab0a75302c
+  - path: requirements/context-packs/user-stories/RCP-001-US-002.md
+    sha256: 59c2aee53f2667ec51d7cadeeaa79c09d026200e608c200e6d45b000f13ecdd2
+  - path: requirements/context-packs/user-stories/RCP-001-US-003.md
+    sha256: 93fc113cb2c91ce0dc1f81b15a60a95de7cd612780089e22d64f3f7a0686f32f
+  - path: requirements/context-packs/user-stories/RCP-001-US-004.md
+    sha256: e977f01d5f036cd85d4b945ebb91b1e0e66a32c21383b2fddf185836a667778b
+  - path: requirements/context-packs/user-stories/RCP-001-US-005.md
+    sha256: c557f9d3a170a13e089e82cb93f5efb0a7b4a81874c82da2794b4825c4e76bf2
+  - path: requirements/context-packs/user-stories/RCP-001-US-006.md
+    sha256: 63523a814631b7ac820590e40264107e802a5742df985ddacdf9c62c2fce9735
+  - path: requirements/context-packs/user-stories/RCP-001-US-007.md
+    sha256: 49e69893b7d04dc9c970fc63cdb29470f95854043a30aaf0125d12bdb70eb91f
+  - path: requirements/context-packs/user-stories/RCP-001-US-008.md
+    sha256: 8e8b5c03a06529a9f2503dacdefa9d39f2165f5f04dda21e464595d5798f9737
+  - path: requirements/context-packs/user-stories/RCP-001-US-009.md
+    sha256: a038f8de17a6820d3258790d481cde169a07012dbc95d759cd3ffef114e3cb7c
+  - path: requirements/context-packs/epics/RCP-001-EPC-001.md
+    sha256: fd3a86d9f1928bb73a1d6d348751092a33f7a8183beeaec07ba5b23c14f2b1bd
+  - path: requirements/context-packs/epics/RCP-001-EPC-002.md
+    sha256: d9b22a705d59158a5eff846938fc5308cd63e27212ec4e24a1f3f3d56ef0c260
+  - path: requirements/context-packs/epics/RCP-001-EPC-003.md
+    sha256: a9097256de165924002d9eafdd91a748a231a2198e4094d297e967948f88ecc5
   at_risk: null
 G4:
   status: PENDING
