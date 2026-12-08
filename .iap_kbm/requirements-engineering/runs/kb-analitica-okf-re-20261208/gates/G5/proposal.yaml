@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T04 CONDITIONAL aceptado por human:ianache; condiciones en gates/G5/decision-note.md
+- validate_okf y validate_pathmap OK para IMP
+evidence_refs:
+- .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T04/evidence/gate-evidence.json
+recorded_at: '2026-12-08T16:00:54-05:00'

@@ -122,10 +122,25 @@ G4:
   artifacts: []
   at_risk: null
 G5:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T04 CONDITIONAL aceptado por human:ianache; condiciones en gates/G5/decision-note.md
+    - validate_okf y validate_pathmap OK para IMP
+    evidence_refs:
+    - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T04/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T16:00:54-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G5/evidence/decision-note.md
+      sha256: 0153694e3619cf202f3de8c2a8c7574f8c51f3c1be51a40087ada81f7bbac123
+    at: '2026-12-08T16:00:54-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md
+    sha256: 9baaf8177c12d34312e986c14239fd06d756eacf3ce7ba55b372afb51fea0b3b
   at_risk: null
 G6:
   status: PENDING

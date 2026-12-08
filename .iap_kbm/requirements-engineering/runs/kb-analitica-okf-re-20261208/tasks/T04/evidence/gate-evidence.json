@@ -1,0 +1,17 @@
+{
+  "gate": "G5",
+  "task": "T04",
+  "skill": "af-functional-impact-mapper",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md"
+  ],
+  "checks": {
+    "validate_okf": "OK (perfil documental; sin aprobación humana)",
+    "validate_pathmap": "valid: true (type IMP)"
+  },
+  "impacts": {"total": 14, "confirmado": 9, "inferido": 0, "hipotetico": 5},
+  "blocking": ["I-01, I-02, I-04 (documentos stable y contradicción C-01 pendientes)", "I-06 a I-09 (dependen de RQ-05 y RQ-06)"],
+  "reviewer": null,
+  "approved": false
+}
