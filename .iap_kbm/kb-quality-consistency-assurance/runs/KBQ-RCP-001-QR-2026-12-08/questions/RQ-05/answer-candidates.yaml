@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0005",
+  "candidates": [
+    {
+      "candidate_id": "C-1",
+      "answer": "No delegar: mantener human:ianache como único aprobador de release y main, como establece la restricción vigente.",
+      "evidence_refs": [
+        "E-001",
+        "E-002",
+        "E-005"
+      ],
+      "condition": "confirmed",
+      "confidence": 0.85,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "business/context-packs/BCP-001-kb-analitica-kpi.md",
+          "doc_type": null,
+          "summary": "Cerrar BRISK-02 con la decisión de no delegar; actualizar IM-Q7 y BSN-Q1."
+        }
+      ],
+      "risks": [
+        "Cuello de botella y punto único de decisión (BRISK-02)."
+      ]
+    },
+    {
+      "candidate_id": "C-2",
+      "answer": "Delegar la aprobación de release en un segundo aprobador humano designado por human:ianache, manteniendo main solo para human:ianache.",
+      "evidence_refs": [
+        "E-001",
+        "E-003"
+      ],
+      "condition": "suspected",
+      "confidence": 0.5,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "business/information-model/IMD-001-kpi-trazable.md",
+          "doc_type": null,
+          "summary": "Cambiar T-DEFINICION-02 para aceptar un aprobador de release distinto y registrar al delegado."
+        },
+        {
+          "action": "amend",
+          "path": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+          "doc_type": null,
+          "summary": "Cambiar el actor del paso 3 de BSN-001."
+        }
+      ],
+      "risks": [
+        "Cambia BR-002 y las historias US-005; el cambio afecta a documentos stable (requiere reaprobación)."
+      ]
+    },
+    {
+      "candidate_id": "C-3",
+      "answer": "Delegar en general, con regla de gobierno registrada en BR-002.",
+      "evidence_refs": [
+        "E-002"
+      ],
+      "condition": "unverified",
+      "confidence": 0.3,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "business/rules/BR-002.md",
+          "doc_type": null,
+          "summary": "Añadir la regla de delegación y su criterio de revocación."
+        }
+      ],
+      "risks": [
+        "Ninguna fuente define la regla de delegación; sería una decisión de gobierno sin evidencia."
+      ]
+    }
+  ],
+  "recommended": null
+}

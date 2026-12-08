@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0002",
+  "source": {
+    "source_id": "kb-analitica-okf",
+    "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686"
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:38",
+      "excerpt": "Participantes: BI Analysts y Business Users, con consentimiento informado. No se usan datos personales reales.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-002",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:57",
+      "excerpt": "Coste: bajo. Ética: consentimiento; sin datos reales.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-003",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:64",
+      "excerpt": "Muestra: 5 BI Analysts (mismos que E0, para comparar). Razón: diseño de comparación pareada.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-004",
+      "path": "design/ideation/kb-analitica-okf-20261206/requirements-handoff.md",
+      "location": "line:73",
+      "excerpt": "Reclutar participantes para E0–E2 con consentimiento; pendiente de decisión.",
+      "hash": "sha256:2530567935caa1ce72099a3eed6649a7ed36e72133a859c814d394bbe855f632"
+    }
+  ],
+  "gaps": [
+    "No hay lista de participantes ni fecha de reclutamiento",
+    "No hay constancia de consentimiento firmado"
+  ],
+  "condition": "complete"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0004",
+  "candidates": [
+    {
+      "candidate_id": "C-1",
+      "answer": "No añadir fuentes en S1: el alcance es sin datos reales y la lectura de GitLab queda para S2.",
+      "evidence_refs": [
+        "E-001",
+        "E-003"
+      ],
+      "condition": "confirmed",
+      "confidence": 0.8,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": ".iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md",
+          "doc_type": null,
+          "summary": "Registrar la decisión de no añadir fuentes en S1."
+        }
+      ],
+      "risks": [
+        "Sin fuentes reales, las historias de S1 se basan en la definición de ejemplos y no en uso real."
+      ]
+    },
+    {
+      "candidate_id": "C-2",
+      "answer": "Autorizar acceso de solo lectura a un repositorio GitLab de producto para verificar la convención de labels y milestone (IM-Q3).",
+      "evidence_refs": [
+        "E-001",
+        "E-004"
+      ],
+      "condition": "unverified",
+      "confidence": 0.5,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": ".iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md",
+          "doc_type": null,
+          "summary": "Añadir la fuente autorizada y su alcance de lectura."
+        }
+      ],
+      "risks": [
+        "Acceso a datos de producto fuera del alcance S1; requiere autorización explícita del owner."
+      ]
+    }
+  ],
+  "recommended": null
+}

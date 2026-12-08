@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0005",
+  "source": {
+    "source_id": "kb-analitica-okf",
+    "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686"
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "path": "design/ideation/kb-analitica-okf-20261206/handoff.yaml",
+      "location": "constraints",
+      "excerpt": "Flujo git-flow: develop abierto a colaboradores; release y main solo human:ianache.",
+      "hash": "sha256:7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc"
+    },
+    {
+      "id": "E-002",
+      "path": "business/context-packs/BCP-001-kb-analitica-kpi.md",
+      "location": "line:76",
+      "excerpt": "BRISK-02: Un único aprobador de release y main crea un cuello de botella y un punto único de decisión. Tratamiento: decisión humana sobre delegación.",
+      "hash": "sha256:742cdb3b892251fd60ceaa42a23165b70150bafa17db8954469a5319cf9d39c6"
+    },
+    {
+      "id": "E-003",
+      "path": "business/information-model/IMD-001-kpi-trazable.md",
+      "location": "line:177",
+      "excerpt": "T-DEFINICION-02: EN_CAMBIO → EN_RELEASE al aprobar el merge request (patrocinador). Pregunta IM-Q7.",
+      "hash": "sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f"
+    },
+    {
+      "id": "E-004",
+      "path": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+      "location": "line:107",
+      "excerpt": "Release y main solo las aprueba el patrocinador: decisión, media (BRISK-02 pendiente).",
+      "hash": "sha256:ebd2102ca58cb84c23b0028e114afb1a40b0b6ddbfd3cc548402e58a51a2c475"
+    },
+    {
+      "id": "E-005",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:81",
+      "excerpt": "Decisión de acceso: solo human:ianache aprueba release y main, también en el dry-run.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    }
+  ],
+  "gaps": [
+    "Ninguna fuente nombra a un delegado posible",
+    "La regla no está impuesta técnicamente (README-EXP, línea 41)"
+  ],
+  "condition": "complete"
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0002",
+  "candidates": [
+    {
+      "candidate_id": "C-1",
+      "answer": "Reclutar 5 BI Analysts para E0 y E2 con consentimiento informado y sin datos reales, según el diseño pareado del plan.",
+      "evidence_refs": [
+        "E-001",
+        "E-003"
+      ],
+      "condition": "suspected",
+      "confidence": 0.6,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+          "doc_type": null,
+          "summary": "Registrar participantes confirmados y el estado del consentimiento (sin datos personales en la KB)."
+        }
+      ],
+      "risks": [
+        "Tratamiento de datos personales de participantes: el consentimiento debe guardarse fuera de la KB."
+      ]
+    },
+    {
+      "candidate_id": "C-2",
+      "answer": "Posponer E0 a E2 y dejar H1 y H2 como not-tested en el RCP hasta tener participantes.",
+      "evidence_refs": [
+        "E-001"
+      ],
+      "condition": "confirmed",
+      "confidence": 0.8,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md",
+          "doc_type": null,
+          "summary": "Mantener H1 y H2 como hipótesis no validadas en EVD-07 y EVD-08."
+        }
+      ],
+      "risks": [
+        "Los requisitos de visor (US-002, US-003) quedan sin validación de usuario."
+      ]
+    }
+  ],
+  "recommended": null
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0004",
+  "source": {
+    "source_id": "kb-analitica-okf",
+    "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686"
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "path": ".iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md",
+      "location": "line:28-29",
+      "excerpt": "Fuentes no autorizadas o no disponibles: sin conexión a GitLab ni lectura de issues reales; sin datos reales de negocio.",
+      "hash": "sha256:04dfd20c5e9c46bec1e6ed7e0f619415abfc687aa14a304927d5099ca6d26e2d"
+    },
+    {
+      "id": "E-002",
+      "path": ".iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md",
+      "location": "line:41",
+      "excerpt": "¿Hay fuentes adicionales autorizadas (p. ej., acceso de solo lectura a un repo GitLab de producto)?",
+      "hash": "sha256:04dfd20c5e9c46bec1e6ed7e0f619415abfc687aa14a304927d5099ca6d26e2d"
+    },
+    {
+      "id": "E-003",
+      "path": "design/ideation/kb-analitica-okf-20261206/handoff.yaml",
+      "location": "constraints",
+      "excerpt": "Sin fuentes de datos reales en este run (G0).",
+      "hash": "sha256:7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc"
+    },
+    {
+      "id": "E-004",
+      "path": "design/ideation/kb-analitica-okf-20261206/handoff.yaml",
+      "location": "S2",
+      "excerpt": "S2 requiere acceso a DuckDB con horas por colaborador y consulta de GitLab no verificada; se mantiene como opción posterior.",
+      "hash": "sha256:7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc"
+    }
+  ],
+  "gaps": [
+    "No hay autorización registrada para leer un repo GitLab de producto",
+    "La consulta de GitLab no está verificada (handoff.yaml, S2)"
+  ],
+  "condition": "complete"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0006",
+  "source": {
+    "source_id": "kb-analitica-okf",
+    "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686"
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "path": "business/information-model/IMD-001-kpi-trazable.md",
+      "location": "line:180",
+      "excerpt": "T-DEFINICION-05: EN_CAMBIO → [*] cuando el MR se cierra sin aprobar. Se descarta el cambio. INFERENCE (no hay regla explícita de descarte). Pregunta IM-Q8.",
+      "hash": "sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f"
+    },
+    {
+      "id": "E-002",
+      "path": "business/information-model/IMD-001-kpi-trazable.md",
+      "location": "line:193",
+      "excerpt": "IM-Q8: ¿Qué pasa con un merge request cerrado sin aprobar? No hay regla de descarte.",
+      "hash": "sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f"
+    },
+    {
+      "id": "E-003",
+      "path": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+      "location": "line:80",
+      "excerpt": "Cerrado sin aprobar: el cambio se descarta desde EN_CAMBIO. Regla de descarte no definida en fuentes (IM-Q8).",
+      "hash": "sha256:ebd2102ca58cb84c23b0028e114afb1a40b0b6ddbfd3cc548402e58a51a2c475"
+    },
+    {
+      "id": "E-004",
+      "path": "requirements/context-packs/user-stories/RCP-001-US-005.md",
+      "location": "CA-4",
+      "excerpt": "Un MR cerrado sin aprobar no tiene regla de descarte definida (IM-Q8). No se asume ninguna.",
+      "hash": "sha256:39059837a3d370217429053a7032baf4e14bc37346017907729bf5981dd4d7fe"
+    }
+  ],
+  "gaps": [
+    "No hay regla de reapertura ni de motivo de cierre",
+    "BR-002 no define el descarte (la inferencia viene del IMD)"
+  ],
+  "condition": "complete"
+}
