@@ -1,0 +1,13 @@
+{
+  "gate": "G4",
+  "task": "T03",
+  "skill": "af-acceptance-quality-reviewer",
+  "readiness": "NOT_READY",
+  "evidence_paths": [
+    ".iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/acceptance-review.yaml"
+  ],
+  "coverage": {"stories": 9, "criteria_total": 28, "given_when_then": 17},
+  "blocking": ["RCP-001-US-005 (RQ-05/IM-Q7, IM-Q8)", "RCP-001-US-007 (formato de log.md)"],
+  "reviewer": null,
+  "approved": false
+}

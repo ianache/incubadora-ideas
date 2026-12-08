@@ -1,0 +1,61 @@
+schema_version: '1.0'
+run_id: kb-analitica-okf-re-20261208
+task: T03
+gate: G4
+reviewer_skill: af-acceptance-quality-reviewer
+scope: 9 US de RCP-001 (G3 aprobado con condiciones)
+note: >
+  Las historias están en stable tras G3. La revisión no las modifica: los hallazgos se
+  devuelven como payload al orchestrator. Cambiar una historia reabre G3.
+coverage:
+  stories: 9
+  criteria_total: 28
+  criteria_given_when_then: 17
+  criteria_not_given_when_then: 11
+  criteria_untestable_as_written: 3       # US-005 CA-3, US-005 CA-4, US-007 CA-3
+  criteria_blocked_by_open_decision: 6    # US-002 CA-3, US-003 CA-3, US-005 CA-3, US-005 CA-4, US-007 CA-2, US-007 CA-3
+  criteria_evidence_not_behaviour: 2      # US-004 CA-3, US-006 CA-3
+stories:
+  - id: RCP-001-US-001
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-1, kind: testability, severity: medium, text: "'ve su definición completa' no define qué campos componen la definición."}
+      - {criterion: CA-3, kind: format, severity: low, text: "No está en forma Dado/Cuando/Entonces."}
+  - id: RCP-001-US-002
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-3, kind: blocked, severity: medium, text: "Depende de IM-Q2 (cardinalidad). No es verificable mientras esté abierta."}
+  - id: RCP-001-US-003
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-2, kind: format, severity: low, text: "Sin forma Dado/Cuando/Entonces."}
+      - {criterion: CA-3, kind: blocked, severity: medium, text: "Depende de BOQ-03. Sin negativo para KPI sin objetivo."}
+  - id: RCP-001-US-004
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-3, kind: evidence, severity: medium, text: "Es resultado de E3, no un criterio de comportamiento. Debe reformularse como criterio o sacarse del listado."}
+  - id: RCP-001-US-005
+    readiness: NOT_READY
+    findings:
+      - {criterion: CA-3, kind: testability, severity: high, text: "'Ningún otro actor puede aprobar' no es verificable: E3 registra que la regla no se impone técnicamente (README-EXP, línea 41). Bloqueado por RQ-05 / IM-Q7."}
+      - {criterion: CA-4, kind: testability, severity: high, text: "'No se asume ninguna' es una declaración de ausencia, no un comportamiento. Bloqueado por IM-Q8 / RQ-06."}
+  - id: RCP-001-US-006
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-3, kind: evidence, severity: medium, text: "Es resultado de E3, no criterio de comportamiento."}
+  - id: RCP-001-US-007
+    readiness: NOT_READY
+    findings:
+      - {criterion: CA-2, kind: blocked, severity: high, text: "No es verificable sin definir el formato de la entrada de log.md. Bloqueado por fuente pendiente (G-05)."}
+      - {criterion: CA-3, kind: testability, severity: high, text: "Declaración de ausencia; sin comportamiento verificable."}
+  - id: RCP-001-US-008
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-1, kind: observability, severity: low, text: "'se reporta' no define el canal de reporte (salida, código de retorno o formato)."}
+      - {criterion: DoR, kind: validation, severity: medium, text: "H4 validada solo en sintético; declarado en el RCP."}
+  - id: RCP-001-US-009
+    readiness: CONDITIONAL
+    findings:
+      - {criterion: CA-3, kind: format, severity: low, text: "Sin forma Dado/Cuando/Entonces."}
+verdict_global: NOT_READY
+verdict_rule: "Dos historias NOT_READY (US-005 y US-007) por criterios no verificables bloqueados por decisiones de negocio pendientes."

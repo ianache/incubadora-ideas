@@ -14,3 +14,8 @@
 {"task": "T02", "to": "DONE", "at": "2026-12-08T14:27:19-05:00"}
 {"gate": "G3", "proposed": "READY", "at": "2026-12-08T15:53:45-05:00"}
 {"gate": "G3", "approved_by": "human:ianache", "at": "2026-12-08T15:53:45-05:00"}
+{"task": "T03", "to": "IN_PROGRESS", "at": "2026-12-08T15:55:45-05:00"}
+{"task": "T03", "to": "IN_REVIEW", "at": "2026-12-08T15:56:23-05:00"}
+{"task": "T03", "to": "DONE", "at": "2026-12-08T15:56:23-05:00"}
+{"gate": "G4", "proposed": "READY", "at": "2026-12-08T15:57:01-05:00"}
+{"gate": "G4", "approved_by": "human:ianache", "at": "2026-12-08T15:57:02-05:00"}

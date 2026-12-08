@@ -102,9 +102,23 @@ G3:
     sha256: a9097256de165924002d9eafdd91a748a231a2198e4094d297e967948f88ecc5
   at_risk: null
 G4:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T03 NOT_READY aceptado por human:ianache; US-005 y US-007 bloqueadas; condiciones
+      en gates/G4/decision-note.md
+    - 'acceptance-review.yaml: 9 US, 28 criterios revisados'
+    evidence_refs:
+    - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T15:57:01-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G4/evidence/decision-note.md
+      sha256: 39ce0d50a1554c5d0940ebb483e7ae6e36399f127eade06c3e3afab9cc78e112
+    at: '2026-12-08T15:57:02-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G5:
