@@ -1,8 +1,7 @@
-result: CONDITIONAL
+result: READY
 checks:
-- Handoff con concepto, hipótesis, límites, evidencia, riesgos y contrato
-- Hipótesis not-tested, sin resultados inventados
-- Sin User Stories ni Business Rules validadas
+- Condiciones de T06 aceptadas por human:ianache; ver decision-note
+- Handoff sin historias de usuario ni reglas validadas
 evidence_refs:
-- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T06/evidence/gate-evidence.yaml
-recorded_at: '2026-12-08T11:59:19-05:00'
+- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G6/decision-note.md
+recorded_at: '2026-12-08T12:05:17-05:00'

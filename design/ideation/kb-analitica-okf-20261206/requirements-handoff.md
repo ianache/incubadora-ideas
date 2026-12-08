@@ -5,7 +5,7 @@ id: "KBA-SOL-006"
 title: "Handoff a requirements engineering: KB de KPI, incremento S1"
 description: "Propuesta SOL en borrador que transfiere el concepto S1 (definiciones OKF versionadas, visor de solo lectura, gobierno por MR, ejemplos verificables) a requirements engineering, con hipótesis no ejecutadas, preguntas abiertas y decisiones humanas declaradas. No contiene historias de usuario ni reglas de negocio validadas."
 version: "0.1.0"
-status: draft
+status: stable
 owner: "team:bi-analytics"
 classification: internal
 tags: [ideation, innovation, kpi, okf, handoff]
@@ -85,13 +85,13 @@ Los requisitos que dependan de H1–H4 deben tratarse como **no validados** hast
 ## Decisiones humanas declaradas
 - G1, G2, G3, G5: aprobados con condiciones (ver `handoff.yaml`).
 - G4: aprobado con condiciones; selección de S1.
-- G6: pendiente. Este handoff no lo aprueba.
+- G6: aprobado con condiciones por `human:ianache` (declaración, no autenticada). Condiciones en `gates/G6/decision-note.md` del run.
 - Todas las identidades son declaraciones, no autenticación.
 
 ## Evidencias y decisiones
 - No se declara ninguna validación con usuarios ni con datos.
 - No hay User Stories ni Business Rules validadas en este handoff. El receptor reconstruye el Requirement Context Pack.
-- G6 pendiente de revisión humana. Este documento no aprueba nada.
+- G6 aprobado con condiciones por `human:ianache`. Este documento no aprueba por sí mismo nada que requirements engineering no haya revisado.
 
 ## Handoff y trazabilidad
 - Trazabilidad: G0 → O1–O5 (G1) → P1–P5 (G2) → C01–C11 (G3) → S1–S4 (G4) → H1–H4 y E0–E4 (G5) → este handoff (G6).

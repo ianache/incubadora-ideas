@@ -108,7 +108,7 @@ tasks:
     execution_count: 1
     claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T06:
-    status: IN_REVIEW
+    status: DONE
     execution_id: 54e3988141cc474a91279e8788506fb2
     evidence:
     - path: tasks/T06/evidence/requirements-handoff.md
@@ -120,10 +120,19 @@ tasks:
     - path: tasks/T06/evidence/gate-evidence.yaml
       sha256: 5c46f7f304fbfa7c8f6d8aff27aa731c8dc2b8f4adbbecd6c8d8eec4726bd54d
       source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T06/evidence/gate-evidence.yaml
+    - path: tasks/T06/evidence/requirements-handoff.md
+      sha256: 9903d614ad9cbcfc21c58381c5aa8e18b42362f35a0bc2c45e3c7c2c361fd15d
+      source: design/ideation/kb-analitica-okf-20261206/requirements-handoff.md
+    - path: tasks/T06/evidence/handoff.yaml
+      sha256: 7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc
+      source: design/ideation/kb-analitica-okf-20261206/handoff.yaml
+    - path: tasks/T06/evidence/decision-note.md
+      sha256: d85af9c8567af5dc8c035d0dfdeb822c62ce948e10914b987b4b4e2f852b8f52
+      source: .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G6/decision-note.md
     at_risk: null
-    updated_at: '2026-12-08T11:59:19-05:00'
+    updated_at: '2026-12-08T12:05:16-05:00'
     first_started_at: '2026-12-08T11:58:43-05:00'
-    finished_at: null
+    finished_at: '2026-12-08T12:05:16-05:00'
     execution_count: 1
     claude_session: f37b15f5-b692-4769-8975-9113737f2b84
 history:
@@ -229,3 +238,9 @@ history:
   at: '2026-12-08T11:59:19-05:00'
   actor: process:innovation-requirements-handoff
   reason: Handoff listo para revisión humana de G6
+- task: T06
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T12:05:16-05:00'
+  actor: human:ianache
+  reason: 'Revisión humana de G6: handoff aceptado con condiciones'
