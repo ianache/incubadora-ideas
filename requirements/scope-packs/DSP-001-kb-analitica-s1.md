@@ -4,7 +4,7 @@ id: "DSP-001"
 title: "DSP-001 — KB de KPI trazable, incremento S1"
 description: "Paquete de alcance candidato para el incremento S1 (definiciones OKF, árbol objetivo → KPI de solo lectura, gobierno por MR y ejemplos verificables). Delimita 9 historias, 3 épicas y sus exclusiones; no asigna Sprint."
 version: "0.1.0"
-status: draft
+status: stable
 owner: "team:bi-analytics"
 classification: internal
 tags: [requirements, dsp, kpi, kba]

@@ -143,8 +143,23 @@ G5:
     sha256: 9baaf8177c12d34312e986c14239fd06d756eacf3ce7ba55b372afb51fea0b3b
   at_risk: null
 G6:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T05 CONDITIONAL aceptado por human:ianache; condiciones en gates/G6/decision-note.md
+    - validate_okf y validate_pathmap OK para DSP; us_ids 0 errores
+    evidence_refs:
+    - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T05/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T16:05:48-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G6/evidence/decision-note.md
+      sha256: b3097af1da81737ef529a4e260b79a2cf2baaebee3ca126451b3f90efe3cb0c3
+    at: '2026-12-08T16:05:48-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/scope-packs/DSP-001-kb-analitica-s1.md
+    sha256: 67ef885a685a5e5239cb6816becb69a590c6930114a8d250a98c8c26b40a46a3
   at_risk: null
