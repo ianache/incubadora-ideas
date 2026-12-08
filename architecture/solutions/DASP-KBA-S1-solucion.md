@@ -4,7 +4,7 @@ id: "KBA-DASP-S1-001"
 title: "DASP — Solución de arquitectura para la KB de KPI, incremento S1"
 description: "Solución de arquitectura del incremento S1: definiciones OKF en repositorio Git central, validador de ejemplos, visor de solo lectura y gobierno por MR. Describe qué se decide y qué queda pendiente de decisión (ADR)."
 version: "0.1.1"
-status: draft
+status: stable
 owner: "team:architecture"
 classification: internal
 tags: [architecture, solucion, kpi, kba]
