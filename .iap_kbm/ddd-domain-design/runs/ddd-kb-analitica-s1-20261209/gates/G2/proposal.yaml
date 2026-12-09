@@ -1,0 +1,9 @@
+result: READY
+checks:
+- okf_validate profile PASS en 4 AGG, 7 VO, 6 EVT y 2 catálogos
+- validate_pathmap OK
+- hashes verificados por el orquestador
+evidence_refs:
+- architecture/domain-model/tactical-model.md
+- architecture/domain-events/domain-events.md
+recorded_at: '2026-12-09T11:55:42-05:00'

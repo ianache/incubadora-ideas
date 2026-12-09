@@ -1,0 +1,11 @@
+task_id: T06
+execution_id: 9da2717ba9a84b0d8019d977895fbbb4
+status: IN_REVIEW
+artifacts:
+- path: architecture/domain-contracts/domain-design-contract.yaml
+  sha256: 9129f4b284681ce8a510d444edc9649b02b944e877d5b5c2ab7184a7a2f4125e
+- path: architecture/domain-contracts/CFR-domain-validation.md
+  sha256: 7de2eff46243ff7811e3f638f574804ba555ae353abaf3adcc4a37f91f2a7a15
+blocked_reason: null
+errors: []
+open_questions: []

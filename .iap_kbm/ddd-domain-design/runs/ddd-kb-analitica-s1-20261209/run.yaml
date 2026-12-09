@@ -1,0 +1,11 @@
+schema_version: 1.0.0
+run_id: ddd-kb-analitica-s1-20261209
+plugin: ddd-domain-design
+plugin_version: 0.9.0
+pathmap_version: 1.0.0
+workspace_root: D:\02-PERSONAL\21-OKF-Researchs\ea-bundles-skeleton
+created_at: '2026-12-09T11:16:12-05:00'
+status: DONE
+meta:
+  scope_ref: DSP-001
+  mode: PLAN_ONLY

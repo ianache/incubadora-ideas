@@ -1,0 +1,9 @@
+task_id: T03
+execution_id: d44fe6fbe9e5406ba40630ad2bdaa4b7
+status: IN_REVIEW
+artifacts:
+- path: architecture/context-maps/context-map.md
+  sha256: 378a13d43f2e863f2d387cafb220b8976167ffba80caef58af686dc2dc25bad1
+blocked_reason: null
+errors: []
+open_questions: []
