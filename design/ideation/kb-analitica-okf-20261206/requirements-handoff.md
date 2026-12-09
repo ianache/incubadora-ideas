@@ -69,9 +69,7 @@ Este documento resume el trabajo de ideación de T01 a T05 para transferirlo a `
 Los requisitos que dependan de H1–H4 deben tratarse como **no validados** hasta que existan resultados ejecutados.
 
 ## Preguntas abiertas para requirements engineering
-- Confirmar umbrales y tamaños de muestra de E1–E4.
 - Reclutar participantes para E0–E2 con consentimiento.
-- Elegir el repositorio de prueba para E3.
 - Definir el criterio para pasar de S1 a S2 y la restricción de acceso a DuckDB.
 - Verificar la combinación de valor negativo y fecha en `/spend`, si se elige S2.
 

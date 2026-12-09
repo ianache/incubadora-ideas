@@ -1,6 +1,6 @@
 actor: human:ianache
 evidence:
-  path: gates/G6/evidence/decision-note.md
-  sha256: b3097af1da81737ef529a4e260b79a2cf2baaebee3ca126451b3f90efe3cb0c3
-at: '2026-12-08T16:05:48-05:00'
+  path: gates/G6/evidence/decision-note-propuesta-2026-12-09.md
+  sha256: adb94154c47310bbb260dc9f31325ad6389f8fc57a0e2f133633c76d6d344fd1
+at: '2026-12-09T11:41:36-05:00'
 actor_authenticated_by_script: false

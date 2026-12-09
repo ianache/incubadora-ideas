@@ -111,7 +111,7 @@ Total: 9 historias, 28 criterios de aceptación. 7 historias elegibles para sele
 | I-13 | Formato de la entrada en log.md | team:bi-analytics | Alta (bloquea US-007) |
 | IM-Q2 | Cardinalidad KPI–objetivo y KPI–medición | human:ianache | Alta (US-002) |
 | BOQ-03 | Línea base y meta de KPI | team:bi-analytics | Media (US-003) |
-| I-01 a I-04 | Contradicciones en documentos stable y en experiment-plan.md | team:bi-analytics | Alta (reabren G1 y G3) |
+| I-01 a I-04 | Contradicciones en documentos stable y en experiment-plan.md | team:bi-analytics | Resuelta 2026-12-09 en documentos fuente (RCP-001 0.1.1, requirements-handoff.md, handoff.yaml, experiment-plan.md); IMP-KBA-S1-001 pendiente de actualizar (decisión humana) |
 
 ## Preparación del paquete
 - Resultado de gates: G1 aprobado con condiciones; G2 aprobado con condiciones (línea base de BCP-001); G3 aprobado con condiciones; G4 aprobado con condiciones (T03 NOT_READY, US-005 y US-007 bloqueadas); G5 aprobado con condiciones.
@@ -122,7 +122,7 @@ Total: 9 historias, 28 criterios de aceptación. 7 historias elegibles para sele
 Para pasar a `READY_FOR_SPRINT_SELECTION`:
 1. Aprobación humana de G6.
 2. US-005 y US-007 fuera del paquete, o desbloqueadas por RQ-05, RQ-06 e I-13.
-3. Corrección de las contradicciones I-01 a I-04 o aceptación explícita.
+3. Corrección de las contradicciones I-01 a I-04: cumplido en los documentos fuente (2026-12-09). Pendiente solo la actualización de IMP-KBA-S1-001.
 4. Historias en la forma Dado/Cuando/Entonces o aceptación explícita de la excepción.
 
 ## Definition of Done

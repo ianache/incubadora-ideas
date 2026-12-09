@@ -26,7 +26,10 @@ tasks:
     - path: tasks/T02/evidence/gate-evidence.json
       sha256: 6a867c886861fcc3d9da21730d864b2022bb207cf9e611800a05d7b15bdef724
       source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T02/evidence/gate-evidence.json
-    at_risk: null
+    at_risk:
+      since: '2026-12-09T11:27:55-05:00'
+      because: G2
+      reason: Reaprobación tras reapertura y reaprobación de G1 (RCP-001 0.1.1)
     updated_at: '2026-12-08T14:27:19-05:00'
     first_started_at: '2026-12-08T14:23:11-05:00'
     finished_at: '2026-12-08T14:27:19-05:00'
@@ -48,7 +51,10 @@ tasks:
     - path: tasks/T03/evidence/acceptance-review.yaml
       sha256: 423d81cd15c14ee8f2eed8c5f2ead6fadd233f3e61630b612f819fcfee8b0b45
       source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/acceptance-review.yaml
-    at_risk: null
+    at_risk:
+      since: '2026-12-09T11:31:52-05:00'
+      because: G3
+      reason: 'edición posterior a la aprobación: requirements/context-packs/user-stories/RCP-001-US-008.md'
     updated_at: '2026-12-08T15:56:23-05:00'
     first_started_at: '2026-12-08T15:55:45-05:00'
     finished_at: '2026-12-08T15:56:23-05:00'
@@ -64,7 +70,11 @@ tasks:
     - path: tasks/T04/evidence/gate-evidence.json
       sha256: acf78779f186e74465388db2655f046f618b3a8c215979b264d189d570e0252a
       source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T04/evidence/gate-evidence.json
-    at_risk: null
+    at_risk:
+      since: '2026-12-09T11:37:20-05:00'
+      because: G4
+      reason: Reaprobación tras reaprobación de G3 y actualización de la nota de G4
+        (2026-12-09)
     updated_at: '2026-12-08T16:00:01-05:00'
     first_started_at: '2026-12-08T15:59:21-05:00'
     finished_at: '2026-12-08T16:00:01-05:00'
@@ -80,7 +90,10 @@ tasks:
     - path: tasks/T05/evidence/gate-evidence.json
       sha256: bd70329a752cdc654fc27c5afe69019c7133c2a72ed27ebdeb14780a15207cd0
       source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T05/evidence/gate-evidence.json
-    at_risk: null
+    at_risk:
+      since: '2026-12-09T11:38:06-05:00'
+      because: G5
+      reason: Reaprobación tras reaprobación de G4 (cadena de gates, 2026-12-09)
     updated_at: '2026-12-08T16:04:15-05:00'
     first_started_at: '2026-12-08T16:03:03-05:00'
     finished_at: '2026-12-08T16:04:15-05:00'

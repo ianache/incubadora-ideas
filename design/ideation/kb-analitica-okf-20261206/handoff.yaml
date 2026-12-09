@@ -34,11 +34,17 @@ hypotheses:
     statement: "Los ejemplos con valor esperado detectan el 100 % de errores sembrados."
     status: not-tested
     experiment: E4
-experiment_results: []
+experiment_results:
+  - experiment: E3
+    status: executed-synthetic
+    result: "3 de 3 cambios de prueba completan el flujo develop, release, main con log.md y superseded_by (H3 cumplida solo en repositorio local)."
+    evidence: codebase/analitica-okf/results/e3.json
+  - experiment: E4
+    status: executed-synthetic
+    result: "15 de 15 errores sembrados detectados; control sin falsos positivos (H4 cumplida)."
+    evidence: codebase/analitica-okf/results/e4.json
 open_questions:
-  - "Confirmar umbrales y tamaños de muestra de E1–E4."
   - "Reclutar participantes para E0–E2 con consentimiento."
-  - "Elegir el repositorio de prueba para E3."
   - "Verificar la combinación de /spend negativo con fecha (no aplica a S1 sin DuckDB)."
   - "Definir el criterio de cambio de opción (S1 a S2) y la restricción de acceso a DuckDB si se elige S2."
 constraints:

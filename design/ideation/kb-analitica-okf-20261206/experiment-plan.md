@@ -29,7 +29,7 @@ related:
 # Plan de experimentos (S1)
 
 ## Justificación de creación original y fuentes
-Diseño de validación para el incremento S1 de `solution-concepts.md`. Ningún resultado existe todavía: todos los experimentos están en **not-tested**. Las cifras de umbral fueron confirmadas por human:ianache el 2026-12-08 como criterio de paso (RQ-01).
+Diseño de validación para el incremento S1 de `solution-concepts.md`. E3 y E4 se ejecutaron en sintético (ver resultados por experimento); E0–E2 no se han ejecutado y H1–H2 siguen en **not-tested**. Las cifras de umbral fueron confirmadas por human:ianache el 2026-12-08 como criterio de paso (RQ-01).
 
 ## Alcance y restricciones
 - Alcance: C01 (definiciones OKF), C02 (visor de árbol), C05 (gobierno por MR), C10 (ejemplos verificables). Excluidos: C03, C04, C07, C08, C09, C11 y DuckDB.

@@ -3,7 +3,7 @@ type: RCP
 id: "RCP-001"
 title: "Requirements Context Pack — KB de KPI trazable, incremento S1"
 description: "Evidencia trazable, vacíos, contradicciones y preguntas para requisitos del incremento S1 de la KB de analítica OKF (definiciones de KPI versionadas, árbol objetivo → KPI de solo lectura, gobierno por MR en git-flow y ejemplos verificables). Sin historias de usuario ni criterios de aceptación."
-version: "0.1.0"
+version: "0.1.1"
 status: stable
 owner: "team:bi-analytics"
 classification: internal
@@ -106,7 +106,7 @@ related:
 - **G-03 · Labels y milestone (IM-Q3).** R-07 y R-08 de [BIZ-IMD] están en desconocido. Afecta a la convención GitLab, aunque S1 no ingiere issues.
 - **G-04 · Cierre sin aprobar (IM-Q8).** T-DEFINICION-05 de [BIZ-IMD] es una inferencia: no hay regla de descarte para un merge request cerrado sin aprobar. BSN-001 lo marca como vacío.
 - **G-05 · Requisitos no especificados en ideación.** Accesibilidad del visor, seguridad del repositorio central y del visor, operación del MR y del `log.md` ([IDE-RH], "Supuestos, incertidumbres y riesgos").
-- **G-06 · Umbrales de E1 a E4.** Son propuestas de diseño, sin confirmar ([IDE-RH], preguntas abiertas).
+- **G-06 · Umbrales de E1 a E4.** Confirmados por human:ianache el 2026-12-08 como criterio de paso (RQ-01). Los umbrales de E1 a E4 son propuestas de diseño confirmadas, no validadas con datos reales.
 - **G-07 · Participantes para E0 a E2.** Sin reclutar; requiere consentimiento ([IDE-RH]). E1 depende de E0 y E0 no tiene línea base.
 - **G-08 · Repositorio de prueba para E3.** Pendiente de elegir ([IDE-RH]). E3 usó repositorio local.
 - **G-09 · Criterio de cambio S1 → S2 y restricción de acceso a DuckDB.** Pendiente ([IDE-RH]). Las horas por colaborador son restringidas a human:ianache en el MVP ([BIZ-BCP] BRISK-03).
@@ -117,9 +117,9 @@ related:
 
 | ID | Pregunta | Owner | Bloquea |
 |---|---|---|---|
-| RQ-01 | ¿Qué umbrales y tamaños de muestra se confirman para E1 a E4? | human:ianache | G2 (no bloquea el inicio) |
+| RQ-01 | ~~¿Qué umbrales y tamaños de muestra se confirman para E1 a E4?~~ **Cerrada 2026-12-08:** umbrales de E1 a E4 confirmados por human:ianache (criterio de paso). | human:ianache | — |
 | RQ-02 | ¿Se reclutan participantes para E0 a E2? | human:ianache | H1 y H2 |
-| RQ-03 | ¿Qué repositorio de prueba se usa para validar E3 con MR reales de GitLab? | human:ianache | H3 en entorno real |
+| RQ-03 | ~~¿Qué repositorio de prueba se usa para validar E3 con MR reales de GitLab?~~ **Cerrada 2026-12-08:** H3 se valida solo con merges locales; los MR reales de GitLab quedan fuera de S1. | human:ianache | — |
 | RQ-04 | ¿Hay fuentes adicionales autorizadas, como acceso de solo lectura a un repositorio GitLab de producto? | human:ianache | — |
 | RQ-05 | ¿Puede el patrocinador delegar la aprobación de release y main (BRISK-02, IM-Q7)? | human:ianache | Gobierno de T02 |
 | RQ-06 | ¿Qué ocurre con un MR cerrado sin aprobar (IM-Q8)? | human:ianache | Requisito de cierre |
