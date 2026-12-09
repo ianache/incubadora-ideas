@@ -18,3 +18,9 @@
 {"gate": "G3", "approved_by": "human:ianache", "at": "2026-12-08T19:00:54-05:00"}
 {"task": "T04", "to": "IN_PROGRESS", "at": "2026-12-08T19:03:35-05:00"}
 {"task": "T04", "to": "IN_REVIEW", "at": "2026-12-08T19:04:05-05:00"}
+{"task": "T04", "to": "DONE", "at": "2026-12-08T20:01:10-05:00"}
+{"gate": "G6", "proposed": "READY", "at": "2026-12-08T20:03:05-05:00"}
+{"gate": "G4", "omission_justified": true, "at": "2026-12-08T20:04:02-05:00"}
+{"gate": "G5", "omission_justified": true, "at": "2026-12-08T20:04:03-05:00"}
+{"run_status": "DONE", "at": "2026-12-08T20:04:03-05:00"}
+{"gate": "G6", "approved_by": "human:ianache", "at": "2026-12-08T20:04:03-05:00"}

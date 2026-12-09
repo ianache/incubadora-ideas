@@ -67,7 +67,7 @@ tasks:
     execution_count: 1
     claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T04:
-    status: IN_REVIEW
+    status: DONE
     execution_id: 22a408b6ae4349edbfc5813b7fd1baf0
     evidence:
     - path: tasks/T04/evidence/gate-evidence.json
@@ -76,10 +76,16 @@ tasks:
     - path: tasks/T04/evidence/output-manifest.json
       sha256: d2147c268022767d1475d707b2ffce17f4798fa8ff387b3c48927617402f0adf
       source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/output-manifest.json
+    - path: tasks/T04/evidence/gate-evidence.json
+      sha256: a434316cc23c104931d3b2e6cc53827d76db4da51f678f47906d066cbbdd0491
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/gate-evidence.json
+    - path: tasks/T04/evidence/output-manifest.json
+      sha256: d2147c268022767d1475d707b2ffce17f4798fa8ff387b3c48927617402f0adf
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/output-manifest.json
     at_risk: null
-    updated_at: '2026-12-08T19:04:05-05:00'
+    updated_at: '2026-12-08T20:01:10-05:00'
     first_started_at: '2026-12-08T19:03:35-05:00'
-    finished_at: null
+    finished_at: '2026-12-08T20:01:10-05:00'
     execution_count: 1
     claude_session: f37b15f5-b692-4769-8975-9113737f2b84
 history:
@@ -148,4 +154,10 @@ history:
   to: IN_REVIEW
   at: '2026-12-08T19:04:05-05:00'
   actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T20:01:10-05:00'
+  actor: human:ianache
   reason: null

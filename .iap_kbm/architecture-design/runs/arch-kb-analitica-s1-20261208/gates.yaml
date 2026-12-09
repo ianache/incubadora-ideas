@@ -87,8 +87,20 @@ G3:
     sha256: 6af035151dcd205701962a4d2de05cd2500a1b67f18992a1e2bcdb2573d8e1ea
   at_risk: null
 G6:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T04 NOT_READY aceptado por human:ianache (tipo ADH no mapeado); condiciones
+      en gates/G6/decision-note.md
+    - entradas G1, G2 y G3 aprobadas con condiciones
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T20:03:05-05:00'
+  decision:
+    actor: human:ianache
+    evidence: gates/G6/evidence/decision-note.md
+    at: '2026-12-08T20:04:03-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null

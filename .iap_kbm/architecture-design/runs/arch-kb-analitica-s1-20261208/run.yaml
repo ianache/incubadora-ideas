@@ -5,7 +5,7 @@ plugin_version: 0.9.0
 pathmap_version: 1.2.0
 workspace_root: D:\02-PERSONAL\21-OKF-Researchs\ea-bundles-skeleton
 created_at: '2026-12-08T16:40:49-05:00'
-status: IN_PROGRESS
+status: DONE
 meta:
   scenario: greenfield
   design_path: architecture
@@ -19,9 +19,11 @@ meta:
   omissions:
   - gate: G4
     skill: architecture-conformance-assessor
-    justification: null
+    justification: 'Escenario greenfield: no hay baseline ni código verificable de
+      conformidad en S1; G4 (architecture-conformance-assessor) no aplica.'
   - gate: G5
     skill: architecture-evolution-governor
-    justification: null
+    justification: 'Escenario greenfield: no hay cambio, drift ni deuda sobre un sistema
+      existente en S1; G5 (architecture-evolution-governor) no aplica.'
   routing_policy: el orchestrator provee el enrutamiento por artefacto; tipos desconocidos
     se bloquean; solo override explícito del usuario
