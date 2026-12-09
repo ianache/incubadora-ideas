@@ -1,0 +1,16 @@
+{
+  "producer": "architecture-development-handoff",
+  "gate": "G6",
+  "status": "blocked",
+  "inputs": [
+    {"id": "KBA-C4-CTX-001", "status": "stable"},
+    {"id": "KBA-ASR-001..003", "status": "stable"},
+    {"id": "KBA-DASP-S1-001", "status": "stable"},
+    {"id": "KBA-ADR-001..003", "status": "stable", "adr_status": "Propuesto"}
+  ],
+  "outputs": [],
+  "blocked_outputs": [{"type": "ADH", "reason": "tipo no mapeado en pathmap.json v1.2.0"}],
+  "sources": ["tasks/T04/evidence/handoff-summary.md"],
+  "open_questions": ["Mapeo del tipo ADH o decisión sobre el tipo del handoff", "VP-01 y VP-02 de KBA-ADR-001", "VP-01 de KBA-ADR-002", "RQ-05, RQ-06, I-13", "I-01 a I-04"],
+  "alternatives_evaluated": true
+}

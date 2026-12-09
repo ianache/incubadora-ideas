@@ -1,0 +1,14 @@
+{
+  "gate": "G6",
+  "task": "T04",
+  "skill": "architecture-development-handoff",
+  "readiness": "NOT_READY",
+  "evidence_paths": [
+    ".iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/output-manifest.json",
+    ".iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/handoff-summary.md"
+  ],
+  "checks": {"pathmap_type_ADH": "NO MAPEADO", "validate_okf": "no aplicable (sin documento OKF)", "approved_inputs": "G1, G2, G3 aprobados con condiciones"},
+  "blocking_questions": ["Tipo ADH no mapeado en pathmap.json v1.2.0", "Decisiones VP-01/VP-02 (ADR-001), VP-01 (ADR-002), RQ-05, RQ-06, I-13, I-01 a I-04"],
+  "reviewer": null,
+  "approved": false
+}
