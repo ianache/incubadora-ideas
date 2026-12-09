@@ -1,0 +1,8 @@
+erDiagram
+    REPO_PRODUCTO ||--o{ ISSUE : "contiene"
+    ISSUE }o--|| TIPO_ISSUE : "se clasifica por (UNKNOWN: cardinalidad)"
+    ISSUE }o--o| MILESTONE : "pertenece a (UNKNOWN)"
+    ISSUE ||--o{ HORAS_REGISTRADAS : "recibe"
+    COLABORADOR ||--o{ HORAS_REGISTRADAS : "registra"
+    REPO_PRODUCTO ||--o{ MEDICION : "es fuente de"
+    MEDICION }o--|| KPI : "alimenta (inf.)"

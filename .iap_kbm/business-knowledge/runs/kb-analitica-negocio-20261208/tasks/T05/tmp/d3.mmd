@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> EN_CAMBIO : MR abierto a develop
+    EN_CAMBIO --> EN_RELEASE : MR aprobado en release
+    EN_RELEASE --> VIGENTE : MR aprobado en main
+    VIGENTE --> RETIRADA : retirada con sustituto
+    RETIRADA --> [*] : fin del ciclo de vida
+    EN_CAMBIO --> [*] : MR cerrado sin aprobar
