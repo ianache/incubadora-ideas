@@ -45,14 +45,27 @@ tasks:
     execution_count: 1
     claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T03:
-    status: PENDING
-    execution_id: null
-    evidence: []
+    status: DONE
+    execution_id: a245202c99c34a0f8864d1e7c18653ed
+    evidence:
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: eead358072f6d4b765bb2c1564c783c0186cb188a8e1e31fa1dcc1692f207225
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/output-manifest.json
+      sha256: ceb2f4a31b3684260af7669eddbcad99cc6c04f8826fe6115ed875e9c5c16c4a
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/output-manifest.json
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: eead358072f6d4b765bb2c1564c783c0186cb188a8e1e31fa1dcc1692f207225
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/output-manifest.json
+      sha256: ceb2f4a31b3684260af7669eddbcad99cc6c04f8826fe6115ed875e9c5c16c4a
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/output-manifest.json
     at_risk: null
-    updated_at: '2026-12-08T16:40:49-05:00'
-    first_started_at: null
-    finished_at: null
-    execution_count: 0
+    updated_at: '2026-12-08T18:52:26-05:00'
+    first_started_at: '2026-12-08T18:50:09-05:00'
+    finished_at: '2026-12-08T18:52:26-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
   T04:
     status: PENDING
     execution_id: null
@@ -97,5 +110,23 @@ history:
   from: IN_REVIEW
   to: DONE
   at: '2026-12-08T16:57:43-05:00'
+  actor: human:ianache
+  reason: null
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T18:50:09-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T18:52:26-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T18:52:26-05:00'
   actor: human:ianache
   reason: null

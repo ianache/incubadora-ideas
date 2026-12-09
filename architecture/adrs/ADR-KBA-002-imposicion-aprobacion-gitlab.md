@@ -4,7 +4,7 @@ id: "KBA-ADR-002"
 title: "ADR — Imposición técnica de la aprobación de release y main en GitLab"
 description: "Decisión pendiente sobre cómo se impone la aprobación de cambios en release y main, y la validación como condición del merge. Estado Propuesto: no hay decisión humana registrada. Recomendación del agente: reglas de protección de ramas más validación obligatoria."
 version: "0.1.0"
-status: draft
+status: stable
 adr_status: Propuesto
 owner: "team:architecture"
 classification: internal

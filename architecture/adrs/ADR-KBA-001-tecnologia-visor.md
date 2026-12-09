@@ -4,7 +4,7 @@ id: "KBA-ADR-001"
 title: "ADR — Tecnología y forma de despliegue del visor de solo lectura"
 description: "Decisión pendiente sobre cómo se construye y publica el visor de solo lectura de S1. Estado Propuesto: no hay decisión humana registrada. Recomendación del agente: visor estático generado desde el repositorio."
 version: "0.1.0"
-status: draft
+status: stable
 adr_status: Propuesto
 owner: "team:architecture"
 classification: internal

@@ -64,10 +64,27 @@ G2:
     sha256: 56df00d11bd1e598a474b2d3af2984afa0a007f457359f32b08e47b71f18e9b5
   at_risk: null
 G3:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T03 CONDITIONAL aceptado por human:ianache; condiciones en gates/G3/decision-note.md
+    - validate ADR (decision-governor), validate_okf y validate_pathmap PASS (3 ADR)
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T19:00:54-05:00'
+  decision:
+    actor: human:ianache
+    evidence: gates/G3/evidence/decision-note.md
+    at: '2026-12-08T19:00:54-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/adrs/ADR-KBA-001-tecnologia-visor.md
+    sha256: 8c7ca0fd3ba78be236c21b11acdd9742ab921d7b83335c54b9cab474678395a4
+  - path: architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md
+    sha256: 32e319cbbff6631a62502f841caded25f974b7b591dd4cc7f008c1eb7044a0f6
+  - path: architecture/adrs/ADR-KBA-003-formato-log.md
+    sha256: 6af035151dcd205701962a4d2de05cd2500a1b67f18992a1e2bcdb2573d8e1ea
   at_risk: null
 G6:
   status: PENDING

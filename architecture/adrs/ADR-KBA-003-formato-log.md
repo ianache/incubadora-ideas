@@ -4,7 +4,7 @@ id: "KBA-ADR-003"
 title: "ADR — Formato de la entrada en log.md por cambio publicado"
 description: "Decisión pendiente sobre la estructura de la entrada de log.md por cambio publicado en main (I-13). Estado Propuesto: no hay decisión humana registrada. Recomendación del agente: entrada estructurada generada en el merge a main."
 version: "0.1.0"
-status: draft
+status: stable
 adr_status: Propuesto
 owner: "team:architecture"
 classification: internal
