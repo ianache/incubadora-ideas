@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Condiciones de T06 aceptadas por human:ianache; ver decision-note
+- Handoff sin historias de usuario ni reglas validadas
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G6/decision-note.md
+recorded_at: '2026-12-08T12:05:17-05:00'

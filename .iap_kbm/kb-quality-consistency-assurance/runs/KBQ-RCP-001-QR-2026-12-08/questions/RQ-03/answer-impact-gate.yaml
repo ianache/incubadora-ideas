@@ -1,0 +1,8 @@
+gate_id: G5
+condition: blocked
+verdict: CONDITIONAL
+producer_tasks: [T-IMP-001]
+required_outputs: [answer-impact-report.md]
+evidence: [E-001, E-002, E-003, E-004, E-005]
+blocking_findings: []
+reviewed_by: null

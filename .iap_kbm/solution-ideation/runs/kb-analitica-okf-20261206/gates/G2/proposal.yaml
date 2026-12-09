@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Condiciones de T02 aceptadas por human:ianache; ver decision-note
+- Patrocinador identificado (declaración humana)
+evidence_refs:
+- .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G2/decision-note.md
+recorded_at: '2026-12-08T11:27:04-05:00'

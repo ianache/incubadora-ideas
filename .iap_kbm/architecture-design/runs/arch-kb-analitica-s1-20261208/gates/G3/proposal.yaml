@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T03 CONDITIONAL aceptado por human:ianache; condiciones en gates/G3/decision-note.md
+- validate ADR (decision-governor), validate_okf y validate_pathmap PASS (3 ADR)
+evidence_refs:
+- .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+recorded_at: '2026-12-08T19:00:54-05:00'

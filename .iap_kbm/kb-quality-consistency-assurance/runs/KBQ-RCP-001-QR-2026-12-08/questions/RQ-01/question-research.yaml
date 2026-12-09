@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0001",
+  "source": {
+    "source_id": "kb-analitica-okf",
+    "commit_sha": "03ae0c7fc08ef603a89b4931badb40587ecb7686"
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:32",
+      "excerpt": "Las cifras de umbral son propuestas de diseño y deben confirmarse antes de ejecutar.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-002",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:60",
+      "excerpt": "Hipótesis falsable (H1): al menos el 80 % de los BI Analysts localiza definición, objetivo y medición de un KPI en menos de 2 minutos.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-003",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:68",
+      "excerpt": "Hipótesis falsable (H2): al menos 4 de 5 Business Users identifican correctamente a qué objetivo responde un KPI.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-004",
+      "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+      "location": "line:84",
+      "excerpt": "Hipótesis falsable (H4): un conjunto de ejemplos con valor esperado detecta el 100 % de los errores sembrados en 5 definiciones de prueba.",
+      "hash": "sha256:6af91d8d39aa0ccf9cfcc031f16e9c197b125110d46923b69f487720b3f29fe4"
+    },
+    {
+      "id": "E-005",
+      "path": "design/ideation/kb-analitica-okf-20261206/handoff.yaml",
+      "location": "open_questions",
+      "excerpt": "Confirmar umbrales y tamaños de muestra de E1–E4.",
+      "hash": "sha256:7b79380c30793ad848585b241224107642af8623e835e13a57a77f6ed9dcbddc"
+    }
+  ],
+  "gaps": [
+    "No hay justificación de por qué 80 %, 4 de 5 o 100 % son los valores adecuados",
+    "E1 no tiene umbral propio: sirve para fijar la referencia de E0 (experiment-plan.md, línea 55)"
+  ],
+  "condition": "complete"
+}

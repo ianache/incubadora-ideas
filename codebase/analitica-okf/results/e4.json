@@ -1,0 +1,133 @@
+{
+  "control_errores": [],
+  "control_ok": true,
+  "casos": [
+    {
+      "kpi": "lead-time",
+      "error_sembrado": "unidad",
+      "detectado": true,
+      "mensajes": [
+        "kpi/lead-time.md: ejemplo ej1 esperado=96.0 calculado=4.0000"
+      ]
+    },
+    {
+      "kpi": "lead-time",
+      "error_sembrado": "objetivo",
+      "detectado": true,
+      "mensajes": [
+        "kpi/lead-time.md: enlace roto objetivo=objetivos/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "lead-time",
+      "error_sembrado": "medicion",
+      "detectado": true,
+      "mensajes": [
+        "kpi/lead-time.md: enlace roto medicion=mediciones/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "velocidad",
+      "error_sembrado": "unidad",
+      "detectado": true,
+      "mensajes": [
+        "kpi/velocidad.md: ejemplo ej1 esperado=384.0 calculado=16.0000"
+      ]
+    },
+    {
+      "kpi": "velocidad",
+      "error_sembrado": "objetivo",
+      "detectado": true,
+      "mensajes": [
+        "kpi/velocidad.md: enlace roto objetivo=objetivos/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "velocidad",
+      "error_sembrado": "medicion",
+      "detectado": true,
+      "mensajes": [
+        "kpi/velocidad.md: enlace roto medicion=mediciones/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "defectos-escapados",
+      "error_sembrado": "unidad",
+      "detectado": true,
+      "mensajes": [
+        "kpi/defectos-escapados.md: ejemplo ej1 esperado=72.0 calculado=3.0000"
+      ]
+    },
+    {
+      "kpi": "defectos-escapados",
+      "error_sembrado": "objetivo",
+      "detectado": true,
+      "mensajes": [
+        "kpi/defectos-escapados.md: enlace roto objetivo=objetivos/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "defectos-escapados",
+      "error_sembrado": "medicion",
+      "detectado": true,
+      "mensajes": [
+        "kpi/defectos-escapados.md: enlace roto medicion=mediciones/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "ratio-compromiso",
+      "error_sembrado": "unidad",
+      "detectado": true,
+      "mensajes": [
+        "kpi/ratio-compromiso.md: ejemplo ej1 esperado=1680.0 calculado=70.0000"
+      ]
+    },
+    {
+      "kpi": "ratio-compromiso",
+      "error_sembrado": "objetivo",
+      "detectado": true,
+      "mensajes": [
+        "kpi/ratio-compromiso.md: enlace roto objetivo=objetivos/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "ratio-compromiso",
+      "error_sembrado": "medicion",
+      "detectado": true,
+      "mensajes": [
+        "kpi/ratio-compromiso.md: enlace roto medicion=mediciones/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "cumplimiento-sla",
+      "error_sembrado": "unidad",
+      "detectado": true,
+      "mensajes": [
+        "kpi/cumplimiento-sla.md: ejemplo ej1 esperado=1800.0 calculado=75.0000"
+      ]
+    },
+    {
+      "kpi": "cumplimiento-sla",
+      "error_sembrado": "objetivo",
+      "detectado": true,
+      "mensajes": [
+        "kpi/cumplimiento-sla.md: enlace roto objetivo=objetivos/no-existe.md"
+      ]
+    },
+    {
+      "kpi": "cumplimiento-sla",
+      "error_sembrado": "medicion",
+      "detectado": true,
+      "mensajes": [
+        "kpi/cumplimiento-sla.md: enlace roto medicion=mediciones/no-existe.md"
+      ]
+    }
+  ],
+  "resumen": {
+    "sembrados": 15,
+    "detectados": 15,
+    "porcentaje": 100.0,
+    "umbral_H4": 100.0,
+    "H4_cumplida": true
+  }
+}

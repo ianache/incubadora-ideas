@@ -1,0 +1,106 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Alcance greenfield aceptado por human:ianache; condiciones en gates/G0/decision-note.md
+    - 'scope.yaml sin fuentes: condición registrada'
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/gates/G0/decision-note.md
+    recorded_at: '2026-12-08T16:42:43-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G0/evidence/decision-note.md
+      sha256: 8414c9b7bb29782635daef5236d9ee70fd2a47a816604daa1e3ed78b1d11551f
+    at: '2026-12-08T16:43:05-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T01 CONDITIONAL aceptado por human:ianache; condiciones en gates/G1/decision-note.md
+    - validate_okf PASS y validate_pathmap PASS (C4)
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T16:55:37-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G1/evidence/decision-note.md
+      sha256: 23484bade04c63c5a88aa0aca076e12701237126961f79e7240cbebc0bdb3fa2
+    at: '2026-12-08T16:55:37-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/views/c4/C4-KBA-S1-contexto.md
+    sha256: 703ef9c53a6d256282d315529c28df8f88661a90a2e092ece5f0bc4d8b048e3c
+  at_risk: null
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T02 CONDITIONAL aceptado por human:ianache; condiciones en gates/G2/decision-note.md
+    - validate_okf PASS (4 documentos) y validate_pathmap PASS (ASR x3, DASP)
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T18:42:52-05:00'
+  decision:
+    actor: human:ianache
+    evidence: gates/G2/evidence/decision-note.md
+    at: '2026-12-08T18:42:52-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/asrs/ASR-KBA-001-integridad-gobierno.md
+    sha256: bf62d2c3a4db64e50a6fddabc0cf978e4f2e39a35fba6de06994c207d73473bb
+  - path: architecture/asrs/ASR-KBA-002-localizacion-definicion.md
+    sha256: 549b5684eaedaefa0dfb2f5f384c3f802fc871085ec209a74b1e3e18daaf5f68
+  - path: architecture/asrs/ASR-KBA-003-integridad-sin-calculo.md
+    sha256: 5a1da05e91e2110478e98412013e757f27397b332e76f8b7a5e90a9315f8007b
+  - path: architecture/solutions/DASP-KBA-S1-solucion.md
+    sha256: 56df00d11bd1e598a474b2d3af2984afa0a007f457359f32b08e47b71f18e9b5
+  at_risk: null
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T03 CONDITIONAL aceptado por human:ianache; condiciones en gates/G3/decision-note.md
+    - validate ADR (decision-governor), validate_okf y validate_pathmap PASS (3 ADR)
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T19:00:54-05:00'
+  decision:
+    actor: human:ianache
+    evidence: gates/G3/evidence/decision-note.md
+    at: '2026-12-08T19:00:54-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/adrs/ADR-KBA-001-tecnologia-visor.md
+    sha256: 8c7ca0fd3ba78be236c21b11acdd9742ab921d7b83335c54b9cab474678395a4
+  - path: architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md
+    sha256: 32e319cbbff6631a62502f841caded25f974b7b591dd4cc7f008c1eb7044a0f6
+  - path: architecture/adrs/ADR-KBA-003-formato-log.md
+    sha256: 6af035151dcd205701962a4d2de05cd2500a1b67f18992a1e2bcdb2573d8e1ea
+  at_risk: null
+G6:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T04 NOT_READY aceptado por human:ianache (tipo ADH no mapeado); condiciones
+      en gates/G6/decision-note.md
+    - entradas G1, G2 y G3 aprobadas con condiciones
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T20:03:05-05:00'
+  decision:
+    actor: human:ianache
+    evidence: gates/G6/evidence/decision-note.md
+    at: '2026-12-08T20:04:03-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null

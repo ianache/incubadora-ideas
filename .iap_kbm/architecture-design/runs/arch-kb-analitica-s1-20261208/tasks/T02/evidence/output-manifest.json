@@ -1,0 +1,20 @@
+{
+  "producer": "architecture-asr-and-solution-designer",
+  "gate": "G2",
+  "status": "draft",
+  "inputs": [
+    {"id": "KBA-C4-CTX-001", "path": "architecture/views/c4/C4-KBA-S1-contexto.md", "status": "stable"},
+    {"id": "DSP-001", "path": "requirements/scope-packs/DSP-001-kb-analitica-s1.md", "status": "stable"},
+    {"id": "BR-002 / BR-010", "path": "business/rules/CTLG-BR.md", "status": "stable"},
+    {"id": "E3 / E4", "path": "codebase/analitica-okf/results/", "status": "sintético"}
+  ],
+  "outputs": [
+    {"type": "ASR", "id": "KBA-ASR-001", "path": "architecture/asrs/ASR-KBA-001-integridad-gobierno.md", "status": "draft", "validate_okf": "PASS", "validate_pathmap": "PASS"},
+    {"type": "ASR", "id": "KBA-ASR-002", "path": "architecture/asrs/ASR-KBA-002-localizacion-definicion.md", "status": "draft", "validate_okf": "PASS", "validate_pathmap": "not run (mismo directorio)"},
+    {"type": "ASR", "id": "KBA-ASR-003", "path": "architecture/asrs/ASR-KBA-003-integridad-sin-calculo.md", "status": "draft", "validate_okf": "PASS", "validate_pathmap": "not run (mismo directorio)"},
+    {"type": "DASP", "id": "KBA-DASP-S1-001", "path": "architecture/solutions/DASP-KBA-S1-solucion.md", "status": "draft", "validate_okf": "PASS", "validate_pathmap": "PASS"}
+  ],
+  "sources": ["KBA-C4-CTX-001", "DSP-001", "BR-002", "BR-010", "E3", "E4"],
+  "open_questions": ["Tecnología del visor (ADR)", "Imposición de aprobación en GitLab (ADR)", "Formato de log.md (I-13)", "RQ-05 / IM-Q7", "RQ-06 / IM-Q8", "Línea base de búsqueda (E0) para ASR-002"],
+  "alternatives_evaluated": false
+}

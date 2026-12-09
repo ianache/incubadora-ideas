@@ -1,0 +1,17 @@
+{
+  "gate": "G2",
+  "skill": "biz-stakeholder-capability-mapper",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/stakeholders/STK-001-patrocinador.md",
+    "business/stakeholders/STK-002-equipo-bi.md",
+    "business/stakeholders/STK-003-bi-analyst.md",
+    "business/stakeholders/STK-004-business-user.md",
+    "business/stakeholders/STK-005-equipos-producto.md",
+    "business/capabilities/BCAP-001-gestion-definiciones-kpi.md",
+    "business/capabilities/BCAP-002-planificacion-y-registro-gitlab.md"
+  ],
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": []
+}

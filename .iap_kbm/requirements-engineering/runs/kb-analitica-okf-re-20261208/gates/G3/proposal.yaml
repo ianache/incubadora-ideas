@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T02 CONDITIONAL aceptado por human:ianache; condiciones en gates/G3/decision-note.md
+- validate_okf 12/12 OK; us_ids check 0 errores
+evidence_refs:
+- .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T02/evidence/gate-evidence.json
+recorded_at: '2026-12-08T15:53:45-05:00'

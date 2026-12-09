@@ -1,0 +1,8 @@
+result: READY
+checks:
+- Handoff G6 de business-knowledge aprobado con condiciones (BCP-001 stable); condiciones
+  en gates/G2/decision-note.md
+- 'check_pack.py: 0 errores, 0 avisos'
+evidence_refs:
+- .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G2/decision-note.md
+recorded_at: '2026-12-08T14:22:20-05:00'

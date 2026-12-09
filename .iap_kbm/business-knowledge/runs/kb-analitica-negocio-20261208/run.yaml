@@ -1,0 +1,12 @@
+schema_version: 1.0.0
+run_id: kb-analitica-negocio-20261208
+plugin: business-knowledge
+plugin_version: 0.9.0
+pathmap_version: 2.0.0
+workspace_root: D:\02-PERSONAL\21-OKF-Researchs\ea-bundles-skeleton
+created_at: '2026-12-08T12:21:28-05:00'
+status: DONE
+meta:
+  scenario: greenfield
+  omitted_gates: []
+  omission_justification: null

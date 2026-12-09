@@ -1,0 +1,18 @@
+{
+  "gate": "G6",
+  "task": "T05",
+  "skill": "af-requirements-pack-publisher",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "requirements/scope-packs/DSP-001-kb-analitica-s1.md"
+  ],
+  "checks": {
+    "validate_okf": "OK (perfil documental; sin aprobación humana)",
+    "validate_pathmap": "valid: true (type DSP, directorio requirements/scope-packs)",
+    "us_ids_check": "9 US y 3 EPC, 0 errores, 0 avisos (--also codebase/analitica-okf, --git-ref origin/master). Con origin/feature/kb-analitica-okf-ideation el conteo se duplica (18 y 6) porque la referencia ya contiene las mismas historias; sin colisión, 0 errores."
+  },
+  "coverage": {"stories": 9, "epics": 3, "criteria": 28, "eligible": 7, "blocked": ["RCP-001-US-005", "RCP-001-US-007"]},
+  "blocking": ["RQ-05 / IM-Q7", "RQ-06 / IM-Q8", "I-13 (formato log.md)", "I-01 a I-04 (contradicciones con documentos stable)"],
+  "reviewer": null,
+  "approved": false
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0006",
+  "candidates": [
+    {
+      "candidate_id": "C-1",
+      "answer": "Un MR cerrado sin aprobar se descarta: vuelve a [*] y el cambio no se publica; para retomarlo se abre un MR nuevo.",
+      "evidence_refs": [
+        "E-001",
+        "E-003"
+      ],
+      "condition": "suspected",
+      "confidence": 0.6,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "business/information-model/IMD-001-kpi-trazable.md",
+          "doc_type": null,
+          "summary": "Convertir T-DEFINICION-05 de INFERENCE a FACT y cerrar IM-Q8."
+        }
+      ],
+      "risks": [
+        "Se pierde el historial de la propuesta si no se guarda el motivo del cierre."
+      ]
+    },
+    {
+      "candidate_id": "C-2",
+      "answer": "Un MR cerrado sin aprobar se descarta con motivo obligatorio registrado en el propio MR, y puede reabrirse como EN_CAMBIO.",
+      "evidence_refs": [
+        "E-002"
+      ],
+      "condition": "unverified",
+      "confidence": 0.4,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "business/information-model/IMD-001-kpi-trazable.md",
+          "doc_type": null,
+          "summary": "Añadir transición de reapertura desde [*] a EN_CAMBIO."
+        },
+        {
+          "action": "amend",
+          "path": "business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md",
+          "doc_type": null,
+          "summary": "Actualizar EXC-03 y la sección 6 con la reapertura."
+        }
+      ],
+      "risks": [
+        "Introduce una transición que ninguna fuente declara."
+      ]
+    }
+  ],
+  "recommended": null
+}

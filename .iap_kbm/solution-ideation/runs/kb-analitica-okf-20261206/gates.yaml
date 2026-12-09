@@ -19,45 +19,119 @@ G0:
   artifacts: []
   at_risk: null
 G1:
-  status: PROPOSED
+  status: APPROVED
   proposal:
-    result: CONDITIONAL
+    result: READY
     checks:
-    - contrato de entrada satisfecho
-    - fuentes trazables; hipótesis separadas de hechos
+    - Condiciones de T01 aceptadas por human:ilver; ver decision-note
+    - Contrato de entrada satisfecho
+    - Hipótesis separadas de hechos
     evidence_refs:
-    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/tasks/T01/evidence/gate-evidence.yaml
-    recorded_at: '2026-12-06T21:59:49-05:00'
-  decision: null
+    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G1/decision-note.md
+    recorded_at: '2026-12-08T11:15:47-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G1/evidence/decision-note.md
+      sha256: 4af45b0c1c668be5751e1860d5d3326b824036662960c8d8bfe5c7f6caab9a74
+    at: '2026-12-08T11:15:47-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G2:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T02 aceptadas por human:ianache; ver decision-note
+    - Patrocinador identificado (declaración humana)
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G2/decision-note.md
+    recorded_at: '2026-12-08T11:27:04-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G2/evidence/decision-note.md
+      sha256: 4fad700f95779dd3c33780382a6662de1739eb7f1db5c55ea92ccc87fe07e343
+    at: '2026-12-08T11:27:05-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G3:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T03 aceptadas por human:ianache; ver decision-note
+    - C11 añadido por decisión humana
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G3/decision-note.md
+    recorded_at: '2026-12-08T11:40:13-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G3/evidence/decision-note.md
+      sha256: 3595471d1eb5809dc468864ecfac884388594c31d6d54b5f79c814ecdc037a14
+    at: '2026-12-08T11:40:13-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G4:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Selección humana S1 registrada
+    - Condiciones de T04 aceptadas por human:ianache
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G4/decision-note.md
+    recorded_at: '2026-12-08T11:53:16-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G4/evidence/decision-note.md
+      sha256: a83b1a6ea4fb906d26ae85430106608a225df63577ebd877a2afe3a2677b9146
+    at: '2026-12-08T11:53:17-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G5:
-  status: PENDING
-  proposal: null
-  decision: null
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T05 aceptadas por human:ianache
+    - Experimentos en not-tested, sin resultados inventados
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G5/decision-note.md
+    recorded_at: '2026-12-08T11:57:17-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G5/evidence/decision-note.md
+      sha256: 1bd2959c7a5d4d90b9371bffc63bdc91f87f86cf7581636e9be3ec5025ae7bdb
+    at: '2026-12-08T11:57:17-05:00'
+    actor_authenticated_by_script: false
   artifacts: []
   at_risk: null
 G6:
-  status: PENDING
-  proposal: null
-  decision: null
-  artifacts: []
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T06 aceptadas por human:ianache; ver decision-note
+    - Handoff sin historias de usuario ni reglas validadas
+    evidence_refs:
+    - .iap_kbm/solution-ideation/runs/kb-analitica-okf-20261206/gates/G6/decision-note.md
+    recorded_at: '2026-12-08T12:05:17-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G6/evidence/decision-note.md
+      sha256: d85af9c8567af5dc8c035d0dfdeb822c62ce948e10914b987b4b4e2f852b8f52
+    at: '2026-12-08T12:05:17-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: design/ideation/kb-analitica-okf-20261206/requirements-handoff.md
+    sha256: 843dff1299e9615d908b1cb55d753aa324ba85dee5ad002cc0cfada7f49a0d26
   at_risk: null

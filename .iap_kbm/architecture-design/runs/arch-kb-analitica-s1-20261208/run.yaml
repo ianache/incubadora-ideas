@@ -1,0 +1,29 @@
+schema_version: 1.0.0
+run_id: arch-kb-analitica-s1-20261208
+plugin: architecture-design
+plugin_version: 0.9.0
+pathmap_version: 1.2.0
+workspace_root: D:\02-PERSONAL\21-OKF-Researchs\ea-bundles-skeleton
+created_at: '2026-12-08T16:40:49-05:00'
+status: DONE
+meta:
+  scenario: greenfield
+  design_path: architecture
+  document_type_paths:
+    ADR: ./architecture/adrs/
+    ASR: ./architecture/asrs/
+    C4: ./architecture/views/c4/
+    SEQ: ./architecture/views/sequences/
+    API: ./architecture/contracts/apis/
+    DASP: ./architecture/solutions/
+  omissions:
+  - gate: G4
+    skill: architecture-conformance-assessor
+    justification: 'Escenario greenfield: no hay baseline ni código verificable de
+      conformidad en S1; G4 (architecture-conformance-assessor) no aplica.'
+  - gate: G5
+    skill: architecture-evolution-governor
+    justification: 'Escenario greenfield: no hay cambio, drift ni deuda sobre un sistema
+      existente en S1; G5 (architecture-evolution-governor) no aplica.'
+  routing_policy: el orchestrator provee el enrutamiento por artefacto; tipos desconocidos
+    se bloquean; solo override explícito del usuario

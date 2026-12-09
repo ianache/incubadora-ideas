@@ -1,0 +1,26 @@
+{"run": "arch-kb-analitica-s1-20261208", "init": true, "at": "2026-12-08T16:40:49-05:00"}
+{"gate": "G0", "proposed": "READY", "at": "2026-12-08T16:42:43-05:00"}
+{"gate": "G0", "approved_by": "human:ianache", "at": "2026-12-08T16:43:05-05:00"}
+{"task": "T01", "to": "IN_PROGRESS", "at": "2026-12-08T16:46:23-05:00"}
+{"task": "T01", "to": "IN_REVIEW", "at": "2026-12-08T16:47:18-05:00"}
+{"task": "T01", "to": "DONE", "at": "2026-12-08T16:47:18-05:00"}
+{"gate": "G1", "proposed": "READY", "at": "2026-12-08T16:55:37-05:00"}
+{"gate": "G1", "approved_by": "human:ianache", "at": "2026-12-08T16:55:38-05:00"}
+{"task": "T02", "to": "IN_PROGRESS", "at": "2026-12-08T16:57:00-05:00"}
+{"task": "T02", "to": "IN_REVIEW", "at": "2026-12-08T16:57:42-05:00"}
+{"task": "T02", "to": "DONE", "at": "2026-12-08T16:57:43-05:00"}
+{"gate": "G2", "proposed": "READY", "at": "2026-12-08T18:42:52-05:00"}
+{"gate": "G2", "approved_by": "human:ianache", "at": "2026-12-08T18:42:52-05:00"}
+{"task": "T03", "to": "IN_PROGRESS", "at": "2026-12-08T18:50:09-05:00"}
+{"task": "T03", "to": "IN_REVIEW", "at": "2026-12-08T18:52:26-05:00"}
+{"task": "T03", "to": "DONE", "at": "2026-12-08T18:52:26-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-08T19:00:54-05:00"}
+{"gate": "G3", "approved_by": "human:ianache", "at": "2026-12-08T19:00:54-05:00"}
+{"task": "T04", "to": "IN_PROGRESS", "at": "2026-12-08T19:03:35-05:00"}
+{"task": "T04", "to": "IN_REVIEW", "at": "2026-12-08T19:04:05-05:00"}
+{"task": "T04", "to": "DONE", "at": "2026-12-08T20:01:10-05:00"}
+{"gate": "G6", "proposed": "READY", "at": "2026-12-08T20:03:05-05:00"}
+{"gate": "G4", "omission_justified": true, "at": "2026-12-08T20:04:02-05:00"}
+{"gate": "G5", "omission_justified": true, "at": "2026-12-08T20:04:03-05:00"}
+{"run_status": "DONE", "at": "2026-12-08T20:04:03-05:00"}
+{"gate": "G6", "approved_by": "human:ianache", "at": "2026-12-08T20:04:03-05:00"}

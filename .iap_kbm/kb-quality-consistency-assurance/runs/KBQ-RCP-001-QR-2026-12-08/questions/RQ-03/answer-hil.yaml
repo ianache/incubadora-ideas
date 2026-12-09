@@ -1,0 +1,9 @@
+schema_version: '1.0'
+question_id: Q-0003
+decision:
+  mode: candidate
+  candidate_id: C-2
+  custom_answer: null
+rationale: 'Decisión declarada por el usuario en la sesión: mantener merges locales y declarar H3 cumplida solo en repositorio local. Sin justificación adicional registrada.'
+decided_by: 'human:ianache (declaración del usuario en la sesión)'
+approved: true

@@ -1,0 +1,6 @@
+actor: human:ianache
+evidence:
+  path: gates/G4/evidence/decision-note.md
+  sha256: 682936b39a53696deef1a8120b0f6cdf91e9b3f3e019b29378c3b8f6153bb4d9
+at: '2026-12-08T13:38:20-05:00'
+actor_authenticated_by_script: false

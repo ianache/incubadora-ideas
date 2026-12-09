@@ -1,0 +1,192 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: db55e62ec5774c88af736cddb1381801
+    evidence:
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: 99e4ba44eac150393a5930ad867596410b5c1b1e30b64e37070569a5daccd527
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: 99e4ba44eac150393a5930ad867596410b5c1b1e30b64e37070569a5daccd527
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T01/evidence/gate-evidence.json
+    at_risk: null
+    updated_at: '2026-12-08T14:10:10-05:00'
+    first_started_at: '2026-12-08T14:08:54-05:00'
+    finished_at: '2026-12-08T14:10:10-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T02:
+    status: DONE
+    execution_id: 666eeed459d247a984532bdf71fd49fc
+    evidence:
+    - path: tasks/T02/evidence/gate-evidence.json
+      sha256: 6a867c886861fcc3d9da21730d864b2022bb207cf9e611800a05d7b15bdef724
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T02/evidence/gate-evidence.json
+    - path: tasks/T02/evidence/gate-evidence.json
+      sha256: 6a867c886861fcc3d9da21730d864b2022bb207cf9e611800a05d7b15bdef724
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T02/evidence/gate-evidence.json
+    at_risk:
+      since: '2026-12-09T11:27:55-05:00'
+      because: G2
+      reason: Reaprobación tras reapertura y reaprobación de G1 (RCP-001 0.1.1)
+    updated_at: '2026-12-08T14:27:19-05:00'
+    first_started_at: '2026-12-08T14:23:11-05:00'
+    finished_at: '2026-12-08T14:27:19-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T03:
+    status: DONE
+    execution_id: 035ffc618c5f4226a2e39ad8a4af0181
+    evidence:
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: 64f55134afd8f8dbde856371628425858362954c1c6069bc54ced96b184a6e17
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/acceptance-review.yaml
+      sha256: 423d81cd15c14ee8f2eed8c5f2ead6fadd233f3e61630b612f819fcfee8b0b45
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/acceptance-review.yaml
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: 64f55134afd8f8dbde856371628425858362954c1c6069bc54ced96b184a6e17
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/acceptance-review.yaml
+      sha256: 423d81cd15c14ee8f2eed8c5f2ead6fadd233f3e61630b612f819fcfee8b0b45
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/acceptance-review.yaml
+    at_risk:
+      since: '2026-12-09T11:31:52-05:00'
+      because: G3
+      reason: 'edición posterior a la aprobación: requirements/context-packs/user-stories/RCP-001-US-008.md'
+    updated_at: '2026-12-08T15:56:23-05:00'
+    first_started_at: '2026-12-08T15:55:45-05:00'
+    finished_at: '2026-12-08T15:56:23-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T04:
+    status: DONE
+    execution_id: d1ecc34311fc475eb78044c210ddaea2
+    evidence:
+    - path: tasks/T04/evidence/gate-evidence.json
+      sha256: acf78779f186e74465388db2655f046f618b3a8c215979b264d189d570e0252a
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T04/evidence/gate-evidence.json
+    - path: tasks/T04/evidence/gate-evidence.json
+      sha256: acf78779f186e74465388db2655f046f618b3a8c215979b264d189d570e0252a
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T04/evidence/gate-evidence.json
+    at_risk:
+      since: '2026-12-09T11:37:20-05:00'
+      because: G4
+      reason: Reaprobación tras reaprobación de G3 y actualización de la nota de G4
+        (2026-12-09)
+    updated_at: '2026-12-08T16:00:01-05:00'
+    first_started_at: '2026-12-08T15:59:21-05:00'
+    finished_at: '2026-12-08T16:00:01-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T05:
+    status: DONE
+    execution_id: 89502cf4e15e4f7abf4a02ba0b1de1af
+    evidence:
+    - path: tasks/T05/evidence/gate-evidence.json
+      sha256: bd70329a752cdc654fc27c5afe69019c7133c2a72ed27ebdeb14780a15207cd0
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T05/evidence/gate-evidence.json
+    - path: tasks/T05/evidence/gate-evidence.json
+      sha256: bd70329a752cdc654fc27c5afe69019c7133c2a72ed27ebdeb14780a15207cd0
+      source: .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T05/evidence/gate-evidence.json
+    at_risk:
+      since: '2026-12-09T11:38:06-05:00'
+      because: G5
+      reason: Reaprobación tras reaprobación de G4 (cadena de gates, 2026-12-09)
+    updated_at: '2026-12-08T16:04:15-05:00'
+    first_started_at: '2026-12-08T16:03:03-05:00'
+    finished_at: '2026-12-08T16:04:15-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T14:08:54-05:00'
+  actor: human:ianache
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T14:10:10-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T14:10:10-05:00'
+  actor: human:ianache
+  reason: null
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T14:23:11-05:00'
+  actor: human:ianache
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T14:27:19-05:00'
+  actor: process:run-core
+  reason: null
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T14:27:19-05:00'
+  actor: human:ianache
+  reason: null
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T15:55:45-05:00'
+  actor: human:ianache
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T15:56:23-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T15:56:23-05:00'
+  actor: human:ianache
+  reason: null
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T15:59:21-05:00'
+  actor: human:ianache
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T16:00:00-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T16:00:01-05:00'
+  actor: human:ianache
+  reason: null
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T16:03:03-05:00'
+  actor: human:ianache
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T16:04:14-05:00'
+  actor: process:run-core
+  reason: null
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T16:04:15-05:00'
+  actor: human:ianache
+  reason: null

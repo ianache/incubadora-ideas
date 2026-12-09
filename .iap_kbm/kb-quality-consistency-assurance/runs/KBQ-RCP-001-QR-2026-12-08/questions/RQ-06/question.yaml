@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0006",
+  "rq_ref": "RQ-06",
+  "asked_by": "RCP-001 (sección Preguntas abiertas)",
+  "question": "¿Qué ocurre con un MR cerrado sin aprobar (IM-Q8)?",
+  "context": {
+    "task_ref": "T01 (G1, RCP-001)",
+    "related_paths": [
+      "requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md"
+    ],
+    "deadline": null
+  }
+}

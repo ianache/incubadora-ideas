@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T05 CONDITIONAL aceptado por human:ianache; condiciones en gates/G6/decision-note.md
+- validate_okf y validate_pathmap OK para DSP; us_ids 0 errores
+evidence_refs:
+- .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T05/evidence/gate-evidence.json
+recorded_at: '2026-12-08T16:05:48-05:00'

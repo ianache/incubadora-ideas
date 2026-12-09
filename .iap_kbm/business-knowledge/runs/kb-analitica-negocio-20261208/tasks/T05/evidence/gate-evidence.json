@@ -1,0 +1,11 @@
+{
+  "gate": "G5",
+  "skill": "biz-information-model-designer",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/information-model/IMD-001-kpi-trazable.md"
+  ],
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": ["IM-Q2", "IM-Q3", "IM-Q7"]
+}

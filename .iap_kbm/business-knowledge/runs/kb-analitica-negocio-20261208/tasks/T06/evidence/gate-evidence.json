@@ -1,0 +1,19 @@
+{
+  "gate": "G6",
+  "task": "T06",
+  "skill": "biz-pack-validator-publisher",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/context-packs/BCP-001-kb-analitica-kpi.md"
+  ],
+  "checks": {
+    "check_pack": "OK (0 errores, 0 avisos, 43 documentos)",
+    "validate_okf": "OK (perfil documental; sin aprobación humana)",
+    "traceability_matrix": "BO -> BCAP -> BR -> TRM -> IMD/BSN incluida en BCP-001 §12.3",
+    "ids_verified_by_reading": true
+  },
+  "gaps": ["HUE-01", "HUE-02", "HUE-03", "HUE-04"],
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": ["IM-Q7 / BSN-Q1", "IM-Q2", "IM-Q3", "BOQ-03"]
+}

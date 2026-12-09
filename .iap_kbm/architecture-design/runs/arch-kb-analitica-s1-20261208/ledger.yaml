@@ -1,0 +1,163 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: 23769fa0affe413bb0490d572ad9e912
+    evidence:
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: f8dbe0a2e137bd4c703f8554377f9f4f8db550d44a0844bf8de70573eb4c97fc
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/output-manifest.json
+      sha256: 390b00c6f187250bd63dc628f02a4c467474e031450a8fb56da1359754bbef2e
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/output-manifest.json
+    - path: tasks/T01/evidence/gate-evidence.json
+      sha256: f8dbe0a2e137bd4c703f8554377f9f4f8db550d44a0844bf8de70573eb4c97fc
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/gate-evidence.json
+    - path: tasks/T01/evidence/output-manifest.json
+      sha256: 390b00c6f187250bd63dc628f02a4c467474e031450a8fb56da1359754bbef2e
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-08T16:47:18-05:00'
+    first_started_at: '2026-12-08T16:46:23-05:00'
+    finished_at: '2026-12-08T16:47:18-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T02:
+    status: DONE
+    execution_id: 5c8af8f5fe5b40e481f2d5c957354dd2
+    evidence:
+    - path: tasks/T02/evidence/gate-evidence.json
+      sha256: 9d1e7073cb09074265b39f87610668547e838fa124e6b95f3e7979d9abe432a2
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/gate-evidence.json
+    - path: tasks/T02/evidence/output-manifest.json
+      sha256: 6dccb813a28def8ad662d1166a64a2a11636133b4879f2f3813eb79943e5fc49
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/output-manifest.json
+    - path: tasks/T02/evidence/gate-evidence.json
+      sha256: 9d1e7073cb09074265b39f87610668547e838fa124e6b95f3e7979d9abe432a2
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/gate-evidence.json
+    - path: tasks/T02/evidence/output-manifest.json
+      sha256: 6dccb813a28def8ad662d1166a64a2a11636133b4879f2f3813eb79943e5fc49
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-08T16:57:43-05:00'
+    first_started_at: '2026-12-08T16:57:00-05:00'
+    finished_at: '2026-12-08T16:57:43-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T03:
+    status: DONE
+    execution_id: a245202c99c34a0f8864d1e7c18653ed
+    evidence:
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: eead358072f6d4b765bb2c1564c783c0186cb188a8e1e31fa1dcc1692f207225
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/output-manifest.json
+      sha256: ceb2f4a31b3684260af7669eddbcad99cc6c04f8826fe6115ed875e9c5c16c4a
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/output-manifest.json
+    - path: tasks/T03/evidence/gate-evidence.json
+      sha256: eead358072f6d4b765bb2c1564c783c0186cb188a8e1e31fa1dcc1692f207225
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/gate-evidence.json
+    - path: tasks/T03/evidence/output-manifest.json
+      sha256: ceb2f4a31b3684260af7669eddbcad99cc6c04f8826fe6115ed875e9c5c16c4a
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-08T18:52:26-05:00'
+    first_started_at: '2026-12-08T18:50:09-05:00'
+    finished_at: '2026-12-08T18:52:26-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+  T04:
+    status: DONE
+    execution_id: 22a408b6ae4349edbfc5813b7fd1baf0
+    evidence:
+    - path: tasks/T04/evidence/gate-evidence.json
+      sha256: a434316cc23c104931d3b2e6cc53827d76db4da51f678f47906d066cbbdd0491
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/gate-evidence.json
+    - path: tasks/T04/evidence/output-manifest.json
+      sha256: d2147c268022767d1475d707b2ffce17f4798fa8ff387b3c48927617402f0adf
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/output-manifest.json
+    - path: tasks/T04/evidence/gate-evidence.json
+      sha256: a434316cc23c104931d3b2e6cc53827d76db4da51f678f47906d066cbbdd0491
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/gate-evidence.json
+    - path: tasks/T04/evidence/output-manifest.json
+      sha256: d2147c268022767d1475d707b2ffce17f4798fa8ff387b3c48927617402f0adf
+      source: .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-08T20:01:10-05:00'
+    first_started_at: '2026-12-08T19:03:35-05:00'
+    finished_at: '2026-12-08T20:01:10-05:00'
+    execution_count: 1
+    claude_session: f37b15f5-b692-4769-8975-9113737f2b84
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T16:46:23-05:00'
+  actor: human:ianache
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T16:47:18-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T16:47:18-05:00'
+  actor: human:ianache
+  reason: null
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T16:57:00-05:00'
+  actor: human:ianache
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T16:57:42-05:00'
+  actor: process:run-core
+  reason: null
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T16:57:43-05:00'
+  actor: human:ianache
+  reason: null
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T18:50:09-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T18:52:26-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T18:52:26-05:00'
+  actor: human:ianache
+  reason: null
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-08T19:03:35-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-08T19:04:05-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-08T20:01:10-05:00'
+  actor: human:ianache
+  reason: null

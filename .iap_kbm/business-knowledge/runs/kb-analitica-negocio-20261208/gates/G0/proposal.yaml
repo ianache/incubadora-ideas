@@ -1,0 +1,6 @@
+result: READY
+checks:
+- Alcance y fuentes aceptados por human:ianache
+evidence_refs:
+- .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G0/scope.md
+recorded_at: '2026-12-08T12:22:16-05:00'

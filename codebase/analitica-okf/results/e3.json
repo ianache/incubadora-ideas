@@ -1,0 +1,56 @@
+{
+  "casos": [
+    {
+      "cambio": "alta",
+      "pasos": {
+        "merge_develop_release_main": "ok",
+        "entrada_log": "ok",
+        "validador_main": "ok"
+      },
+      "ok": true,
+      "errores": []
+    },
+    {
+      "cambio": "modificacion",
+      "pasos": {
+        "merge_develop_release_main": "ok",
+        "entrada_log": "ok",
+        "validador_main": "ok"
+      },
+      "ok": true,
+      "errores": []
+    },
+    {
+      "cambio": "retirada",
+      "pasos": {
+        "merge_develop_release_main": "ok",
+        "entrada_log": "ok",
+        "validador_main": "ok"
+      },
+      "ok": true,
+      "errores": []
+    }
+  ],
+  "limitacion": "merges locales; sin MR de GitLab ni aprobaciones reales",
+  "resumen": {
+    "cambios": 3,
+    "completados": 3,
+    "umbral_H3": "3 de 3",
+    "H3_cumplida": true
+  },
+  "historial_main": [
+    "7e9b8e9 MR feature/retirada-defectos a main (aprobado por human:ianache)",
+    "dfd4bd9 MR feature/retirada-defectos a release (aprobado por human:ianache)",
+    "b4d9dae MR feature/retirada-defectos a develop (autor: colaborador)",
+    "9dbb1b0 Retirada de defectos-escapados",
+    "1cfcc2e MR feature/mod-velocidad a main (aprobado por human:ianache)",
+    "37d63af MR feature/mod-velocidad a release (aprobado por human:ianache)",
+    "33a7e26 MR feature/mod-velocidad a develop (autor: colaborador)",
+    "90a0f01 ModificaciÃ³n de velocidad",
+    "69944e7 MR feature/alta-throughput a main (aprobado por human:ianache)",
+    "2999724 MR feature/alta-throughput a release (aprobado por human:ianache)",
+    "1dc1dcb MR feature/alta-throughput a develop (autor: colaborador)",
+    "f9511d1 Carga inicial de la KB de ejemplo",
+    "2bfefe9 Alta de KPI throughput"
+  ]
+}

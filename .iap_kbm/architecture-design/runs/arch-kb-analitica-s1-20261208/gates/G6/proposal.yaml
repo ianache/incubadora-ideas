@@ -1,0 +1,7 @@
+result: READY
+checks:
+- T04 NOT_READY aceptado por human:ianache (tipo ADH no mapeado); condiciones en gates/G6/decision-note.md
+- entradas G1, G2 y G3 aprobadas con condiciones
+evidence_refs:
+- .iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T04/evidence/gate-evidence.json
+recorded_at: '2026-12-08T20:03:05-05:00'

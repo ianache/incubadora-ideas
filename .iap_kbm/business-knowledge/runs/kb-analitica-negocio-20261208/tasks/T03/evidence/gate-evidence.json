@@ -1,0 +1,13 @@
+{
+  "gate": "G3",
+  "skill": "biz-glossary-curator",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    "business/terms/CTLG-TRM.md",
+    "business/terms/TRM-001-kpi.md",
+    "business/terms/TRM-019-okf.md"
+  ],
+  "reviewer": null,
+  "approved": false,
+  "blocking_questions": []
+}

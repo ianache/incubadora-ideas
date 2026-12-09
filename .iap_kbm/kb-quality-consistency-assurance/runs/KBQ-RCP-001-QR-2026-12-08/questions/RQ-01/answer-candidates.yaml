@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "question_id": "Q-0001",
+  "candidates": [
+    {
+      "candidate_id": "C-1",
+      "answer": "Mantener los umbrales tal como están en el plan (E1 ≥80 % en <2 min; E2 ≥4 de 5; E3 3 de 3; E4 100 %) y confirmarlos como criterio de paso.",
+      "evidence_refs": [
+        "E-001",
+        "E-002",
+        "E-003",
+        "E-004"
+      ],
+      "condition": "confirmed",
+      "confidence": 0.7,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+          "doc_type": null,
+          "summary": "Marcar los umbrales como confirmados por el humano y registrar la fecha de confirmación."
+        }
+      ],
+      "risks": [
+        "Muestras de 5 personas: el umbral 4 de 5 tiene poca potencia estadística (la muestra es orientativa según requirements-handoff.md)."
+      ]
+    },
+    {
+      "candidate_id": "C-2",
+      "answer": "Mantener los umbrales y aumentar el tamaño de muestra de E2 antes de ejecutar, para que el resultado tenga más peso que orientativo.",
+      "evidence_refs": [
+        "E-004"
+      ],
+      "condition": "unverified",
+      "confidence": 0.4,
+      "kb_delta": [
+        {
+          "action": "amend",
+          "path": "design/ideation/kb-analitica-okf-20261206/experiment-plan.md",
+          "doc_type": null,
+          "summary": "Cambiar el tamaño de muestra de E2 y su criterio de éxito."
+        }
+      ],
+      "risks": [
+        "Ningún documento de la KB justifica un tamaño mayor; sería una decisión sin evidencia."
+      ]
+    }
+  ],
+  "recommended": null
+}

@@ -1,0 +1,6 @@
+result: READY
+checks:
+- Condiciones de T02 aceptadas por human:ianache
+evidence_refs:
+- .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G2/decision-note.md
+recorded_at: '2026-12-08T13:26:27-05:00'

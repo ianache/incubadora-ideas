@@ -1,0 +1,264 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Alcance S1 aceptado tal como está por human:ianache
+    - 'Bloqueo G2 pendiente: se elige opción A (business-knowledge primero)'
+    evidence_refs:
+    - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G0/scope.md
+    recorded_at: '2026-12-08T12:21:09-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G0/evidence/scope.md
+      sha256: 04dfd20c5e9c46bec1e6ed7e0f619415abfc687aa14a304927d5099ca6d26e2d
+    at: '2026-12-08T12:21:10-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G1/evidence/decision-note-propuesta-2026-12-09.md
+      sha256: 6eb5c335b82d4733237021cdd2f7f9241171f57060d49f49d264cd0cd10c77ab
+    at: '2026-12-09T11:27:06-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md
+    sha256: f94136205c341ace8350c93c7fee4538a9bd674155ac60e40260411f6a00e5b5
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-09T11:24:26-05:00'
+    reason: 'edición posterior a la aprobación: requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md'
+    demoted:
+    - requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - T01 CONDITIONAL aceptado por human:ianache; condiciones en gates/G1/decision-note.md
+        - validate_okf y validate_pathmap OK
+        evidence_refs:
+        - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T01/evidence/gate-evidence.json
+        recorded_at: '2026-12-08T14:19:47-05:00'
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G1/evidence/decision-note.md
+          sha256: b30ac41ce27043bb0004110f63ac9a6a346431badea057d18f18d48c7d426d08
+        at: '2026-12-08T14:19:47-05:00'
+        actor_authenticated_by_script: false
+G2:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G2/evidence/decision-note-propuesta-2026-12-09.md
+      sha256: d331c8cfe289980423901a932f35d1735ea054387eb82bed57e4f23e62ac5165
+    at: '2026-12-09T11:27:56-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: human:ianache
+    at: '2026-12-09T11:27:55-05:00'
+    reason: Reaprobación tras reapertura y reaprobación de G1 (RCP-001 0.1.1)
+    demoted: []
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - Handoff G6 de business-knowledge aprobado con condiciones (BCP-001 stable);
+          condiciones en gates/G2/decision-note.md
+        - 'check_pack.py: 0 errores, 0 avisos'
+        evidence_refs:
+        - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/gates/G2/decision-note.md
+        recorded_at: '2026-12-08T14:22:20-05:00'
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G2/evidence/decision-note.md
+          sha256: 25a5b6363411b2510164b534ba10aa6ffa3a5a36f0a828e506a0798dad6ab509
+        at: '2026-12-08T14:22:21-05:00'
+        actor_authenticated_by_script: false
+G3:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G3/evidence/decision-note-propuesta-2026-12-09.md
+      sha256: 176d7c65f8f52118f4689d51e121f3f19cb6a696493f5eb24cebf754a499e5d1
+    at: '2026-12-09T11:35:36-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/context-packs/user-stories/RCP-001-US-001.md
+    sha256: 3c739c80ca2db4505247522e3a9f45e6522bedeef38479055401c40a6757b7e7
+  - path: requirements/context-packs/user-stories/RCP-001-US-002.md
+    sha256: 29b2f499fe8462aab8cd929d01e63b6ae6d455d1448ae0b66a320aa145bd4c8c
+  - path: requirements/context-packs/user-stories/RCP-001-US-003.md
+    sha256: d6d8b20e00af503813a3673c88001a97a7206c792a111e7ce95e77e9e87febce
+  - path: requirements/context-packs/user-stories/RCP-001-US-004.md
+    sha256: 41fde9eacdef81bf4bb5f94c64947f1371185fdd0f25f92c2ab4a0330f5078dd
+  - path: requirements/context-packs/user-stories/RCP-001-US-005.md
+    sha256: b742139227781ffb87c04db40eb55e506c00320adc180a5732f6cc28b239703e
+  - path: requirements/context-packs/user-stories/RCP-001-US-006.md
+    sha256: 4b5311248e8ebb4fef26831966d16b32a3ed9d90f2adb32cd7070b9610e8310c
+  - path: requirements/context-packs/user-stories/RCP-001-US-007.md
+    sha256: 06c064fa223fb6a8818c20a018c78a6016b5746f6769000db2f3120f6172a839
+  - path: requirements/context-packs/user-stories/RCP-001-US-008.md
+    sha256: 1419e0b3e3914fee16b1f0978ac6d0c6281ad34520d8fc85e49eb5a1ae2b2335
+  - path: requirements/context-packs/user-stories/RCP-001-US-009.md
+    sha256: e829f50632ecbc0ee8c1c3b08cfc0c81573651e9009b5a0a478f396810eaed13
+  - path: requirements/context-packs/epics/RCP-001-EPC-001.md
+    sha256: fd3a86d9f1928bb73a1d6d348751092a33f7a8183beeaec07ba5b23c14f2b1bd
+  - path: requirements/context-packs/epics/RCP-001-EPC-002.md
+    sha256: d9b22a705d59158a5eff846938fc5308cd63e27212ec4e24a1f3f3d56ef0c260
+  - path: requirements/context-packs/epics/RCP-001-EPC-003.md
+    sha256: a9097256de165924002d9eafdd91a748a231a2198e4094d297e967948f88ecc5
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-09T11:31:52-05:00'
+    reason: 'edición posterior a la aprobación: requirements/context-packs/user-stories/RCP-001-US-008.md'
+    demoted:
+    - requirements/context-packs/user-stories/RCP-001-US-001.md
+    - requirements/context-packs/user-stories/RCP-001-US-002.md
+    - requirements/context-packs/user-stories/RCP-001-US-003.md
+    - requirements/context-packs/user-stories/RCP-001-US-004.md
+    - requirements/context-packs/user-stories/RCP-001-US-005.md
+    - requirements/context-packs/user-stories/RCP-001-US-006.md
+    - requirements/context-packs/user-stories/RCP-001-US-007.md
+    - requirements/context-packs/user-stories/RCP-001-US-008.md
+    - requirements/context-packs/user-stories/RCP-001-US-009.md
+    - requirements/context-packs/epics/RCP-001-EPC-001.md
+    - requirements/context-packs/epics/RCP-001-EPC-002.md
+    - requirements/context-packs/epics/RCP-001-EPC-003.md
+    previous:
+      proposal: null
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G3/evidence/decision-note-propuesta-2026-12-09.md
+          sha256: 176d7c65f8f52118f4689d51e121f3f19cb6a696493f5eb24cebf754a499e5d1
+        at: '2026-12-09T11:28:30-05:00'
+        actor_authenticated_by_script: false
+G4:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G4/evidence/decision-note-propuesta-2026-12-09.md
+      sha256: c6c410d3adbbbd7a27ff0be36660bbdb76263b2790a4f7abe58039b2d8332c86
+    at: '2026-12-09T11:37:21-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: human:ianache
+    at: '2026-12-09T11:37:20-05:00'
+    reason: Reaprobación tras reaprobación de G3 y actualización de la nota de G4
+      (2026-12-09)
+    demoted: []
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - T03 NOT_READY aceptado por human:ianache; US-005 y US-007 bloqueadas; condiciones
+          en gates/G4/decision-note.md
+        - 'acceptance-review.yaml: 9 US, 28 criterios revisados'
+        evidence_refs:
+        - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T03/evidence/gate-evidence.json
+        recorded_at: '2026-12-08T15:57:01-05:00'
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G4/evidence/decision-note.md
+          sha256: 39ce0d50a1554c5d0940ebb483e7ae6e36399f127eade06c3e3afab9cc78e112
+        at: '2026-12-08T15:57:02-05:00'
+        actor_authenticated_by_script: false
+G5:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G5/evidence/decision-note-propuesta-2026-12-09.md
+      sha256: 07d07e0193f280ea33ec93d9fa97d94e546181c4a83076baecc3fff2d3a5a56f
+    at: '2026-12-09T11:38:06-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md
+    sha256: 9baaf8177c12d34312e986c14239fd06d756eacf3ce7ba55b372afb51fea0b3b
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: human:ianache
+    at: '2026-12-09T11:38:06-05:00'
+    reason: Reaprobación tras reaprobación de G4 (cadena de gates, 2026-12-09)
+    demoted:
+    - requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - T04 CONDITIONAL aceptado por human:ianache; condiciones en gates/G5/decision-note.md
+        - validate_okf y validate_pathmap OK para IMP
+        evidence_refs:
+        - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T04/evidence/gate-evidence.json
+        recorded_at: '2026-12-08T16:00:54-05:00'
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G5/evidence/decision-note.md
+          sha256: 0153694e3619cf202f3de8c2a8c7574f8c51f3c1be51a40087ada81f7bbac123
+        at: '2026-12-08T16:00:54-05:00'
+        actor_authenticated_by_script: false
+G6:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G6/evidence/decision-note-propuesta-2026-12-09.md
+      sha256: adb94154c47310bbb260dc9f31325ad6389f8fc57a0e2f133633c76d6d344fd1
+    at: '2026-12-09T11:41:36-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/scope-packs/DSP-001-kb-analitica-s1.md
+    sha256: 09021476376d725274d0539be3d8313bbcd5be7e28cf130c83229bd869ca3f45
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-09T11:41:12-05:00'
+    reason: 'edición posterior a la aprobación: requirements/scope-packs/DSP-001-kb-analitica-s1.md'
+    demoted:
+    - requirements/scope-packs/DSP-001-kb-analitica-s1.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - T05 CONDITIONAL aceptado por human:ianache; condiciones en gates/G6/decision-note.md
+        - validate_okf y validate_pathmap OK para DSP; us_ids 0 errores
+        evidence_refs:
+        - .iap_kbm/requirements-engineering/runs/kb-analitica-okf-re-20261208/tasks/T05/evidence/gate-evidence.json
+        recorded_at: '2026-12-08T16:05:48-05:00'
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G6/evidence/decision-note.md
+          sha256: b3097af1da81737ef529a4e260b79a2cf2baaebee3ca126451b3f90efe3cb0c3
+        at: '2026-12-08T16:05:48-05:00'
+        actor_authenticated_by_script: false

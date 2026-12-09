@@ -1,0 +1,209 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Alcance y fuentes aceptados por human:ianache
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G0/scope.md
+    recorded_at: '2026-12-08T12:22:16-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G0/evidence/scope.md
+      sha256: c23d056b85ef860a16eeac5a68af6e86a13aac99b3ad35dbace337fc85446fc9
+    at: '2026-12-08T12:22:16-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T01 aceptadas por human:ianache
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G1/decision-note.md
+    recorded_at: '2026-12-08T12:25:46-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G1/evidence/decision-note.md
+      sha256: eedb13de89da78e65be94f1e64f950c424b881fbb3223b8fef765620703bd384
+    at: '2026-12-08T12:25:46-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/objectives/BO-001-trazabilidad-objetivo-kpi.md
+    sha256: 1f83a099696fbe0c7b56f4643813743a57ad446a361d7663b036638e01ecf16c
+  at_risk: null
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T02 aceptadas por human:ianache
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G2/decision-note.md
+    recorded_at: '2026-12-08T13:26:27-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G2/evidence/decision-note.md
+      sha256: 280d14076ab1894e03014be41b5f443ed2bbbd164fdc6431e3243f58dfd3fa48
+    at: '2026-12-08T13:26:28-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/stakeholders/STK-001-patrocinador.md
+    sha256: 224f177193d3173fcfd0a25148e74d68c40ff6bae4e3edb16295113fa89c9b32
+  - path: business/stakeholders/STK-002-equipo-bi.md
+    sha256: 756af873acdc1acb3d8d6c640a9c89f8c736337871b0a863f370538336d28b31
+  - path: business/stakeholders/STK-003-bi-analyst.md
+    sha256: 89237607b4e043d158acc3c27d0fd03516f526088b819d01d34d195430643de7
+  - path: business/stakeholders/STK-004-business-user.md
+    sha256: c959408c9ab697c3ca19c7f57daf78a15564ea693c883a47498536ccba37b4cb
+  - path: business/stakeholders/STK-005-equipos-producto.md
+    sha256: a494cff1d6d09213142b2f7fa2507a274619bc67958ea065b708cb4f19d3a5a4
+  - path: business/capabilities/BCAP-001-gestion-definiciones-kpi.md
+    sha256: 9080ae6f3724567130015dd069ef3effaeebb02dde98407dbdca2bb0e55261f2
+  - path: business/capabilities/BCAP-002-planificacion-y-registro-gitlab.md
+    sha256: 3cffcff5a6840256149a298c8b21f84a1d7792fc392d3bdac5741697b313298c
+  at_risk: null
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T03 aceptadas por human:ianache
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G3/decision-note.md
+    recorded_at: '2026-12-08T13:34:03-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G3/evidence/decision-note.md
+      sha256: b72e76191c0750ce2d4b7d6bf500a0df851cce085d4dac1e5dcb23e68ce24c8a
+    at: '2026-12-08T13:34:04-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/terms/TRM-001-kpi.md
+    sha256: ce83c35817779d73eadf53f64eb2ad265c7e90ff21445f365b3619a1506f663c
+  - path: business/terms/TRM-002-objetivo-de-negocio.md
+    sha256: 779c6b275cf596746e92ce658e9e31b050280f1b9527549ed51c82c8b7f054a5
+  - path: business/terms/TRM-003-medicion.md
+    sha256: 0ab1d188b76ac83a21e117b578c4bef5c972ce3910ece7f7a20243150082913d
+  - path: business/terms/TRM-004-definicion-de-kpi.md
+    sha256: 4b24abe74afccfbd0c9c8638ab463f933713de7d17d457e065ebc6098e05fdbf
+  - path: business/terms/TRM-005-repositorio-central-de-definiciones.md
+    sha256: e8f2c9535574952d825ba247f274ef2b805150449ae6eb1a8bbd594611a3c4f2
+  - path: business/terms/TRM-006-repositorio-de-producto.md
+    sha256: e828ef2e706aba07092adb99f70d6564107da0e533af48a6ddb9a5074d6ff060
+  - path: business/terms/TRM-007-label-task.md
+    sha256: 092438f141d7d5cd79268cfed2a3a23bd3e23600dd84e91b1bea4d5abf3f0d3c
+  - path: business/terms/TRM-008-label-user-story.md
+    sha256: c41e92400198568268b370d1cb1782e6f221a3241f962dd9ab8827173b8125ce
+  - path: business/terms/TRM-009-label-bug.md
+    sha256: 05475299a67bcfa102210d83f513baa17dd2653216b23fbf743e81883194ac6a
+  - path: business/terms/TRM-010-milestone-sprint.md
+    sha256: e5f7e666c6b9b8cc4611d6d13ed172999b249298a8b04761561437572a38cbd5
+  - path: business/terms/TRM-011-defectos-escapados.md
+    sha256: ed170ea043e66e0072187e53d464540f0fe571b2b92fb6fdc60c6a84e86ad6b5
+  - path: business/terms/TRM-012-horas-registradas.md
+    sha256: 51263e7e2326012bd24f24d7713bbbdbed8d654ba2b29cba60acd902a2d57f5b
+  - path: business/terms/TRM-013-lead-time.md
+    sha256: 05aba049cfeedb7de535e3e18bc89d1f1898843c2a234fdb389a7e7ed3688a38
+  - path: business/terms/TRM-014-sla.md
+    sha256: 35fe6e12fc539409051018210186de900177c21e03c31289118c306077f46b81
+  - path: business/terms/TRM-015-bi-analyst.md
+    sha256: c57e7f496e91539c4bac6830b9d9cbdb55e65fc91e535cb4742a8313d1941d57
+  - path: business/terms/TRM-016-business-user.md
+    sha256: c9ee7c19dd1d7a0287c3906f7da8ad3a58ca9aea3e9413b0166385131c71ef58
+  - path: business/terms/TRM-017-patrocinador.md
+    sha256: e57d936e6b14e11aac3a653a1d78051fbbe75d0b24fb056cbf5153d460ac803b
+  - path: business/terms/TRM-018-bcp.md
+    sha256: ae89b1cfc34af85b7e27b6bc5177d4733a503eee7a5fd7aa6b9de2dddbbfb172
+  - path: business/terms/TRM-019-okf.md
+    sha256: 1bf0a0779cebdb7091fa343a42991cff16c3d6fa559ca7b7895d0e29ebb95a04
+  at_risk: null
+G4:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T04 aceptadas por human:ianache
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G4/decision-note.md
+    recorded_at: '2026-12-08T13:38:18-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G4/evidence/decision-note.md
+      sha256: 682936b39a53696deef1a8120b0f6cdf91e9b3f3e019b29378c3b8f6153bb4d9
+    at: '2026-12-08T13:38:20-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/rules/BR-001.md
+    sha256: b3bec3c864d067f71746ac68512f81859ed1e801d1696c5288bd1ecc5e611d76
+  - path: business/rules/BR-002.md
+    sha256: 69846c26f126576300297aa2f7009f249e37e3a585b1403f8a2a8342ce701e5a
+  - path: business/rules/BR-003.md
+    sha256: 11e35e8517133fedd5d6e66a3e6fdffe399ce111a8a52eea1cc16d3f122d2679
+  - path: business/rules/BR-004.md
+    sha256: ad094236e2b09c2c7767afc19242c6a69c2e789eccd526e002d5cad0799a8930
+  - path: business/rules/BR-005.md
+    sha256: a2148218790c84abedc380af350eca3094a5ed3295c73dfad91806af1cbc89ee
+  - path: business/rules/BR-006.md
+    sha256: d3bbc9351dca480ff9593c21fa63ab667e258499320a050708d0a11672144e8c
+  - path: business/rules/BR-007.md
+    sha256: e72d318b00ee4f49355217452ab2e9401dc46cc0dd73d9172a2685ad62fee920
+  - path: business/rules/BR-008.md
+    sha256: ae13c78bd9ab6a4bc4a9f109234424cc979e54db22511764209c949bb4f3f825
+  - path: business/rules/BR-009.md
+    sha256: 36e234fb76c3f9253da89e406e34436b7bc94ffd1ba44e5e4e1fba00cc5845b4
+  - path: business/rules/BR-010.md
+    sha256: 0116bc20d4b29a37cdb9d1deded2005ad9cd8d5e60a98c0e4485bb12714f85a2
+  - path: business/rules/BR-011.md
+    sha256: aeeb1d0340ff6835ec236ac04b136931bb588a65084d11acbc01268ff35e5293
+  at_risk: null
+G5:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Condiciones de T05 aceptadas por human:ianache
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/gates/G5/decision-note.md
+    recorded_at: '2026-12-08T13:51:57-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G5/evidence/decision-note.md
+      sha256: 473a1e6c42a8e879c8707c76ce438fb38596f3eb2861ef4d9b175e7b846eb5be
+    at: '2026-12-08T13:59:00-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/information-model/IMD-001-kpi-trazable.md
+    sha256: 877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+  - path: business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md
+    sha256: ebd2102ca58cb84c23b0028e114afb1a40b0b6ddbfd3cc548402e58a51a2c475
+  at_risk: null
+G6:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - T06 CONDITIONAL aceptado por human:ianache; condiciones en gates/G6/decision-note.md
+    - 'check_pack.py: 0 errores, 0 avisos'
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/kb-analitica-negocio-20261208/tasks/T06/evidence/gate-evidence.json
+    recorded_at: '2026-12-08T14:05:46-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G6/evidence/decision-note.md
+      sha256: 3fc76e9f549ded537c6a661b0cca20f48c08f1579fc8dbd45fc29862aab83393
+    at: '2026-12-08T14:05:47-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/context-packs/BCP-001-kb-analitica-kpi.md
+    sha256: 742cdb3b892251fd60ceaa42a23165b70150bafa17db8954469a5319cf9d39c6
+  at_risk: null

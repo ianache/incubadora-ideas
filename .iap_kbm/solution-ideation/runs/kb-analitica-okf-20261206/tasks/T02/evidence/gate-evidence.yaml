@@ -1,0 +1,13 @@
+skill: problem-framing-researcher
+gate: G2
+outcome: CONDITIONAL
+evidence_paths:
+  - design/ideation/kb-analitica-okf-20261206/problem-framing.md
+issues:
+  - "Sin entrevistas, encuestas ni mediciones: P1–P5 son hipótesis salvo lo indicado como convención confirmada."
+  - "Sin patrocinador/comprador identificado para objetivos de negocio."
+  - "Sin baseline medido; se describe cómo obtenerlo."
+  - "Sintaxis y semántica de /spend no verificadas."
+  - "Encuadre base (A) pendiente de decisión humana antes de G3."
+reviewer: null
+gate_status: PENDING

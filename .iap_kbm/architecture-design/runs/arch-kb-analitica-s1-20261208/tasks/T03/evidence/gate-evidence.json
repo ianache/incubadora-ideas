@@ -1,0 +1,16 @@
+{
+  "gate": "G3",
+  "task": "T03",
+  "skill": "architecture-decision-governor",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    ".iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T03/evidence/output-manifest.json",
+    "architecture/adrs/ADR-KBA-001-tecnologia-visor.md",
+    "architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md",
+    "architecture/adrs/ADR-KBA-003-formato-log.md"
+  ],
+  "checks": {"validate_okf": "PASS (3 ADR)", "validate_pathmap": "PASS (3 ADR)", "validate_adr_body": "PASS (3 ADR)", "mermaid_render": "no verificado (mmdc no disponible)"},
+  "blocking_questions": ["Decisiones de VP-01 y VP-02 en KBA-ADR-001", "Decisión de imposición en GitLab (KBA-ADR-002)", "Formato de log.md (KBA-ADR-003)", "RQ-05 y RQ-06", "Medidas [PENDIENTE: arquitecto]"],
+  "reviewer": null,
+  "approved": false
+}

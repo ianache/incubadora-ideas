@@ -1,0 +1,17 @@
+{
+  "gate": "G1",
+  "task": "T01",
+  "skill": "architecture-context-and-evidence-designer",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    ".iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T01/evidence/output-manifest.json",
+    "architecture/views/c4/C4-KBA-S1-contexto.md"
+  ],
+  "checks": {
+    "validate_okf": "PASS (C4-KBA-S1-contexto.md)",
+    "validate_pathmap": "PASS (--type C4)"
+  },
+  "blocked_types": ["RCP (no mapeado; requisitos lo posee)"],
+  "reviewer": null,
+  "approved": false
+}
