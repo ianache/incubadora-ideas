@@ -1,0 +1,45 @@
+schema_version: '1.0'
+question_id: Q-ACP-05
+candidates:
+- candidate_id: C-1
+  answer: 'Core: concentra reglas propias (BR-002, BR-004) y la decisión del patrocinador, y ASR-KBA-001
+    le exige integridad.'
+  evidence_refs:
+  - E-001
+  - E-002
+  condition: suspected
+  confidence: 0.55
+  kb_delta:
+  - action: amend
+    path: architecture/domain-discovery/domain-discovery.md
+    doc_type: null
+    summary: Registrar la decisión en §4
+  - action: amend
+    path: architecture/bounded-contexts/KBA-BC-002-gobierno-cambios-definiciones.md
+    doc_type: null
+    summary: Confirmar la clasificación
+  risks:
+  - Si el flujo es solo git-flow con aprobaciones, la diferenciación es débil.
+- candidate_id: C-2
+  answer: 'Supporting: es un flujo de git-flow sobre GitLab y no diferencia al producto.'
+  evidence_refs:
+  - E-001
+  - E-003
+  condition: unverified
+  confidence: 0.4
+  kb_delta:
+  - action: amend
+    path: architecture/domain-discovery/domain-discovery.md
+    doc_type: null
+    summary: Cambiar D2 a Supporting
+  - action: amend
+    path: architecture/bounded-contexts/bounded-contexts.md
+    doc_type: null
+    summary: Actualizar la clasificación
+  - action: amend
+    path: architecture/bounded-contexts/KBA-BC-002-gobierno-cambios-definiciones.md
+    doc_type: null
+    summary: Actualizar la cabecera
+  risks:
+  - Reduce la inversión de diseño en el gobierno, justo donde está el riesgo del ASR.
+recommended: null

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+question_id: Q-ACP-05
+source:
+  source_id: kb-analitica-okf
+  commit_sha: 8e3ce1f517408a5777e0ebd3147cf97351bef4d9
+evidence:
+- id: E-001
+  path: business/rules/BR-002.md
+  location: line:33
+  excerpt: Todo cambio de definición de KPI entra por merge request a develop.
+  hash: sha256:69846c26f126576300297aa2f7009f249e37e3a585b1403f8a2a8342ce701e5a
+- id: E-002
+  path: architecture/asrs/ASR-KBA-001-integridad-gobierno.md
+  location: line:5
+  excerpt: ningún cambio de definición llega a main sin validación y aprobación registradas
+  hash: sha256:bf62d2c3a4db64e50a6fddabc0cf978e4f2e39a35fba6de06994c207d73473bb
+- id: E-003
+  path: architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md
+  location: line:5
+  excerpt: 'Recomendación del agente: reglas de protección de ramas'
+  hash: sha256:32e319cbbff6631a62502f841caded25f974b7b591dd4cc7f008c1eb7044a0f6
+gaps:
+- Ninguna fuente clasifica los subdominios como Core, Supporting o Generic; es una inferencia del ACP.
+condition: partial

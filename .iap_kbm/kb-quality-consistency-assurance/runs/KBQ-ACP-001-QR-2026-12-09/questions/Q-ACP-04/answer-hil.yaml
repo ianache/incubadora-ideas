@@ -1,0 +1,10 @@
+schema_version: '1.0'
+question_id: Q-ACP-04
+decision:
+  mode: candidate
+  candidate_id: C-1
+  custom_answer: null
+rationale: Crear el término «Cambio de definición» en el glosario. Elegida por el
+  usuario en la sesión (HIL 1).
+decided_by: human:ianache
+approved: false

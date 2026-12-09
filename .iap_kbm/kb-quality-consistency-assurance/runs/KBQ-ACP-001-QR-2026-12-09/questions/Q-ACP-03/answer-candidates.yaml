@@ -1,0 +1,53 @@
+schema_version: '1.0'
+question_id: Q-ACP-03
+candidates:
+- candidate_id: C-1
+  answer: 'No se delega en S1: human:ianache es el único aprobador (BR-002 tal como está).'
+  evidence_refs:
+  - E-001
+  - E-003
+  condition: confirmed
+  confidence: 0.7
+  kb_delta:
+  - action: amend
+    path: business/rules/BR-002.md
+    doc_type: null
+    summary: Cerrar la pregunta abierta como 'sin delegación en S1'
+  - action: amend
+    path: business/information-model/IMD-001-kpi-trazable.md
+    doc_type: null
+    summary: Cerrar IM-Q7
+  - action: amend
+    path: architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md
+    doc_type: null
+    summary: QA-02 queda fuera de S1
+  risks:
+  - El cuello de botella de BRISK-02 sigue sin mitigar.
+- candidate_id: C-2
+  answer: 'Se permite delegación registrada: una lista de aprobadores autorizados por el patrocinador.'
+  evidence_refs:
+  - E-002
+  - E-004
+  - E-005
+  condition: unverified
+  confidence: 0.3
+  kb_delta:
+  - action: amend
+    path: business/rules/BR-002.md
+    doc_type: null
+    summary: Sustituir 'human:ianache' por 'aprobadores autorizados'
+  - action: amend
+    path: architecture/domain-model/value-objects/KBA-VO-005-aprobacion-del-patrocinador.md
+    doc_type: null
+    summary: Añadir delegación
+  - action: amend
+    path: architecture/domain-model/aggregates/KBA-AGG-003-cambio-de-definicion.md
+    doc_type: null
+    summary: Cambiar INV-2
+  - action: amend
+    path: architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md
+    doc_type: null
+    summary: Definir QA-02
+  risks:
+  - Cambia una regla stable y el mecanismo de imposición en GitLab (ADR-KBA-002).
+recommended: null

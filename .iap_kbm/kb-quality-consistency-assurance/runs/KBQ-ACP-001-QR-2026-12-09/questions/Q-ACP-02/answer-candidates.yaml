@@ -1,0 +1,69 @@
+schema_version: '1.0'
+question_id: Q-ACP-02
+candidates:
+- candidate_id: C-1
+  answer: 'El cierre sin aprobar es terminal: el cambio se descarta y la definición vigente no cambia.'
+  evidence_refs:
+  - E-001
+  - E-002
+  condition: suspected
+  confidence: 0.65
+  kb_delta:
+  - action: amend
+    path: business/information-model/IMD-001-kpi-trazable.md
+    doc_type: null
+    summary: T-DEFINICION-05 pasa a FACT
+  - action: amend
+    path: business/rules/BR-002.md
+    doc_type: null
+    summary: Añadir la condición de cierre sin aprobar
+  - action: amend
+    path: architecture/domain-model/aggregates/KBA-AGG-003-cambio-de-definicion.md
+    doc_type: null
+    summary: Confirmar INV-4
+  - action: amend
+    path: requirements/context-packs/user-stories/RCP-001-US-005.md
+    doc_type: null
+    summary: Añadir un criterio para el caso
+  risks:
+  - Un MR cerrado por error no se puede reabrir.
+- candidate_id: C-2
+  answer: El MR cerrado puede reabrirse; el cambio vuelve a EN_CAMBIO.
+  evidence_refs:
+  - E-002
+  condition: unverified
+  confidence: 0.3
+  kb_delta:
+  - action: amend
+    path: business/information-model/IMD-001-kpi-trazable.md
+    doc_type: null
+    summary: Añadir transición de reapertura
+  - action: amend
+    path: architecture/domain-model/aggregates/KBA-AGG-003-cambio-de-definicion.md
+    doc_type: null
+    summary: INV-4 deja de ser terminal
+  - action: amend
+    path: architecture/domain-events/KBA-EVT-005-cambio-cerrado-sin-aprobar.md
+    doc_type: null
+    summary: Añadir evento de reapertura
+  risks:
+  - Añade un estado y una transición sin respaldo en las fuentes.
+- candidate_id: C-3
+  answer: No regular el caso en S1 y dejarlo como límite documentado, sin evento ni estado.
+  evidence_refs:
+  - E-003
+  - E-004
+  condition: confirmed
+  confidence: 0.5
+  kb_delta:
+  - action: amend
+    path: requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md
+    doc_type: null
+    summary: Mantener G-04 y RQ-06 abiertas
+  - action: amend
+    path: architecture/domain-events/KBA-EVT-005-cambio-cerrado-sin-aprobar.md
+    doc_type: null
+    summary: Retirar el evento hasta tener regla
+  risks:
+  - Deja US-005 CA-4 sin resolver.
+recommended: null

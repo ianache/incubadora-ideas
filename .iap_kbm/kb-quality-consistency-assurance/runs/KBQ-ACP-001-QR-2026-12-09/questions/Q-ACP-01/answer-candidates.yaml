@@ -1,0 +1,50 @@
+schema_version: '1.0'
+question_id: Q-ACP-01
+candidates:
+- candidate_id: C-1
+  answer: 1 objetivo y 1 medición por KPI; un objetivo agrupa N KPI (lo que ya recogen R-01 y R-04).
+  evidence_refs:
+  - E-001
+  - E-002
+  - E-004
+  condition: suspected
+  confidence: 0.6
+  kb_delta:
+  - action: amend
+    path: business/information-model/IMD-001-kpi-trazable.md
+    doc_type: null
+    summary: Pasar R-01 y R-04 de INFERENCE a FACT y cerrar IM-Q2
+  - action: amend
+    path: architecture/domain-model/aggregates/KBA-AGG-001-definicion-de-kpi.md
+    doc_type: null
+    summary: Confirmar INV-1 sin cambios
+  risks:
+  - BR-003 usa el singular, pero no lo dice como restricción.
+- candidate_id: C-2
+  answer: 1 objetivo y 1 o más mediciones por KPI; un objetivo agrupa N KPI.
+  evidence_refs:
+  - E-002
+  - E-003
+  condition: unverified
+  confidence: 0.3
+  kb_delta:
+  - action: amend
+    path: business/rules/BR-003.md
+    doc_type: null
+    summary: Cambiar 'una medición' por 'una o más mediciones'
+  - action: amend
+    path: business/information-model/IMD-001-kpi-trazable.md
+    doc_type: null
+    summary: 'R-04 pasa a N : M'
+  - action: amend
+    path: architecture/domain-model/aggregates/KBA-AGG-001-definicion-de-kpi.md
+    doc_type: null
+    summary: INV-1 y ReferenciaAMedicion pasan a colección
+  - action: amend
+    path: architecture/domain-model/value-objects/KBA-VO-002-referencia-a-medicion.md
+    doc_type: null
+    summary: Atributo pasa a lista
+  risks:
+  - Cambia una regla stable y obliga a nueva aprobación.
+  - No hay evidencia de que existan KPI con varias mediciones.
+recommended: null

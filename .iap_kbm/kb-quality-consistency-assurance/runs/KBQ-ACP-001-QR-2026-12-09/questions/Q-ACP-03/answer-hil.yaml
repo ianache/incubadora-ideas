@@ -1,0 +1,10 @@
+schema_version: '1.0'
+question_id: Q-ACP-03
+decision:
+  mode: candidate
+  candidate_id: C-1
+  custom_answer: null
+rationale: Sin delegación en S1; human:ianache es el único aprobador. Elegida por
+  el usuario en la sesión (HIL 1).
+decided_by: human:ianache
+approved: false

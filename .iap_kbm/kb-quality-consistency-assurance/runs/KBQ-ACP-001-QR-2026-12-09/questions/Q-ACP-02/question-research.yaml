@@ -1,0 +1,30 @@
+schema_version: '1.0'
+question_id: Q-ACP-02
+source:
+  source_id: kb-analitica-okf
+  commit_sha: 8e3ce1f517408a5777e0ebd3147cf97351bef4d9
+evidence:
+- id: E-001
+  path: business/information-model/IMD-001-kpi-trazable.md
+  location: line:180
+  excerpt: '| T-DEFINICION-05 | EN_CAMBIO | [*] |'
+  hash: sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+- id: E-002
+  path: business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md
+  location: line:74
+  excerpt: 'Resultado: el cambio se queda en EN_CAMBIO o se cierra sin aprobar'
+  hash: sha256:ebd2102ca58cb84c23b0028e114afb1a40b0b6ddbfd3cc548402e58a51a2c475
+- id: E-003
+  path: requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md
+  location: line:107
+  excerpt: G-04 · Cierre sin aprobar (IM-Q8)
+  hash: sha256:f94136205c341ace8350c93c7fee4538a9bd674155ac60e40260411f6a00e5b5
+- id: E-004
+  path: requirements/context-packs/user-stories/RCP-001-US-005.md
+  location: line:46
+  excerpt: Resultado de un MR cerrado sin aprobar (IM-Q8); no hay regla definida
+  hash: sha256:b742139227781ffb87c04db40eb55e506c00320adc180a5732f6cc28b239703e
+gaps:
+- No existe regla de descarte en ninguna fuente; T-DEFINICION-05 es INFERENCE.
+- BSN-001 admite dos resultados (queda en EN_CAMBIO o se cierra) sin elegir uno.
+condition: partial
