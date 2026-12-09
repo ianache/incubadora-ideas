@@ -1,0 +1,32 @@
+task_id: T04
+execution_id: 70eb19125823479cb578a2920dd547a2
+status: IN_REVIEW
+artifacts:
+- path: architecture/domain-model/aggregates/KBA-AGG-001-definicion-de-kpi.md
+  sha256: 1ba4cba1903418c543a82a25cc4baffd0bb96f2810395bb74d063b6a28329bd9
+- path: architecture/domain-model/aggregates/KBA-AGG-002-objetivo-de-negocio.md
+  sha256: 7351a4ee7114bf525c4c016b362d5460e76b8dd4d5e07fb9cc9c2845e83b8431
+- path: architecture/domain-model/aggregates/KBA-AGG-003-cambio-de-definicion.md
+  sha256: f477060e2614d357e033aef76fb8910ab5e48d790a9f9b65344850311396c050
+- path: architecture/domain-model/aggregates/KBA-AGG-004-informe-de-verificacion.md
+  sha256: 690ec03166ed675fe6dd2defb35dbb2ce4ecdddd47253e4ccc3103bfa059f42f
+- path: architecture/domain-model/tactical-model.md
+  sha256: f9664b8d7652a6a7c987d3e1c72f697024b9d1fab9b3daa5bd05a02b79a04d60
+- path: architecture/domain-model/value-objects/KBA-VO-001-referencia-a-objetivo.md
+  sha256: 3270018aecc28206b4b343fc274735d4f073414686aeb1185693fb863d233516
+- path: architecture/domain-model/value-objects/KBA-VO-002-referencia-a-medicion.md
+  sha256: 8a42c7ede145b435e5845331c42373ba6e5e445b06a4682d497ef8aabde6e6aa
+- path: architecture/domain-model/value-objects/KBA-VO-003-sustituto.md
+  sha256: 496cb1c3a0209ae67011154806cd3377ef5d8c54d45807a2d3612f5286679495
+- path: architecture/domain-model/value-objects/KBA-VO-004-ejemplo-verificable.md
+  sha256: 821d23398f2028fcefcf9aab5b46a6f869ba43d1b4701f666481f31a4f256115
+- path: architecture/domain-model/value-objects/KBA-VO-005-aprobacion-del-patrocinador.md
+  sha256: 96b17231602771d4b451c6b7c3b8a5136e9af4e714557fde101597392dcb9a7a
+- path: architecture/domain-model/value-objects/KBA-VO-006-entrada-de-log.md
+  sha256: 38991adc9deaa5ddbb0a3d083d940ca27d8c9d0cfde60b91e44a50130139da09
+- path: architecture/domain-model/value-objects/KBA-VO-007-hallazgo-de-verificacion.md
+  sha256: 7e47a1bc50e19da686fbccd27c3f891e54eb4bd9206b9ee1d5c98017bbd5d4d8
+blocked_reason: null
+errors: []
+open_questions: []
+recorded_at: '2026-12-09T11:54:45-05:00'

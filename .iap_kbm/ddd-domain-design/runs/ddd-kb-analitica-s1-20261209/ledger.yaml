@@ -1,0 +1,220 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: da55257079b64cfa995084d35e40375f
+    evidence:
+    - path: tasks/T01/evidence/result.yaml
+      sha256: d9c872c364b3aa5d3a90e2debe89e824738c0534c73d16b91e56a9d5996c8117
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T01/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T11:48:25-05:00'
+    first_started_at: '2026-12-09T11:46:33-05:00'
+    finished_at: '2026-12-09T11:48:25-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+  T02:
+    status: DONE
+    execution_id: a571c210f06b49e99a6a794a89dcaddc
+    evidence:
+    - path: tasks/T02/evidence/result.yaml
+      sha256: 8fb59d370fb44fa8f93a98e3208a97e7d09e7beb815137c40cb92f27ac30b574
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T02/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T11:51:15-05:00'
+    first_started_at: '2026-12-09T11:48:25-05:00'
+    finished_at: '2026-12-09T11:51:15-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+  T03:
+    status: DONE
+    execution_id: d44fe6fbe9e5406ba40630ad2bdaa4b7
+    evidence:
+    - path: tasks/T03/evidence/result.yaml
+      sha256: 1ab5255302bc4a4483c76ef6c52e701eb5994129f379f001afbde3471142e4b1
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T03/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T11:52:01-05:00'
+    first_started_at: '2026-12-09T11:51:16-05:00'
+    finished_at: '2026-12-09T11:52:01-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+  T04:
+    status: DONE
+    execution_id: 70eb19125823479cb578a2920dd547a2
+    evidence:
+    - path: tasks/T04/evidence/result.yaml
+      sha256: fc741becac6090e9633cf1b1ed5234b46ecdec2a7ed87cfda27875fceeac3acd
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T04/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T11:54:46-05:00'
+    first_started_at: '2026-12-09T11:52:45-05:00'
+    finished_at: '2026-12-09T11:54:46-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+  T05:
+    status: DONE
+    execution_id: 66a6e45267924fdf86ea4380b6cbe8fb
+    evidence:
+    - path: tasks/T05/evidence/result.yaml
+      sha256: cf6344b174eea0e305b9c1f96bad31bf50c41545d84716a9e6deb83c1bf5bd66
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T05/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T11:55:41-05:00'
+    first_started_at: '2026-12-09T11:55:16-05:00'
+    finished_at: '2026-12-09T11:55:41-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+  T06:
+    status: DONE
+    execution_id: 9da2717ba9a84b0d8019d977895fbbb4
+    evidence:
+    - path: tasks/T06/evidence/result.yaml
+      sha256: 73a6f7e0a17bd2908228a538a2bd537882bd3d318c1543f8bfd817ab22545a05
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T06/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T12:54:19-05:00'
+    first_started_at: '2026-12-09T12:52:55-05:00'
+    finished_at: '2026-12-09T12:54:19-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+  T07:
+    status: DONE
+    execution_id: 6ad18362ba334f43a16d2cb938c84777
+    evidence:
+    - path: tasks/T07/evidence/result.yaml
+      sha256: 79c57b01da8b1d855a24608ba8189ff70adbb683f2fe157646e4ae282711cb27
+      source: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/tasks/T07/result.yaml
+    at_risk: null
+    updated_at: '2026-12-09T13:06:52-05:00'
+    first_started_at: '2026-12-09T13:05:55-05:00'
+    finished_at: '2026-12-09T13:06:52-05:00'
+    execution_count: 1
+    claude_session: 841749ca-62c0-415f-aee0-ca035e3c590f
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T11:46:33-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T11:48:15-05:00'
+  actor: process:ddd-domain-discovery
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T11:48:25-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: 'Salida validada: okf_validate profile PASS, pathmap OK, hash coincide'
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T11:48:25-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T11:51:14-05:00'
+  actor: process:ddd-skill
+  reason: null
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T11:51:15-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: Salidas validadas (okf profile, pathmap) y hashes verificados por el orquestador
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T11:51:16-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T11:52:01-05:00'
+  actor: process:ddd-skill
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T11:52:01-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: Salidas validadas (okf profile, pathmap) y hashes verificados por el orquestador
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T11:52:45-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T11:54:45-05:00'
+  actor: process:ddd-skill
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T11:54:46-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: Salidas validadas (okf profile, pathmap) y hashes verificados por el orquestador
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T11:55:16-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T11:55:41-05:00'
+  actor: process:ddd-skill
+  reason: null
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T11:55:41-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: Salidas validadas (okf profile, pathmap) y hashes verificados por el orquestador
+- task: T06
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T12:52:55-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T06
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T12:54:18-05:00'
+  actor: process:ddd-skill
+  reason: null
+- task: T06
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T12:54:19-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: Salidas validadas (okf profile, pathmap) y hashes verificados por el orquestador
+- task: T07
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-09T13:05:55-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: null
+- task: T07
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-09T13:06:52-05:00'
+  actor: process:ddd-skill
+  reason: null
+- task: T07
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-09T13:06:52-05:00'
+  actor: process:ddd-design-orchestrator
+  reason: Salidas validadas (okf profile, pathmap) y hashes verificados por el orquestador

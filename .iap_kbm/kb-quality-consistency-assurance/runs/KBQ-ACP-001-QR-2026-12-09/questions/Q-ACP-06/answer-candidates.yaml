@@ -1,0 +1,49 @@
+schema_version: '1.0'
+question_id: Q-ACP-06
+candidates:
+- candidate_id: C-1
+  answer: 'Mantenerla separada (KBA-BC-003): el validador es un componente propio y también verifica ejemplos
+    de KBA-BC-001.'
+  evidence_refs:
+  - E-001
+  - E-002
+  condition: suspected
+  confidence: 0.6
+  kb_delta:
+  - action: amend
+    path: architecture/context-maps/context-map.md
+    doc_type: null
+    summary: Confirmar R3 como Customer/Supplier
+  risks:
+  - Una relación y un contexto más que mantener.
+- candidate_id: C-2
+  answer: Integrarla en KBA-BC-002 como parte del flujo de cambio.
+  evidence_refs:
+  - E-002
+  - E-003
+  condition: unverified
+  confidence: 0.35
+  kb_delta:
+  - action: amend
+    path: architecture/bounded-contexts/KBA-BC-002-gobierno-cambios-definiciones.md
+    doc_type: null
+    summary: Absorber responsabilidades
+  - action: amend
+    path: architecture/bounded-contexts/KBA-BC-003-verificacion-integridad.md
+    doc_type: null
+    summary: Retirar
+  - action: amend
+    path: architecture/bounded-contexts/bounded-contexts.md
+    doc_type: null
+    summary: Quitar KBA-BC-003
+  - action: amend
+    path: architecture/context-maps/context-map.md
+    doc_type: null
+    summary: Eliminar R3
+  - action: amend
+    path: architecture/domain-model/aggregates/KBA-AGG-004-informe-de-verificacion.md
+    doc_type: null
+    summary: Mover a KBA-BC-002
+  risks:
+  - Acopla la verificación al flujo de aprobación; rehace T02 a T05.
+recommended: null

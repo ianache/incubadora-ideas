@@ -1,0 +1,36 @@
+schema_version: '1.0'
+question_id: Q-ACP-01
+source:
+  source_id: kb-analitica-okf
+  commit_sha: 8e3ce1f517408a5777e0ebd3147cf97351bef4d9
+evidence:
+- id: E-001
+  path: business/information-model/IMD-001-kpi-trazable.md
+  location: line:114
+  excerpt: '| R-01 | Objetivo de negocio se mide con KPI'
+  hash: sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+- id: E-002
+  path: business/information-model/IMD-001-kpi-trazable.md
+  location: line:117
+  excerpt: '| R-04 | KPI se alimenta de Medición'
+  hash: sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+- id: E-003
+  path: business/information-model/IMD-001-kpi-trazable.md
+  location: line:187
+  excerpt: ¿Un KPI tiene una o varias mediciones, y un objetivo puede tener varios KPI?
+  hash: sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+- id: E-004
+  path: business/rules/BR-003.md
+  location: line:34
+  excerpt: Toda definición de KPI declara un objetivo de negocio y una medición de origen.
+  hash: sha256:11e35e8517133fedd5d6e66a3e6fdffe399ce111a8a52eea1cc16d3f122d2679
+- id: E-005
+  path: requirements/context-packs/RCP-001-kb-analitica-kpi-s1.md
+  location: line:105
+  excerpt: G-02 · Cardinalidades (IM-Q2)
+  hash: sha256:f94136205c341ace8350c93c7fee4538a9bd674155ac60e40260411f6a00e5b5
+gaps:
+- Ninguna fuente afirma el número de mediciones por KPI ni de KPI por objetivo; R-01, R-04 y R-16 están
+  marcadas INFERENCE.
+- EVD-11 (ejemplos de KPI) tiene confianza baja y no basta para decidir.
+condition: partial

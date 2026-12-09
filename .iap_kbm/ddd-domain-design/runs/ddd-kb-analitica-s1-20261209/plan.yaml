@@ -1,0 +1,177 @@
+schema_version: 1.0.0
+run_id: ddd-kb-analitica-s1-20261209
+revision: 0
+tasks:
+- id: T01
+  title: Domain discovery
+  skill: ddd-domain-discovery
+  depends_on: []
+  requires_gates:
+  - G0
+  gate: G1
+  inputs:
+  - scope.yaml
+  outputs:
+  - type: ACP
+    name: domain-discovery.md
+    path: architecture/domain-discovery/domain-discovery.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+- id: T02
+  title: Bounded contexts
+  skill: ddd-bounded-context-designer
+  depends_on:
+  - T01
+  requires_gates:
+  - G0
+  gate: G1
+  inputs:
+  - domain-discovery.md
+  outputs:
+  - type: CTLG
+    name: bounded-contexts.md
+    path: architecture/bounded-contexts/bounded-contexts.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+- id: T03
+  title: Context map
+  skill: ddd-context-map-designer
+  depends_on:
+  - T02
+  requires_gates:
+  - G0
+  gate: G1
+  inputs:
+  - bounded-contexts.md
+  outputs:
+  - type: CTX
+    name: context-map.md
+    path: architecture/context-maps/context-map.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+- id: T04
+  title: Tactical model
+  skill: ddd-tactical-model-designer
+  depends_on:
+  - T02
+  - T03
+  requires_gates:
+  - G1
+  gate: G2
+  inputs:
+  - bounded-contexts.md
+  - context-map.md
+  outputs:
+  - type: CTLG
+    name: tactical-model.md
+    path: architecture/domain-model/tactical-model.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+- id: T05
+  title: Domain events
+  skill: ddd-domain-event-designer
+  depends_on:
+  - T03
+  - T04
+  requires_gates:
+  - G1
+  gate: G2
+  inputs:
+  - context-map.md
+  - tactical-model.md
+  outputs:
+  - type: CTLG
+    name: domain-events.md
+    path: architecture/domain-events/domain-events.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+- id: T06
+  title: Contract validation
+  skill: ddd-domain-contract-validator
+  depends_on:
+  - T03
+  - T04
+  - T05
+  requires_gates:
+  - G2
+  gate: G3
+  inputs:
+  - context-map.md
+  - tactical-model.md
+  - domain-events.md
+  outputs:
+  - type: domain-design-contract.yaml
+    name: domain-design-contract.yaml
+    path: architecture/domain-contracts/domain-design-contract.yaml
+  - type: CFR
+    name: CFR-domain-validation.md
+    path: architecture/domain-contracts/CFR-domain-validation.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+- id: T07
+  title: Pack consolidation
+  skill: ddd-design-orchestrator
+  depends_on:
+  - T06
+  requires_gates:
+  - G3
+  gate: G4
+  inputs:
+  - domain-design-contract.yaml
+  outputs:
+  - type: domain-design-pack.md
+    name: domain-design-pack.md
+    path: architecture/domain-contracts/domain-design-pack.md
+  acceptance:
+  - source-references-present
+  - reviewed-output-present
+  priority: high
+gates:
+- id: G0
+  title: G0
+  after: []
+  requires: []
+  proposal: optional
+- id: G1
+  title: G1
+  after:
+  - T01
+  - T02
+  - T03
+  requires:
+  - G0
+  proposal: optional
+- id: G2
+  title: G2
+  after:
+  - T04
+  - T05
+  requires:
+  - G1
+  proposal: optional
+- id: G3
+  title: G3
+  after:
+  - T06
+  requires:
+  - G2
+  proposal: optional
+- id: G4
+  title: G4
+  after:
+  - T07
+  requires:
+  - G3
+  proposal: optional

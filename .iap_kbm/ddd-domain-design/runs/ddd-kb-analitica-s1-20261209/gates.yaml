@@ -1,0 +1,126 @@
+G0:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G0/evidence/decision-note.md
+      sha256: 2be9b130b9667ebb0bea515b159b705b2ac64591866800721b4d1d3a01bd9222
+    at: '2026-12-09T11:46:32-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G1/evidence/decision-note.md
+      sha256: b5981c0a321598802573bc15c0b74c0701cd627a9c0b37b628c852d656b5a788
+    at: '2026-12-09T11:54:43-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/domain-discovery/domain-discovery.md
+    sha256: 6a7d3419bbef29a3af3ee366d1c582444a5f6b02fbd3c429780a284d317fa931
+  - path: architecture/bounded-contexts/bounded-contexts.md
+    sha256: 1710faac55a786454fe009f23f2e452e2a7f59cc845aab29898fafd9b1dd0b6c
+  - path: architecture/context-maps/context-map.md
+    sha256: 74bae045f14e9363236995e27f4a13bd9a97a5bc67e0339c4c542eb16e48d0e2
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-09T11:54:12-05:00'
+    reason: 'edición posterior a la aprobación: architecture/bounded-contexts/bounded-contexts.md'
+    demoted:
+    - architecture/domain-discovery/domain-discovery.md
+    - architecture/context-maps/context-map.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - okf_validate profile PASS en ACP, 4 BC, catálogo BC y CTX
+        - validate_pathmap OK en todos los outputs
+        - hashes de artefactos verificados por el orquestador
+        evidence_refs:
+        - architecture/domain-discovery/domain-discovery.md
+        - architecture/bounded-contexts/bounded-contexts.md
+        - architecture/context-maps/context-map.md
+        recorded_at: '2026-12-09T11:52:13-05:00'
+      decision:
+        actor: human:ianache
+        evidence:
+          path: gates/G1/evidence/decision-note.md
+          sha256: b5981c0a321598802573bc15c0b74c0701cd627a9c0b37b628c852d656b5a788
+        at: '2026-12-09T11:52:44-05:00'
+        actor_authenticated_by_script: false
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - okf_validate profile PASS en 4 AGG, 7 VO, 6 EVT y 2 catálogos
+    - validate_pathmap OK
+    - hashes verificados por el orquestador
+    evidence_refs:
+    - architecture/domain-model/tactical-model.md
+    - architecture/domain-events/domain-events.md
+    recorded_at: '2026-12-09T11:55:42-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G2/evidence/decision-note.md
+      sha256: 5c67c7384556ecd6ec20a22c37d84b68ebf2f367d7662cd849725d8a80ddda66
+    at: '2026-12-09T12:52:47-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/domain-model/tactical-model.md
+    sha256: 21b169150f4ef3d4f08117f8af60f51749a754909a6f97a101785c80e9559975
+  - path: architecture/domain-events/domain-events.md
+    sha256: a29ddfc025ef9860634ca5b44149cdd75fbda84c8dd369f500a9e1b48672d0d0
+  at_risk: null
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - workflow.py validate-contract OK (estructura, patrones, dueños)
+    - 'CFR: 0 enlaces rotos, 0 IDs duplicados, 0 huérfanos'
+    - okf_validate profile y validate_pathmap OK
+    evidence_refs:
+    - architecture/domain-contracts/CFR-domain-validation.md
+    - architecture/domain-contracts/domain-design-contract.yaml
+    recorded_at: '2026-12-09T12:54:19-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G3/evidence/decision-note.md
+      sha256: 3354f281e853d4a4fdf65074e9200a5c47c0c24e6ca4509aef0fdda9fbdcbd5b
+    at: '2026-12-09T13:05:55-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: architecture/domain-contracts/CFR-domain-validation.md
+    sha256: 0a270f6888a7aa3baa902a55418e9eee6b56f608d905028f6892bf5b76e11f1d
+  at_risk: null
+G4:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - pack consolida T01 a T06 con hashes
+    - validate-contract OK con approval APPROVED tras G3
+    - validate_pathmap OK
+    evidence_refs:
+    - architecture/domain-contracts/domain-design-pack.md
+    - architecture/domain-contracts/domain-design-contract.yaml
+    recorded_at: '2026-12-09T13:06:53-05:00'
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G4/evidence/decision-note.md
+      sha256: 574555102ff1f5b26f0886fb42be6fb81a6eb0294f5280648b75da5ac62a7e8b
+    at: '2026-12-09T13:07:20-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null

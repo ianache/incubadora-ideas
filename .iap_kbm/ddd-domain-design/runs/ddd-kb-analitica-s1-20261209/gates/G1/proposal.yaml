@@ -1,0 +1,10 @@
+result: READY
+checks:
+- okf_validate profile PASS en ACP, 4 BC, catálogo BC y CTX
+- validate_pathmap OK en todos los outputs
+- hashes de artefactos verificados por el orquestador
+evidence_refs:
+- architecture/domain-discovery/domain-discovery.md
+- architecture/bounded-contexts/bounded-contexts.md
+- architecture/context-maps/context-map.md
+recorded_at: '2026-12-09T11:52:13-05:00'

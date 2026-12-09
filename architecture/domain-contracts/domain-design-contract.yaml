@@ -1,0 +1,213 @@
+schema_version: '2.0'
+run_id: ddd-kb-analitica-s1-20261209
+source_refs:
+- DSP-001
+- RCP-001
+- IMD-001
+- BSN-001
+- KBA-ACP-001
+- KBA-CTX-001
+domains:
+- id: D1
+  name: Definición de KPI
+  class: core (propuesto)
+- id: D2
+  name: Gobierno de cambios
+  class: core (propuesto)
+- id: D3
+  name: Verificación de integridad
+  class: supporting (propuesto)
+- id: D4
+  name: Consulta y navegación
+  class: supporting (propuesto)
+- id: D5
+  name: Medición y registro en GitLab
+  class: generic/externo, fuera de S1
+subdomains: []
+bounded_contexts:
+- id: KBA-BC-001
+  name: Catálogo de Definiciones de KPI
+  ownership: team:bi-analytics
+  classification: Core
+  domain: D1
+  source_refs:
+  - architecture/bounded-contexts/KBA-BC-001-catalogo-definiciones-kpi.md
+- id: KBA-BC-002
+  name: Gobierno de Cambios de Definiciones
+  ownership: team:bi-analytics
+  classification: Core
+  domain: D2
+  source_refs:
+  - architecture/bounded-contexts/KBA-BC-002-gobierno-cambios-definiciones.md
+- id: KBA-BC-003
+  name: Verificación de Integridad
+  ownership: team:bi-analytics
+  classification: Supporting
+  domain: D3
+  source_refs:
+  - architecture/bounded-contexts/KBA-BC-003-verificacion-integridad.md
+- id: KBA-BC-004
+  name: Consulta y Navegación
+  ownership: team:bi-analytics
+  classification: Supporting
+  domain: D4
+  source_refs:
+  - architecture/bounded-contexts/KBA-BC-004-consulta-navegacion.md
+- id: KBA-EXT-001
+  name: GitLab
+  ownership: external
+  source_refs:
+  - architecture/context-maps/context-map.md
+- id: KBA-EXT-002
+  name: Repositorios de producto
+  ownership: external
+  source_refs:
+  - architecture/context-maps/context-map.md
+context_relationships:
+- upstream: KBA-BC-001
+  downstream: KBA-BC-004
+  pattern: conformist
+  contract_ref: architecture/context-maps/context-map.md
+  proposal: R1
+- upstream: KBA-BC-001
+  downstream: KBA-BC-003
+  pattern: conformist
+  contract_ref: architecture/context-maps/context-map.md
+  proposal: R2
+- upstream: KBA-BC-003
+  downstream: KBA-BC-002
+  pattern: customer-supplier
+  contract_ref: architecture/context-maps/context-map.md
+  proposal: R3
+- upstream: KBA-BC-002
+  downstream: KBA-BC-001
+  pattern: customer-supplier
+  contract_ref: architecture/context-maps/context-map.md
+  proposal: R4
+- upstream: KBA-EXT-001
+  downstream: KBA-BC-002
+  pattern: anticorruption-layer
+  contract_ref: architecture/context-maps/context-map.md
+  proposal: R5
+- upstream: KBA-EXT-002
+  downstream: KBA-BC-001
+  pattern: separate-ways
+  contract_ref: architecture/context-maps/context-map.md
+  proposal: R6
+aggregates:
+- id: KBA-AGG-001
+  bounded_context_id: KBA-BC-001
+  root_entity_id: DefinicionDeKpi
+  invariants:
+  - INV-1 declara objetivo y medición (BR-003)
+  - INV-2 retirado con sustituto distinto (BR-004)
+  - INV-3 sin valores calculados (BR-010)
+  - INV-4 un KPI por definición
+- id: KBA-AGG-002
+  bounded_context_id: KBA-BC-001
+  root_entity_id: ObjetivoDeNegocio
+  invariants:
+  - INV-1 identificador único y estable
+  assumption: true
+- id: KBA-AGG-003
+  bounded_context_id: KBA-BC-002
+  root_entity_id: CambioDeDefinicion
+  invariants:
+  - INV-1 nace en develop
+  - INV-2 aprobación del patrocinador para release y main (BR-002)
+  - INV-3 orden EN_CAMBIO→EN_RELEASE→VIGENTE
+  - INV-4 cierre sin aprobar terminal (inferencia)
+  - INV-5 entrada de log al publicar (formato indefinido)
+- id: KBA-AGG-004
+  bounded_context_id: KBA-BC-003
+  root_entity_id: InformeDeVerificacion
+  invariants:
+  - INV-1 pasa solo sin hallazgos
+  - INV-2 hallazgo con KPI, ejemplo y ambos valores
+  - INV-3 tolerancia absoluta 1e-6
+  - INV-4 control sin falsos positivos
+entities: []
+value_objects:
+- id: KBA-VO-001
+  bounded_context_id: KBA-BC-001
+  name: ReferenciaAObjetivo
+- id: KBA-VO-002
+  bounded_context_id: KBA-BC-001
+  name: ReferenciaAMedicion
+- id: KBA-VO-003
+  bounded_context_id: KBA-BC-001
+  name: Sustituto
+- id: KBA-VO-004
+  bounded_context_id: KBA-BC-001
+  name: EjemploVerificable
+- id: KBA-VO-005
+  bounded_context_id: KBA-BC-002
+  name: AprobacionDelPatrocinador
+- id: KBA-VO-006
+  bounded_context_id: KBA-BC-002
+  name: EntradaDeLog
+- id: KBA-VO-007
+  bounded_context_id: KBA-BC-003
+  name: HallazgoDeVerificacion
+domain_events:
+- id: KBA-EVT-001
+  bounded_context_id: KBA-BC-001
+  name: DefinicionDeKpiRetirada
+  producer: KBA-AGG-001
+  kind: domain
+- id: KBA-EVT-002
+  bounded_context_id: KBA-BC-002
+  name: CambioDeDefinicionPropuesto
+  producer: KBA-AGG-003
+  kind: domain
+- id: KBA-EVT-003
+  bounded_context_id: KBA-BC-002
+  name: CambioAprobadoParaRelease
+  producer: KBA-AGG-003
+  kind: domain
+- id: KBA-EVT-004
+  bounded_context_id: KBA-BC-002
+  name: CambioPublicadoEnMain
+  producer: KBA-AGG-003
+  kind: domain
+- id: KBA-EVT-005
+  bounded_context_id: KBA-BC-002
+  name: CambioCerradoSinAprobar
+  producer: KBA-AGG-003
+  kind: domain
+- id: KBA-EVT-006
+  bounded_context_id: KBA-BC-003
+  name: VerificacionDeIntegridadRegistrada
+  producer: KBA-AGG-004
+  kind: domain
+integration_contract_candidates: []
+decisions:
+- id: DEC-01
+  text: Gate G0 aprobado con riesgos aceptados
+  actor: human:ianache
+  evidence: gates/G0/decision-note.md
+- id: DEC-02
+  text: Gate G1 aprobado (límites y context map)
+  actor: human:ianache
+  evidence: gates/G1/decision-note.md
+- id: DEC-03
+  text: Gate G2 aprobado (modelo táctico y eventos)
+  actor: human:ianache
+  evidence: gates/G2/decision-note.md
+- id: DEC-04
+  text: Decisiones HIL IM-Q2 (1 objetivo y 1 medición por KPI), RQ-06 (cierre terminal), RQ-05 (sin delegación), IM-Q4 (crear
+    TRM), D2 Core, D3 separada
+  actor: human:ianache
+  evidence: .iap_kbm/kb-quality-consistency-assurance/runs/KBQ-ACP-001-QR-2026-12-09/answer-impact-report.md
+  state: HIL 1 registrada; HIL 2 (aplicar a la KB) pendiente
+open_questions:
+- I-13 formato de la entrada de log (ADR-KBA-003 Propuesto)
+- ADR-KBA-002 imposición de la aprobación en GitLab (Propuesto)
+- 'ObjetivoDeNegocio: ¿agregado propio o referencia externa?'
+- Consulta de un KPI retirado (US-001/US-006)
+- Canal de reporte del hallazgo de verificación
+- BOQ-03 línea base y meta de KPI
+approval:
+  status: APPROVED
+  actor: human:ianache
+  evidence: .iap_kbm/ddd-domain-design/runs/ddd-kb-analitica-s1-20261209/gates/G3/decision-note.md

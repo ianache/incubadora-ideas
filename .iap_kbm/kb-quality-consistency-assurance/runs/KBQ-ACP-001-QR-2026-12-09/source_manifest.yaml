@@ -1,0 +1,8 @@
+schema_version: '1.0'
+source_id: kb-analitica-okf
+branch: feature/kb-analitica-okf-ideation
+commit_sha: 8e3ce1f517408a5777e0ebd3147cf97351bef4d9
+profile: STD-OKF-001@v0.4.0-stable
+limitation: 'architecture/{domain-discovery,bounded-contexts,context-maps,domain-model,domain-events}/
+  NO están commiteados: se citan como fuente de trabajo sin ancla de SHA. artifact_index.yaml, dependency_map.yaml
+  y policy_profile.yaml no se generaron en este run (los produce kb-structure-validator / kb-reference-validator).'

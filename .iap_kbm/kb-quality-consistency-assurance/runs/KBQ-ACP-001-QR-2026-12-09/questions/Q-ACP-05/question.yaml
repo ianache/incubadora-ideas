@@ -1,0 +1,10 @@
+schema_version: '1.0'
+question_id: Q-ACP-05
+asked_by: KBA-ACP-001 §6 (ddd-domain-discovery)
+question: ¿Se acepta la clasificación de D2 como Core o se prefiere Supporting?
+rq_ref: ACP §4 (clasificación de D2)
+context:
+  task_ref: T01 (G1, ddd-kb-analitica-s1-20261209)
+  related_paths:
+  - architecture/domain-discovery/domain-discovery.md
+  deadline: null

@@ -1,0 +1,18 @@
+task_id: T02
+execution_id: a571c210f06b49e99a6a794a89dcaddc
+status: IN_REVIEW
+artifacts:
+- path: architecture/bounded-contexts/KBA-BC-001-catalogo-definiciones-kpi.md
+  sha256: 74464afa9fce6e541a8ef44c1067564903c359fc249f6486cc4cee8303d2adbd
+- path: architecture/bounded-contexts/KBA-BC-002-gobierno-cambios-definiciones.md
+  sha256: b6d6b970ea15230e997ba8b999d55e1dd16539ccbf28a1676e5f79bf42c85945
+- path: architecture/bounded-contexts/KBA-BC-003-verificacion-integridad.md
+  sha256: 4f6bb947fe4e7fa76dd3b517ca408aa03f26230d3044f835f15cde432a2119ed
+- path: architecture/bounded-contexts/KBA-BC-004-consulta-navegacion.md
+  sha256: 2d388dbc3d5d19ceb3e95c37c2c04f267a16d211a969c20c96f510009d3a02d5
+- path: architecture/bounded-contexts/bounded-contexts.md
+  sha256: ca9cd18acf66b55064499ed0e607ebcb09dee7a5c7923e323e8c76fda6974ddb
+blocked_reason: null
+errors: []
+open_questions: []
+recorded_at: '2026-12-09T11:51:14-05:00'

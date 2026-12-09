@@ -1,0 +1,8 @@
+task_id: T01
+execution_id: da55257079b64cfa995084d35e40375f
+status: IN_REVIEW
+artifacts:
+  - {path: architecture/domain-discovery/domain-discovery.md, sha256: 9fdc62ef75c10c31aedaa386472f4c7b8533d61c20a1f6c36b023932c88fb836}
+blocked_reason: null
+errors: []
+open_questions: [IM-Q2, RQ-05, RQ-06, IM-Q4]

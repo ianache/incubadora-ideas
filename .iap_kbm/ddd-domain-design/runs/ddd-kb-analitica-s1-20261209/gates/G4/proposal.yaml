@@ -1,0 +1,9 @@
+result: READY
+checks:
+- pack consolida T01 a T06 con hashes
+- validate-contract OK con approval APPROVED tras G3
+- validate_pathmap OK
+evidence_refs:
+- architecture/domain-contracts/domain-design-pack.md
+- architecture/domain-contracts/domain-design-contract.yaml
+recorded_at: '2026-12-09T13:06:53-05:00'

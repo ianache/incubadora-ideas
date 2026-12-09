@@ -1,0 +1,9 @@
+task_id: T07
+execution_id: 6ad18362ba334f43a16d2cb938c84777
+status: IN_REVIEW
+artifacts:
+- path: architecture/domain-contracts/domain-design-pack.md
+  sha256: 91fe1aebe46fafea3cd96808a8a38a28e6c50922f260b09933e91c1408d5d33a
+blocked_reason: null
+errors: []
+open_questions: []

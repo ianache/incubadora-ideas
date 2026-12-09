@@ -1,0 +1,35 @@
+schema_version: '1.0'
+question_id: Q-ACP-04
+candidates:
+- candidate_id: C-1
+  answer: Crear el término «Cambio de definición» (merge request que modifica una definición, según IMD-001).
+  evidence_refs:
+  - E-001
+  - E-003
+  condition: suspected
+  confidence: 0.65
+  kb_delta:
+  - action: create
+    path: business/terms/TRM-020-cambio-de-definicion.md
+    doc_type: TRM
+    summary: Nuevo término con la definición del IMD
+  - action: amend
+    path: business/terms/CTLG-TRM.md
+    doc_type: null
+    summary: Añadir el término al catálogo
+  risks:
+  - Crea un TRM en un catálogo aún draft.
+- candidate_id: C-2
+  answer: No crear término y usar «merge request» como nombre técnico.
+  evidence_refs:
+  - E-003
+  condition: unverified
+  confidence: 0.3
+  kb_delta:
+  - action: amend
+    path: business/information-model/IMD-001-kpi-trazable.md
+    doc_type: null
+    summary: Renombrar CAMBIO_DEFINICION
+  risks:
+  - Mezcla un término técnico con el lenguaje de negocio.
+recommended: null

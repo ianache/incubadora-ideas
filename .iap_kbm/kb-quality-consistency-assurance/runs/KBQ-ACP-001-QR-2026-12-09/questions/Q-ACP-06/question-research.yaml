@@ -1,0 +1,24 @@
+schema_version: '1.0'
+question_id: Q-ACP-06
+source:
+  source_id: kb-analitica-okf
+  commit_sha: 8e3ce1f517408a5777e0ebd3147cf97351bef4d9
+evidence:
+- id: E-001
+  path: architecture/solutions/DASP-KBA-S1-solucion.md
+  location: line:42
+  excerpt: '| Validador de ejemplos y enlaces | Verifica fórmulas y enlaces a objetivo y medición |'
+  hash: sha256:56df00d11bd1e598a474b2d3af2984afa0a007f457359f32b08e47b71f18e9b5
+- id: E-002
+  path: requirements/scope-packs/DSP-001-kb-analitica-s1.md
+  location: line:90
+  excerpt: US-004 depende de US-008 y US-009 para verificar antes de abrir el MR.
+  hash: sha256:09021476376d725274d0539be3d8313bbcd5be7e28cf130c83229bd869ca3f45
+- id: E-003
+  path: architecture/asrs/ASR-KBA-001-integridad-gobierno.md
+  location: line:42
+  excerpt: El cambio pasa validación de ejemplos y enlaces
+  hash: sha256:bf62d2c3a4db64e50a6fddabc0cf978e4f2e39a35fba6de06994c207d73473bb
+gaps:
+- Las fuentes tratan al validador como componente propio, pero no deciden su frontera de dominio.
+condition: partial

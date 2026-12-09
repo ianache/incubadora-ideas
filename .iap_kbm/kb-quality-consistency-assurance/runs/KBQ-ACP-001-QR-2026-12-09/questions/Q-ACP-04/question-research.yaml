@@ -1,0 +1,24 @@
+schema_version: '1.0'
+question_id: Q-ACP-04
+source:
+  source_id: kb-analitica-okf
+  commit_sha: 8e3ce1f517408a5777e0ebd3147cf97351bef4d9
+evidence:
+- id: E-001
+  path: business/information-model/IMD-001-kpi-trazable.md
+  location: line:94
+  excerpt: Sin término (pregunta IM-Q4)
+  hash: sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+- id: E-002
+  path: business/information-model/IMD-001-kpi-trazable.md
+  location: line:189
+  excerpt: ¿Cómo se denomina y define un cambio de definición en el glosario?
+  hash: sha256:877af68c48d0b376a0943166ca62e63727d577f2eb2d4b90c14d2dd96323e77f
+- id: E-003
+  path: business/rules/BR-002.md
+  location: line:33
+  excerpt: Todo cambio de definición de KPI entra por merge request a develop.
+  hash: sha256:69846c26f126576300297aa2f7009f249e37e3a585b1403f8a2a8342ce701e5a
+gaps:
+- CTLG-TRM tiene 19 términos y ninguno cubre 'cambio de definición' ni 'merge request'.
+condition: partial

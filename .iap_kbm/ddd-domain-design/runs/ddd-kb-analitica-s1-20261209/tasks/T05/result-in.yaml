@@ -1,0 +1,21 @@
+task_id: T05
+execution_id: 66a6e45267924fdf86ea4380b6cbe8fb
+status: IN_REVIEW
+artifacts:
+- path: architecture/domain-events/domain-events.md
+  sha256: c8eb5fad8179c144dc76a635fac52e7ff66c3c1036a52d63b3e70e0c12386c1b
+- path: architecture/domain-events/KBA-EVT-001-definicion-de-kpi-retirada.md
+  sha256: 3736e73fb207cfba499d368afdd752a86f7c5c6527da35892d3356aa472741cd
+- path: architecture/domain-events/KBA-EVT-002-cambio-de-definicion-propuesto.md
+  sha256: a97e0c4d772b27a813125704a7dde67adad54705107ff9188689cb75fae6489f
+- path: architecture/domain-events/KBA-EVT-003-cambio-aprobado-para-release.md
+  sha256: ebc6f16ed313fd252bd62adb24b2592561ae5f78870793a7091e6850081c5f05
+- path: architecture/domain-events/KBA-EVT-004-cambio-publicado-en-main.md
+  sha256: 68864536398bd9645bc8d720dc5295083a9da98b385db0b92a75e8a54388991d
+- path: architecture/domain-events/KBA-EVT-005-cambio-cerrado-sin-aprobar.md
+  sha256: 1e386a65e0f6cd416ab959f3d013c4e7dbb68723d36bb044ea345516af3844e1
+- path: architecture/domain-events/KBA-EVT-006-verificacion-de-integridad-registrada.md
+  sha256: 26f5ec155eedb972f438d281eb94244c2a6b088a7dd989fcedc3b10cfd2ac73f
+blocked_reason: null
+errors: []
+open_questions: []
