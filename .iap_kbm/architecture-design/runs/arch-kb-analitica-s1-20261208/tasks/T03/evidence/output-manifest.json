@@ -1,0 +1,22 @@
+{
+  "producer": "architecture-decision-governor",
+  "gate": "G3",
+  "status": "draft",
+  "inputs": [
+    {"id": "KBA-DASP-S1-001", "path": "architecture/solutions/DASP-KBA-S1-solucion.md", "status": "stable"},
+    {"id": "KBA-ASR-001", "path": "architecture/asrs/ASR-KBA-001-integridad-gobierno.md", "status": "stable"},
+    {"id": "KBA-ASR-002", "path": "architecture/asrs/ASR-KBA-002-localizacion-definicion.md", "status": "stable"},
+    {"id": "KBA-ASR-003", "path": "architecture/asrs/ASR-KBA-003-integridad-sin-calculo.md", "status": "stable"},
+    {"id": "IMP-KBA-S1-001", "path": "requirements/impact-analysis/IMP-KBA-S1-001-analisis-impacto.md", "status": "stable"},
+    {"id": "E3 / E4", "path": "codebase/analitica-okf/results/", "status": "sintético"}
+  ],
+  "outputs": [
+    {"type": "ADR", "id": "KBA-ADR-001", "path": "architecture/adrs/ADR-KBA-001-tecnologia-visor.md", "status": "draft", "adr_status": "Propuesto", "validate_okf": "PASS", "validate_pathmap": "PASS", "validate_adr_body": "PASS"},
+    {"type": "ADR", "id": "KBA-ADR-002", "path": "architecture/adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md", "status": "draft", "adr_status": "Propuesto", "validate_okf": "PASS", "validate_pathmap": "PASS", "validate_adr_body": "PASS"},
+    {"type": "ADR", "id": "KBA-ADR-003", "path": "architecture/adrs/ADR-KBA-003-formato-log.md", "status": "draft", "adr_status": "Propuesto", "validate_okf": "PASS", "validate_pathmap": "PASS", "validate_adr_body": "PASS"}
+  ],
+  "sources": ["KBA-DASP-S1-001", "KBA-ASR-001", "KBA-ASR-002", "KBA-ASR-003", "IMP-KBA-S1-001", "E3", "E4"],
+  "open_questions": ["VP-01 tecnología del visor y VP-02 destino de publicación (KBA-ADR-001)", "Plan de GitLab para reglas de aprobación (KBA-ADR-002, VP-01)", "RQ-05 delegación de aprobadores (KBA-ADR-002 VP-02; KBA-ADR-003)", "RQ-06 MR cerrado sin aprobar (KBA-ADR-002)", "I-13 formato de log.md (KBA-ADR-003)", "Medidas de QA-03 de ADR-001, QA-01 a QA-03 de ADR-003 y QA-03 de ADR-002: [PENDIENTE: arquitecto]"],
+  "alternatives_evaluated": true,
+  "alternatives_note": "Opciones reconstruidas por el agente; el decisor no registró análisis de alternativas"
+}

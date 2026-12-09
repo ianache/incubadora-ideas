@@ -1,0 +1,17 @@
+{
+  "gate": "G2",
+  "task": "T02",
+  "skill": "architecture-asr-and-solution-designer",
+  "readiness": "CONDITIONAL",
+  "evidence_paths": [
+    ".iap_kbm/architecture-design/runs/arch-kb-analitica-s1-20261208/tasks/T02/evidence/output-manifest.json",
+    "architecture/asrs/ASR-KBA-001-integridad-gobierno.md",
+    "architecture/asrs/ASR-KBA-002-localizacion-definicion.md",
+    "architecture/asrs/ASR-KBA-003-integridad-sin-calculo.md",
+    "architecture/solutions/DASP-KBA-S1-solucion.md"
+  ],
+  "checks": {"validate_okf": "PASS (4 documentos)", "validate_pathmap": "PASS (ASR, DASP)"},
+  "blocking_questions": ["Alternativas de solución no evaluadas", "ADR pendientes: visor, imposición de aprobación, log.md", "RQ-05 / IM-Q7", "RQ-06 / IM-Q8"],
+  "reviewer": null,
+  "approved": false
+}
