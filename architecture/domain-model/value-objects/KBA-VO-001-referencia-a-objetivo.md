@@ -3,7 +3,7 @@ type: VO
 id: "KBA-VO-001"
 title: "Value Object — ReferenciaAObjetivo"
 description: "Enlace de un KPI a su objetivo de negocio."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -41,7 +41,7 @@ Igual si `idObjetivo` es igual.
 Inmutable: un cambio produce un valor nuevo.
 
 ## Preguntas abiertas
-IM-Q2: cardinalidad.
+IM-Q2 resuelta el 2026-12-09: un KPI tiene un objetivo.
 
 ## Trazabilidad
 Fuentes: [BR-003](../../../business/rules/BR-003.md), [IMD-001](../../../business/information-model/IMD-001-kpi-trazable.md).

@@ -199,7 +199,7 @@ decisions:
     TRM), D2 Core, D3 separada
   actor: human:ianache
   evidence: .iap_kbm/kb-quality-consistency-assurance/runs/KBQ-ACP-001-QR-2026-12-09/answer-impact-report.md
-  state: HIL 1 registrada; HIL 2 (aplicar a la KB) pendiente
+  state: HIL 1 y HIL 2 registradas el 2026-12-09; decisiones aplicadas a la KB sin commit
 open_questions:
 - I-13 formato de la entrada de log (ADR-KBA-003 Propuesto)
 - ADR-KBA-002 imposición de la aprobación en GitLab (Propuesto)

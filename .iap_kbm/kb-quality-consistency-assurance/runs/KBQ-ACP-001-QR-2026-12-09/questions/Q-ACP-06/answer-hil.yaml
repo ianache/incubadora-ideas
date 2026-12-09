@@ -7,4 +7,8 @@ decision:
 rationale: La verificación se mantiene separada (KBA-BC-003). Elegida por el usuario
   en la sesión (HIL 1).
 decided_by: human:ianache
-approved: false
+approved: true
+approved_by: human:ianache
+approved_at: '2026-12-09'
+applied: false
+application_note: 'Sin delta: la decisión coincide con lo ya modelado.'

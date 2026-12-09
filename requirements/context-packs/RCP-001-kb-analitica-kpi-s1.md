@@ -3,8 +3,8 @@ type: RCP
 id: "RCP-001"
 title: "Requirements Context Pack — KB de KPI trazable, incremento S1"
 description: "Evidencia trazable, vacíos, contradicciones y preguntas para requisitos del incremento S1 de la KB de analítica OKF (definiciones de KPI versionadas, árbol objetivo → KPI de solo lectura, gobierno por MR en git-flow y ejemplos verificables). Sin historias de usuario ni criterios de aceptación."
-version: "0.1.1"
-status: stable
+version: "0.1.2"
+status: draft
 owner: "team:bi-analytics"
 classification: internal
 tags: [requirements, kpi, okf, gobierno, kba]
@@ -97,14 +97,14 @@ related:
 
 - **C-01 · Estado de los experimentos.** [IDE-HY] declara `experiment_results: []` y H3 y H4 como `not-tested`. [IDE-EP] registra E3 y E4 como `executed (sintético)` con H3 y H4 cumplidas. Tratamiento: el RCP usa el resultado sintético como evidencia de viabilidad técnica, no como validación con usuarios. El handoff de ideación debe actualizarse antes de que cualquier requisito dependa de H3 o H4.
 - **C-02 · Visor de solo lectura frente a "sin cálculo".** C02 es un árbol de solo lectura y BR-010 prohíbe calcular valores de KPI en S1. No hay conflicto real, pero los requisitos del visor deben mostrar la definición y los ejemplos, nunca un valor calculado.
-- **C-03 · Aprobador único.** BR-002 y [IDE-HY] establecen que solo human:ianache aprueba release y main. BRISK-02 lo identifica como cuello de botella. No hay resolución en fuentes.
+- **C-03 · Aprobador único.** BR-002 y [IDE-HY] establecen que solo human:ianache aprueba release y main. BRISK-02 lo identifica como cuello de botella. Resuelto el 2026-12-09 por human:ianache: sin delegación en S1; el cuello de botella se acepta.
 
 ### Vacíos sin resolver
 
 - **G-01 · Línea base y meta de KPI (BOQ-03).** BO-001 tiene la métrica "Porcentaje de KPI con objetivo y medición explícitos" sin línea base ni meta. Owner: team:bi-analytics.
-- **G-02 · Cardinalidades (IM-Q2).** R-01, R-04 y R-16 de [BIZ-IMD] son inferencias sobre KPI–objetivo y KPI–medición.
+- **G-02 · Cardinalidades (IM-Q2).** R-01, R-04 y R-16 de [BIZ-IMD] son inferencias sobre KPI–objetivo y KPI–medición. **Resuelto el 2026-12-09 (human:ianache):** 1 objetivo y 1 medición por KPI; un objetivo agrupa N KPI.
 - **G-03 · Labels y milestone (IM-Q3).** R-07 y R-08 de [BIZ-IMD] están en desconocido. Afecta a la convención GitLab, aunque S1 no ingiere issues.
-- **G-04 · Cierre sin aprobar (IM-Q8).** T-DEFINICION-05 de [BIZ-IMD] es una inferencia: no hay regla de descarte para un merge request cerrado sin aprobar. BSN-001 lo marca como vacío.
+- **G-04 · Cierre sin aprobar (IM-Q8).** T-DEFINICION-05 de [BIZ-IMD] es una inferencia: no hay regla de descarte para un merge request cerrado sin aprobar. BSN-001 lo marca como vacío. **Resuelto el 2026-12-09 (human:ianache):** el cierre sin aprobar es terminal; el cambio se descarta y la definición vigente no cambia.
 - **G-05 · Requisitos no especificados en ideación.** Accesibilidad del visor, seguridad del repositorio central y del visor, operación del MR y del `log.md` ([IDE-RH], "Supuestos, incertidumbres y riesgos").
 - **G-06 · Umbrales de E1 a E4.** Confirmados por human:ianache el 2026-12-08 como criterio de paso (RQ-01). Los umbrales de E1 a E4 son propuestas de diseño confirmadas, no validadas con datos reales.
 - **G-07 · Participantes para E0 a E2.** Sin reclutar; requiere consentimiento ([IDE-RH]). E1 depende de E0 y E0 no tiene línea base.
@@ -121,8 +121,8 @@ related:
 | RQ-02 | ¿Se reclutan participantes para E0 a E2? | human:ianache | H1 y H2 |
 | RQ-03 | ~~¿Qué repositorio de prueba se usa para validar E3 con MR reales de GitLab?~~ **Cerrada 2026-12-08:** H3 se valida solo con merges locales; los MR reales de GitLab quedan fuera de S1. | human:ianache | — |
 | RQ-04 | ¿Hay fuentes adicionales autorizadas, como acceso de solo lectura a un repositorio GitLab de producto? | human:ianache | — |
-| RQ-05 | ¿Puede el patrocinador delegar la aprobación de release y main (BRISK-02, IM-Q7)? | human:ianache | Gobierno de T02 |
-| RQ-06 | ¿Qué ocurre con un MR cerrado sin aprobar (IM-Q8)? | human:ianache | Requisito de cierre |
+| RQ-05 | **Resuelta 2026-12-09: sin delegación en S1; human:ianache es el único aprobador.** ¿Puede el patrocinador delegar la aprobación de release y main (BRISK-02, IM-Q7)? | human:ianache | Gobierno de T02 |
+| RQ-06 | **Resuelta 2026-12-09: terminal, se descarta.** ¿Qué ocurre con un MR cerrado sin aprobar (IM-Q8)? | human:ianache | Requisito de cierre |
 
 ## Trazabilidad
 

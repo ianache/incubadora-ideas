@@ -7,4 +7,8 @@ decision:
 rationale: El cierre sin aprobar es terminal; el cambio se descarta y la definición
   vigente no cambia. Elegida por el usuario en la sesión (HIL 1).
 decided_by: human:ianache
-approved: false
+approved: true
+approved_by: human:ianache
+approved_at: '2026-12-09'
+applied: true
+application_note: Delta aplicado a la KB, sin commit.

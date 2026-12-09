@@ -3,7 +3,7 @@ type: VO
 id: "KBA-VO-002"
 title: "Value Object — ReferenciaAMedicion"
 description: "Enlace de un KPI a su medición de origen."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -41,7 +41,7 @@ Igual si `idMedicion` es igual.
 Inmutable: un cambio produce un valor nuevo.
 
 ## Preguntas abiertas
-IM-Q2: ¿una o varias mediciones por KPI?
+IM-Q2 resuelta el 2026-12-09: una medición por KPI.
 
 ## Trazabilidad
 Fuentes: [BR-003](../../../business/rules/BR-003.md), [IMD-001](../../../business/information-model/IMD-001-kpi-trazable.md).

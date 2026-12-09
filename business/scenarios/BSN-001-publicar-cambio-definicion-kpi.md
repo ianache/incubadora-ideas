@@ -3,8 +3,8 @@ type: BSN
 id: "BSN-001"
 title: "Escenario de negocio — Publicar un cambio de definición de KPI"
 description: "Recorrido de un cambio de definición de KPI desde su propuesta en develop hasta su publicación en main, con aprobación del patrocinador en release y main."
-version: "0.1.0"
-status: stable
+version: "0.1.1"
+status: draft
 owner: "team:bi-analytics"
 classification: internal
 tags: [business, bsn, kpi, gobierno]
@@ -71,13 +71,13 @@ related:
 
 - **EXC-01:** el cambio intenta alterar la definición en repos de producto. Condición: la definición no está en el repositorio central. Regla: BR-001. Resultado: el cambio se rechaza y se mueve al repositorio central. Owner: STK-002.
 - **EXC-02:** el objetivo o la medición declarados no existen. Condición: enlace roto. Regla: BR-003. Resultado: el cambio no se aprueba hasta corregir el enlace. Owner: STK-002.
-- **EXC-03:** el patrocinador no aprueba. Condición: falta de aprobación en release. Regla: BR-002. Resultado: el cambio se queda en EN_CAMBIO o se cierra sin aprobar (T-DEFINICION-05 de IMD-001). Owner: STK-001. Pregunta IM-Q8 pendiente.
+- **EXC-03:** el patrocinador no aprueba. Condición: falta de aprobación en release. Regla: BR-002. Resultado: el cambio se queda en EN_CAMBIO mientras el merge request siga abierto; si se cierra sin aprobar, se descarta (terminal, T-DEFINICION-05 de IMD-001, decisión de human:ianache del 2026-12-09). Owner: STK-001.
 - **EXC-04:** la retirada no tiene sustituto válido. Condición: superseded_by no apunta a un documento existente. Regla: BR-004. Resultado: no se publica la retirada. Owner: STK-002.
 
 ## 6. Resultado y estados finales
 - **Publicado:** la definición queda VIGENTE en main (BR-002).
 - **Retirado:** la definición queda RETIRADA con su sustituto (BR-004).
-- **Cerrado sin aprobar:** el cambio se descarta desde EN_CAMBIO. Regla de descarte no definida en fuentes (IM-Q8).
+- **Cerrado sin aprobar:** el cambio se descarta desde EN_CAMBIO. Regla de descarte decidida por human:ianache el 2026-12-09 (IM-Q8): es terminal.
 
 ## 7. Términos TRM
 - [TRM-004 Definición de KPI](../terms/TRM-004-definicion-de-kpi.md)
@@ -104,7 +104,7 @@ related:
 | Afirmación | Clasificación | Fuente | Confianza |
 |---|---|---|---|
 | Los cambios de definición entran por merge request a develop | hecho | BR-002, [IDE-HY] | alta |
-| Release y main solo las aprueba el patrocinador | decisión | BR-002, [IDE-HY] | media (BRISK-02 pendiente) |
+| Release y main solo las aprueba el patrocinador | decisión | BR-002, [IDE-HY] | media (BRISK-02: sin delegación en S1, decisión del 2026-12-09) |
 | Un KPI retirado declara un sustituto | hecho | BR-004 | alta |
 | El cambio cerrado sin aprobar se descarta sin regla explícita | vacío | IMD-001, T-DEFINICION-05 | — |
 | El equipo BI es quien propone los cambios | hecho | [STK-002] | media |
@@ -113,8 +113,8 @@ related:
 
 | ID | Pregunta | Owner | Bloquea (sí/no) |
 |---|---|---|---|
-| BSN-Q1 | ¿Puede el patrocinador delegar la aprobación en release (BRISK-02)? | human:ianache | sí |
-| BSN-Q2 | ¿Qué ocurre con un cambio cerrado sin aprobar (IM-Q8)? | human:ianache | no |
+| BSN-Q1 | **Resuelta 2026-12-09: sin delegación en S1.** ¿Puede el patrocinador delegar la aprobación en release (BRISK-02)? | human:ianache | sí |
+| BSN-Q2 | **Resuelta 2026-12-09: terminal, se descarta.** ¿Qué ocurre con un cambio cerrado sin aprobar (IM-Q8)? | human:ianache | no |
 | BSN-Q3 | ¿Cómo se denomina el cambio de definición en el glosario (IM-Q4)? | team:bi-analytics | no |
 
 ## 11. Readiness y aprobación

@@ -3,7 +3,7 @@ type: EVT
 id: "KBA-EVT-005"
 title: "Domain Event — CambioCerradoSinAprobar"
 description: "Un merge request se cerró sin ser aprobado y el cambio se descartó."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -54,13 +54,13 @@ Es propiedad de [KBA-BC-002](../bounded-contexts/KBA-BC-002-gobierno-cambios-def
 - Política de cambios compatibles / incompatibles: añadir campos opcionales es compatible; quitar o renombrar es incompatible. Propuesta.
 
 ## Causalidad
-Puede seguir a `CambioDeDefinicionPropuesto` (T-DEFINICION-05, INFERENCE).
+Puede seguir a `CambioDeDefinicionPropuesto` (T-DEFINICION-05).
 
 ## Consumidores conocidos
 Ninguno confirmado.
 
 ## Preguntas abiertas
-RQ-06 / IM-Q8: no hay regla de descarte en las fuentes; este evento es una inferencia.
+Resuelta el 2026-12-09 (RQ-06 / IM-Q8): el cierre sin aprobar es terminal; el evento deja de ser una inferencia.
 
 ## Trazabilidad
 Fuentes: [BR-002](../../business/rules/BR-002.md), [BSN-001](../../business/scenarios/BSN-001-publicar-cambio-definicion-kpi.md). Origen: [descubrimiento](../domain-discovery/domain-discovery.md).

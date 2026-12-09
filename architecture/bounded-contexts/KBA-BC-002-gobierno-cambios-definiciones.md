@@ -3,7 +3,7 @@ type: BC
 id: "KBA-BC-002"
 title: "Bounded Context — Gobierno de Cambios de Definiciones"
 description: "Contexto Core del ciclo de cambio de una definición: MR a develop, aprobación a release y main, cierre y registro."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -58,7 +58,7 @@ related: ["KBA-BC-001", "KBA-BC-003"]
 **Fuera:** el contenido de la definición ([KBA-BC-001](KBA-BC-001-catalogo-definiciones-kpi.md)), la lógica de verificación ([KBA-BC-003](KBA-BC-003-verificacion-integridad.md)) y el alojamiento Git. GitLab es un sistema externo.
 
 ## Lenguaje ubicuo
-- **Cambio de definición:** merge request que modifica una definición. Sin TRM (IM-Q4).
+- **Cambio de definición:** merge request que modifica una definición. [TRM-020](../../business/terms/TRM-020-cambio-de-definicion.md).
 - **Patrocinador** (TRM-017) y **Equipo BI**, que propone el cambio.
 - **Estados del cambio:** EN_CAMBIO, EN_RELEASE, VIGENTE ([IMD-001](../../business/information-model/IMD-001-kpi-trazable.md) §7). Los estados `VIGENTE` y `RETIRADA` del IMD describen a la definición; aquí se modelan como estado del cambio y se proyectan a [KBA-BC-001](KBA-BC-001-catalogo-definiciones-kpi.md). Es una decisión de modelado propuesta.
 - **Entrada de log:** registro de un cambio publicado; formato pendiente ([ADR-KBA-003](../adrs/ADR-KBA-003-formato-log.md)).
@@ -78,9 +78,9 @@ Previstos para T05: `CambioDeDefinicionPropuesto`, `CambioAprobadoParaRelease`, 
 Se definen en el context map (T03). Hipótesis: consume el veredicto de [KBA-BC-003](KBA-BC-003-verificacion-integridad.md) antes de aceptar el MR a develop ([DSP-001](../../requirements/scope-packs/DSP-001-kb-analitica-s1.md), dependencias) y referencia definiciones de [KBA-BC-001](KBA-BC-001-catalogo-definiciones-kpi.md) por identificador.
 
 ## Preguntas abiertas
-1. ¿Puede el patrocinador delegar la aprobación? (RQ-05 / IM-Q7). Bloquea [US-005](../../requirements/context-packs/user-stories/RCP-001-US-005.md).
-2. ¿Qué ocurre con un MR cerrado sin aprobar? (RQ-06 / IM-Q8).
-3. ¿Cómo se denomina "Cambio de definición" en el glosario? (IM-Q4).
+1. Resuelta el 2026-12-09 (human:ianache): sin delegación en S1; human:ianache es el único aprobador (RQ-05 / IM-Q7). Ya no bloquea [US-005](../../requirements/context-packs/user-stories/RCP-001-US-005.md).
+2. Resuelta el 2026-12-09 (human:ianache): el cierre sin aprobar es terminal; el cambio se descarta y la definición vigente no cambia (RQ-06 / IM-Q8).
+3. Resuelta el 2026-12-09 (human:ianache): se crea el término [TRM-020](../../business/terms/TRM-020-cambio-de-definicion.md) (IM-Q4).
 4. ¿Cuál es el formato de la entrada de log? (I-13, [ADR-KBA-003](../adrs/ADR-KBA-003-formato-log.md)).
 5. ¿Cómo se impone la aprobación en GitLab? ([ADR-KBA-002](../adrs/ADR-KBA-002-imposicion-aprobacion-gitlab.md), estado Propuesto).
 
