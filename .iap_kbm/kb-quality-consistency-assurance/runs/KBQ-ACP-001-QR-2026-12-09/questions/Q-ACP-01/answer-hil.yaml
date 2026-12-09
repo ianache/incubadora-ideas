@@ -7,4 +7,8 @@ decision:
 rationale: Un KPI tiene 1 objetivo y 1 medición; un objetivo agrupa N KPI. Elegida
   por el usuario en la sesión (HIL 1).
 decided_by: human:ianache
-approved: false
+approved: true
+approved_by: human:ianache
+approved_at: '2026-12-09'
+applied: true
+application_note: Delta aplicado a la KB, sin commit.

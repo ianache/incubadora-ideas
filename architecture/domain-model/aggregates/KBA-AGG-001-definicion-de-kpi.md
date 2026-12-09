@@ -3,7 +3,7 @@ type: AGG
 id: "KBA-AGG-001"
 title: "Aggregate — DefinicionDeKpi"
 description: "Define un KPI único con su objetivo, medición, ejemplos y retirada con sustituto."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -75,10 +75,10 @@ No se identifican entidades internas; sus partes son valores.
 Una definición por transacción. Los cambios entre definiciones se coordinan por identificador y no por referencia directa.
 
 ## Notas de modelado
-Si IM-Q2 resuelve que un KPI tiene varias mediciones, INV-1 y `ReferenciaAMedicion` pasan a colección.
+IM-Q2 se resolvió el 2026-12-09: un KPI tiene una medición, por lo que INV-1 y `ReferenciaAMedicion` se mantienen como valor único.
 
 ## Preguntas abiertas
-1. IM-Q2: ¿una o varias mediciones por KPI?
+1. Resuelta el 2026-12-09 (IM-Q2): un KPI tiene una medición.
 2. ¿Qué campos tiene la definición? ([US-001](../../../requirements/context-packs/user-stories/RCP-001-US-001.md) lo marca como parcial).
 
 ## Trazabilidad

@@ -3,7 +3,7 @@ type: EVT
 id: "KBA-EVT-003"
 title: "Domain Event — CambioAprobadoParaRelease"
 description: "El patrocinador aprobó el cambio hacia release."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -60,7 +60,7 @@ Sigue a `CambioDeDefinicionPropuesto` (T-DEFINICION-02).
 Ninguno confirmado.
 
 ## Preguntas abiertas
-RQ-05 / IM-Q7: delegación del aprobador.
+Resuelta el 2026-12-09 (RQ-05 / IM-Q7): sin delegación; el aprobador es human:ianache.
 
 ## Trazabilidad
 Fuentes: [BR-002](../../business/rules/BR-002.md), [US-005](../../requirements/context-packs/user-stories/RCP-001-US-005.md). Origen: [descubrimiento](../domain-discovery/domain-discovery.md).

@@ -3,8 +3,8 @@ type: DSP
 id: "DSP-001"
 title: "DSP-001 — KB de KPI trazable, incremento S1"
 description: "Paquete de alcance candidato para el incremento S1 (definiciones OKF, árbol objetivo → KPI de solo lectura, gobierno por MR y ejemplos verificables). Delimita 9 historias, 3 épicas y sus exclusiones; no asigna Sprint."
-version: "0.1.0"
-status: stable
+version: "0.1.1"
+status: draft
 owner: "team:bi-analytics"
 classification: internal
 tags: [requirements, dsp, kpi, kba]
@@ -51,10 +51,10 @@ Entregar definiciones de KPI versionadas en un repositorio central, con árbol o
 | ID | Historia | Actor | Plataforma | Prioridad | Preparación (DoR) | Validación PO | Criterios |
 |---|---|---|---|---|---|---|---|
 | RCP-001-US-001 | Consultar la definición de un KPI | BI Analyst | N/A (OKF) | Por definir | Parcial: campos de la definición sin definir | Pendiente | 3 |
-| RCP-001-US-002 | Ver objetivo y medición vinculados a un KPI | BI Analyst | N/A (OKF) | Por definir | Parcial: cardinalidad (IM-Q2) | Pendiente | 3 |
+| RCP-001-US-002 | Ver objetivo y medición vinculados a un KPI | BI Analyst | N/A (OKF) | Por definir | Parcial: IM-Q2 resuelta el 2026-12-09 (historia por actualizar) | Pendiente | 3 |
 | RCP-001-US-003 | Explorar el árbol objetivo → KPI en solo lectura | Business User | N/A (OKF) | Por definir | Parcial: "en meta" sin BOQ-03; H2 no ejecutada | Pendiente | 3 |
 | RCP-001-US-004 | Proponer un cambio por MR a develop | BI Analyst | N/A (git) | Por definir | Parcial: H3 solo local (RQ-03 decidida) | Pendiente | 3 |
-| RCP-001-US-005 | Aprobar el paso de develop a release y a main | Patrocinador | N/A (git) | Por definir | **Bloqueada**: RQ-05 / IM-Q7, IM-Q8 / RQ-06 | Pendiente | 4 |
+| RCP-001-US-005 | Aprobar el paso de develop a release y a main | Patrocinador | N/A (git) | Por definir | **Bloqueada**: mecanismo que impide la aprobación por otros usuarios (CA-3); RQ-05 / IM-Q7 e IM-Q8 / RQ-06 resueltas el 2026-12-09 | Pendiente | 4 |
 | RCP-001-US-006 | Retirar un KPI con sustituto | BI Analyst | N/A (OKF) | Por definir | Parcial: consultas a KPI retirado sin definir | Pendiente | 3 |
 | RCP-001-US-007 | Registrar cada cambio en log.md | BI Analyst | N/A (git) | Por definir | **Bloqueada**: formato de log.md (G-05, I-13) | Pendiente | 3 |
 | RCP-001-US-008 | Verificar que los ejemplos reproducen su valor | BI Analyst | N/A (OKF) | Por definir | Parcial: canal de reporte; H4 solo sintética | Pendiente | 3 |
@@ -76,7 +76,7 @@ Total: 9 historias, 28 criterios de aceptación. 7 historias elegibles para sele
 | Historia | Reglas BR | Evidencia de prueba | Estado |
 |---|---|---|---|
 | US-001 | BR-001, BR-003, BR-010 | Sin caso de prueba (TC no existe) | Pendiente |
-| US-002 | BR-003 | Sin caso de prueba; IM-Q2 abierta | Pendiente |
+| US-002 | BR-003 | Sin caso de prueba; IM-Q2 resuelta el 2026-12-09 | Pendiente |
 | US-003 | BR-010, BO-001 | H2 no ejecutada (E2, requiere participantes) | Pendiente |
 | US-004 | BR-001, BR-002, BSN-001 | E3 sintético (merges locales) | Parcial |
 | US-005 | BR-002, BSN-001 | Ninguna; bloqueada | Bloqueada |
@@ -94,7 +94,7 @@ Total: 9 historias, 28 criterios de aceptación. 7 historias elegibles para sele
 ## Evidencia de QA y aceptación
 - Ninguna historia tiene casos de prueba (TC) diseñados. La evidencia es sintética: E3 y E4 en `codebase/analitica-okf/results/`.
 - Validación con usuarios: H1 y H2 no ejecutadas. H3 y H4 ejecutadas solo en sintético.
-- Criterios que necesitan datos o decisiones fuera del paquete: US-005 (RQ-05), US-007 (log.md), US-003 (BOQ-03).
+- Criterios que necesitan datos o decisiones fuera del paquete: US-005 (mecanismo de imposición; RQ-05 resuelta), US-007 (log.md), US-003 (BOQ-03).
 
 ## Entrega al equipo o proveedor
 - Implementar el visor de solo lectura y las verificaciones de ejemplos en Node.js/JavaScript.
@@ -104,24 +104,24 @@ Total: 9 historias, 28 criterios de aceptación. 7 historias elegibles para sele
 ## Preguntas abiertas y bloqueos
 | ID | Pregunta | Responsable | Prioridad |
 |---|---|---|---|
-| RQ-05 / IM-Q7 | Delegación de la aprobación de release y main | human:ianache | Alta (bloquea US-005) |
-| RQ-06 / IM-Q8 | Regla para MR cerrado sin aprobar | human:ianache | Alta (bloquea US-005 CA-4) |
+| RQ-05 / IM-Q7 | Delegación de la aprobación de release y main | human:ianache | Resuelta 2026-12-09: sin delegación en S1 |
+| RQ-06 / IM-Q8 | Regla para MR cerrado sin aprobar | human:ianache | Resuelta 2026-12-09: terminal, se descarta |
 | RQ-02 | Reclutamiento de participantes para E0 a E2 | human:ianache | Media (H1 y H2) |
 | RQ-04 | Fuentes adicionales autorizadas | human:ianache | Baja |
 | I-13 | Formato de la entrada en log.md | team:bi-analytics | Alta (bloquea US-007) |
-| IM-Q2 | Cardinalidad KPI–objetivo y KPI–medición | human:ianache | Alta (US-002) |
+| IM-Q2 | Cardinalidad KPI–objetivo y KPI–medición | human:ianache | Resuelta 2026-12-09: 1 objetivo y 1 medición por KPI |
 | BOQ-03 | Línea base y meta de KPI | team:bi-analytics | Media (US-003) |
 | I-01 a I-04 | Contradicciones en documentos stable y en experiment-plan.md | team:bi-analytics | Resuelta 2026-12-09 en documentos fuente (RCP-001 0.1.1, requirements-handoff.md, handoff.yaml, experiment-plan.md); IMP-KBA-S1-001 pendiente de actualizar (decisión humana) |
 
 ## Preparación del paquete
 - Resultado de gates: G1 aprobado con condiciones; G2 aprobado con condiciones (línea base de BCP-001); G3 aprobado con condiciones; G4 aprobado con condiciones (T03 NOT_READY, US-005 y US-007 bloqueadas); G5 aprobado con condiciones.
 - Línea base de negocio: BCP-001 (stable, G6 de negocio). BO-001, BR-001 a BR-011, IMD-001 y BSN-001 citados por ID, no redefinidos.
-- Riesgos aceptados por una persona: validación solo sintética (H3 y H4); decisiones de gobierno pendientes (RQ-05, RQ-06).
+- Riesgos aceptados por una persona: validación solo sintética (H3 y H4); decisiones de gobierno RQ-05 y RQ-06 resueltas el 2026-12-09; mecanismo de imposición pendiente.
 
 ## Definition of Ready
 Para pasar a `READY_FOR_SPRINT_SELECTION`:
 1. Aprobación humana de G6.
-2. US-005 y US-007 fuera del paquete, o desbloqueadas por RQ-05, RQ-06 e I-13.
+2. US-005 y US-007 fuera del paquete, o desbloqueadas por el mecanismo de imposición (RQ-05 y RQ-06 resueltas) e I-13.
 3. Corrección de las contradicciones I-01 a I-04: cumplido en los documentos fuente (2026-12-09). Pendiente solo la actualización de IMP-KBA-S1-001.
 4. Historias en la forma Dado/Cuando/Entonces o aceptación explícita de la excepción.
 
@@ -131,7 +131,7 @@ Para pasar a `READY_FOR_SPRINT_SELECTION`:
 - Merges de prueba con entrada en log.md (cuando se defina el formato).
 
 ## Cambios posteriores a la aprobación
-Ninguno todavía.
+- 2026-12-09: se resuelven IM-Q2, RQ-05 / IM-Q7 y RQ-06 / IM-Q8 por decisión de human:ianache (run KBQ-ACP-001-QR-2026-12-09). No cambia el alcance.
 
 ## Historial
 | Fecha | Cambio |

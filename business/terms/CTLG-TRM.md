@@ -2,8 +2,8 @@
 type: CTLG
 id: CTLG-TRM
 title: Catálogo de términos — KBA
-description: Índice ordenado de los 19 términos del glosario de negocio; cada término se define en su propio documento TRM.
-version: 1.0.0
+description: Índice ordenado de los 20 términos del glosario de negocio; cada término se define en su propio documento TRM.
+version: 1.1.0
 status: draft
 owner: team:bi-analytics
 classification: internal
@@ -16,7 +16,7 @@ pack: business-knowledge
 skill: biz-glossary-curator
 generated:
   by: biz-glossary-curator/2.0.0
-  at: '2026-12-08T13:31:14-05:00'
+  at: '2026-12-09T13:31:57-05:00'
 sources:
 - id: src-1
   resource: TRM-001-kpi.md
@@ -75,6 +75,9 @@ sources:
 - id: src-19
   resource: TRM-019-okf.md
   title: Open Knowledge Format
+- id: src-20
+  resource: TRM-020-cambio-de-definicion.md
+  title: Cambio de definición
 related:
 - TRM-001
 - TRM-002
@@ -95,6 +98,7 @@ related:
 - TRM-017
 - TRM-018
 - TRM-019
+- TRM-020
 ---
 
 # Catálogo de términos
@@ -106,58 +110,63 @@ related:
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-014 | [Acuerdo de nivel de servicio (SLA)](TRM-014-sla.md) | SLA | draft | 0.1.0 |
+| TRM-014 | [Acuerdo de nivel de servicio (SLA)](TRM-014-sla.md) | SLA | stable | 0.1.0 |
 ## B
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-015 | [BI Analyst](TRM-015-bi-analyst.md) | Analista BI | draft | 0.1.0 |
-| TRM-018 | [Business Context Pack](TRM-018-bcp.md) | BCP; Business Context Pack | draft | 0.1.0 |
-| TRM-016 | [Business User](TRM-016-business-user.md) | Usuario de negocio | draft | 0.1.0 |
+| TRM-015 | [BI Analyst](TRM-015-bi-analyst.md) | Analista BI | stable | 0.1.0 |
+| TRM-018 | [Business Context Pack](TRM-018-bcp.md) | BCP; Business Context Pack | stable | 0.1.0 |
+| TRM-016 | [Business User](TRM-016-business-user.md) | Usuario de negocio | stable | 0.1.0 |
+## C
+
+| ID | Término | Sinónimos | Estado | Versión |
+|---|---|---|---|---|
+| TRM-020 | [Cambio de definición](TRM-020-cambio-de-definicion.md) |  | draft | 0.1.0 |
 ## D
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-011 | [Defectos escapados](TRM-011-defectos-escapados.md) | Escaped defects | draft | 0.1.0 |
-| TRM-004 | [Definición de KPI](TRM-004-definicion-de-kpi.md) | Definición OKF de KPI; ficha de KPI | draft | 0.1.0 |
+| TRM-011 | [Defectos escapados](TRM-011-defectos-escapados.md) | Escaped defects | stable | 0.1.0 |
+| TRM-004 | [Definición de KPI](TRM-004-definicion-de-kpi.md) | Definición OKF de KPI; ficha de KPI | stable | 0.1.0 |
 ## H
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-012 | [Horas registradas](TRM-012-horas-registradas.md) | Tiempo registrado; time tracking | draft | 0.1.0 |
+| TRM-012 | [Horas registradas](TRM-012-horas-registradas.md) | Tiempo registrado; time tracking | stable | 0.1.0 |
 ## K
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-001 | [KPI](TRM-001-kpi.md) | Indicador clave de rendimiento | draft | 0.1.0 |
+| TRM-001 | [KPI](TRM-001-kpi.md) | Indicador clave de rendimiento | stable | 0.1.0 |
 ## L
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-009 | [Label Bug](TRM-009-label-bug.md) | Bug; defecto reportado | draft | 0.1.0 |
-| TRM-007 | [Label Task](TRM-007-label-task.md) | Task; tarea planificada | draft | 0.1.0 |
-| TRM-008 | [Label User Story](TRM-008-label-user-story.md) | User Story; historia de usuario | draft | 0.1.0 |
-| TRM-013 | [Lead time](TRM-013-lead-time.md) | Tiempo de entrega | draft | 0.1.0 |
+| TRM-009 | [Label Bug](TRM-009-label-bug.md) | Bug; defecto reportado | stable | 0.1.0 |
+| TRM-007 | [Label Task](TRM-007-label-task.md) | Task; tarea planificada | stable | 0.1.0 |
+| TRM-008 | [Label User Story](TRM-008-label-user-story.md) | User Story; historia de usuario | stable | 0.1.0 |
+| TRM-013 | [Lead time](TRM-013-lead-time.md) | Tiempo de entrega | stable | 0.1.0 |
 ## M
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-003 | [Medición](TRM-003-medicion.md) | Dato de origen | draft | 0.1.0 |
-| TRM-010 | [Milestone (sprint)](TRM-010-milestone-sprint.md) | Sprint; Milestone de GitLab | draft | 0.1.0 |
+| TRM-003 | [Medición](TRM-003-medicion.md) | Dato de origen | stable | 0.1.0 |
+| TRM-010 | [Milestone (sprint)](TRM-010-milestone-sprint.md) | Sprint; Milestone de GitLab | stable | 0.1.0 |
 ## O
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-002 | [Objetivo de negocio](TRM-002-objetivo-de-negocio.md) | Objetivo; BO | draft | 0.1.0 |
-| TRM-019 | [Open Knowledge Format](TRM-019-okf.md) | OKF; Open Knowledge Format | draft | 0.1.0 |
+| TRM-002 | [Objetivo de negocio](TRM-002-objetivo-de-negocio.md) | Objetivo; BO | stable | 0.1.0 |
+| TRM-019 | [Open Knowledge Format](TRM-019-okf.md) | OKF; Open Knowledge Format | stable | 0.1.0 |
 ## P
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-017 | [Patrocinador](TRM-017-patrocinador.md) | Jefe de Área de Desarrollo | draft | 0.1.0 |
+| TRM-017 | [Patrocinador](TRM-017-patrocinador.md) | Jefe de Área de Desarrollo | stable | 0.1.0 |
 ## R
 
 | ID | Término | Sinónimos | Estado | Versión |
 |---|---|---|---|---|
-| TRM-005 | [Repositorio central de definiciones](TRM-005-repositorio-central-de-definiciones.md) | Repo central de definiciones | draft | 0.1.0 |
-| TRM-006 | [Repositorio de producto](TRM-006-repositorio-de-producto.md) | Repo de producto; repositorio GitLab de producto | draft | 0.1.0 |
+| TRM-005 | [Repositorio central de definiciones](TRM-005-repositorio-central-de-definiciones.md) | Repo central de definiciones | stable | 0.1.0 |
+| TRM-006 | [Repositorio de producto](TRM-006-repositorio-de-producto.md) | Repo de producto; repositorio GitLab de producto | stable | 0.1.0 |

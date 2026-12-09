@@ -3,7 +3,7 @@ type: AGG
 id: "KBA-AGG-002"
 title: "Aggregate — ObjetivoDeNegocio"
 description: "Objetivo de negocio al que se vinculan los KPI; supuesto de modelado pendiente de confirmar."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -45,7 +45,7 @@ Ninguno.
 
 ## Invariantes
 - **INV-1:** identificador único y estable ([IMD-001](../../../business/information-model/IMD-001-kpi-trazable.md)).
-- No se define la cardinalidad objetivo–KPI hasta resolver IM-Q2 (R-01 es inferencia).
+- Un objetivo agrupa N KPI (IM-Q2 resuelta el 2026-12-09; R-01 es FACT).
 
 ## Comandos
 - `RegistrarObjetivo`. Sin evidencia de que S1 lo cree o modifique: hoy se referencia.
@@ -61,7 +61,7 @@ Una transacción por objetivo. La lista de KPI de un objetivo no se guarda aquí
 
 ## Preguntas abiertas
 1. ¿`ObjetivoDeNegocio` es del contexto o una referencia externa?
-2. IM-Q2 sobre cardinalidad.
+2. IM-Q2 sobre cardinalidad: resuelta el 2026-12-09.
 
 ## Trazabilidad
 Fuentes: [IMD-001](../../../business/information-model/IMD-001-kpi-trazable.md), [US-002](../../../requirements/context-packs/user-stories/RCP-001-US-002.md), [US-003](../../../requirements/context-packs/user-stories/RCP-001-US-003.md). Contexto: [KBA-BC-001](../../bounded-contexts/KBA-BC-001-catalogo-definiciones-kpi.md).

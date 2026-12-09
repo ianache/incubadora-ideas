@@ -1,5 +1,5 @@
 gate_id: G5
-condition: pending_approval
+condition: applied
 verdict: CONDITIONAL
 producer_tasks:
 - kb-question-resolver fase 3
@@ -12,5 +12,6 @@ open_findings:
 - IMP-STAT-001 en 8 documentos stable
 - IMP-LOG-001 sin evidencia de log.md
 - IMP-PUB-001 suspected
-reviewed_by: null
-approved: false
+reviewed_by: human:ianache
+approved: true
+reviewed_at: '2026-12-09'

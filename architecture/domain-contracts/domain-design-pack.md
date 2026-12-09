@@ -67,12 +67,12 @@ Los BC, AGG, VO y EVT individuales siguen en `draft`: el script de gates solo pr
 
 ## 5. Handoff a Data Design
 - Aggregates y value objects son límites de consistencia, no tablas. El almacén de S1 son documentos OKF versionados en Git.
-- Cardinalidad decidida en HIL 1: un KPI tiene 1 objetivo y 1 medición; un objetivo agrupa N KPI. Pendiente de aplicar a IMD-001 (HIL 2).
+- Cardinalidad decidida en HIL 1: un KPI tiene 1 objetivo y 1 medición; un objetivo agrupa N KPI. Aplicada a IMD-001 el 2026-12-09 (HIL 2): R-01, R-04 y R-16 pasan a FACT.
 - `EntradaDeLog` y `ObjetivoDeNegocio` son supuestos; no modelar su persistencia hasta confirmarlos.
 
 ## 6. Decisiones y supuestos
 - Estados del ciclo (EN_CAMBIO, EN_RELEASE, VIGENTE) modelados en `CambioDeDefinicion`, no en la definición como IMD-001. Divergencia deliberada (H-2 del CFR).
-- Decisiones HIL 1 del run `KBQ-ACP-001-QR-2026-12-09` (`approved: false`): IM-Q2, RQ-06 (cierre terminal), RQ-05 (sin delegación), IM-Q4 (crear TRM-020), D2 Core, D3 separada. Aplicarlas a la KB exige HIL 2 y la revisión de 9 documentos `stable`.
+- Decisiones HIL 1 del run `KBQ-ACP-001-QR-2026-12-09` (HIL 2 aplicada el 2026-12-09): IM-Q2, RQ-06 (cierre terminal), RQ-05 (sin delegación), IM-Q4 (crear TRM-020), D2 Core, D3 separada. Se aplicaron a la KB el 2026-12-09; los 9 documentos `stable` afectados volvieron a `draft` y requieren nueva aprobación en sus runs.
 
 ## 7. Preguntas abiertas
 1. I-13: formato de la entrada de `log.md`.

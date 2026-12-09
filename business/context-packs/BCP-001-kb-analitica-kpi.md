@@ -3,8 +3,8 @@ type: BCP
 id: "BCP-001"
 title: "Business Context Pack — KB de KPI trazable para analítica de datos"
 description: "Problema, objetivo, alcance, restricciones, riesgos y preguntas abiertas para una base de conocimiento OKF que vincula objetivos de negocio, métricas y KPI. Basado en documentos de ideación; sin fuentes de negocio gobernadas todavía."
-version: "0.1.0"
-status: stable
+version: "0.1.1"
+status: draft
 owner: "team:bi-analytics"
 classification: internal
 tags: [business, bcp, kpi, okf]
@@ -73,7 +73,7 @@ related:
 | ID | Riesgo | Probabilidad / impacto | Tratamiento | Fuente |
 |---|---|---|---|---|
 | BRISK-01 | Los objetivos de negocio no están documentados por el área; la KB se construye sobre hipótesis | Por definir / Por definir | Confirmar objetivos con el patrocinador antes de generar KPI | [IDE-PF] |
-| BRISK-02 | Un único aprobador de `release` y `main` crea un cuello de botella y un punto único de decisión | Por definir / Por definir | Decisión humana sobre delegación | [IDE-HY] |
+| BRISK-02 | Un único aprobador de `release` y `main` crea un cuello de botella y un punto único de decisión | Por definir / Por definir | Sin delegación en S1: riesgo aceptado (decisión de human:ianache, 2026-12-09) | [IDE-HY] |
 | BRISK-03 | Si se elige la fase S2, las horas por colaborador son datos personales sensibles | Por definir / Por definir | Restricción de acceso antes de cualquier uso compartido | [IDE-HY] |
 
 ## 8. Supuestos
@@ -155,10 +155,10 @@ related:
 
 | ID | Pregunta | Responsable | Prioridad | Fuente |
 |---|---|---|---|---|
-| IM-Q7 / BSN-Q1 | ¿Puede el patrocinador delegar la aprobación en release y main (BRISK-02)? | human:ianache | Alta | IMD-001, BSN-001 |
-| IM-Q2 | Cardinalidad KPI–objetivo y KPI–medición | human:ianache | Alta | IMD-001 |
+| IM-Q7 / BSN-Q1 | **Resuelta 2026-12-09: sin delegación en S1; human:ianache es el único aprobador.** ¿Puede el patrocinador delegar la aprobación en release y main (BRISK-02)? | human:ianache | Alta | IMD-001, BSN-001 |
+| IM-Q2 | **Resuelta 2026-12-09: 1 objetivo y 1 medición por KPI; un objetivo agrupa N KPI.** Cardinalidad KPI–objetivo y KPI–medición | human:ianache | Alta | IMD-001 |
 | IM-Q3 | Label de tipo faltante o repetido, y milestone opcional | human:ianache | Alta | IMD-001 |
-| IM-Q1, IM-Q4, IM-Q5, IM-Q6, IM-Q8 | Preguntas de prioridad media o baja | human:ianache | Media | IMD-001 |
+| IM-Q1, IM-Q5, IM-Q6 (IM-Q4 e IM-Q8 resueltas el 2026-12-09) | Preguntas de prioridad media o baja | human:ianache | Media | IMD-001 |
 | BOQ-03 | Línea base y meta de cada KPI | team:bi-analytics | Media | BCP-001 §10 |
 
 ### 12.7 Consumidores
@@ -168,5 +168,5 @@ related:
 ### 12.8 Preparación
 
 - **Readiness:** CONDITIONAL
-- **Motivo:** la trazabilidad y la validación técnica están completas. Quedan abiertas IM-Q7 (delegación de aprobación), IM-Q2 e IM-Q3 (cardinalidades y labels), BOQ-03 (línea base y meta) y los huecos HUE-01 a HUE-03.
+- **Motivo:** la trazabilidad y la validación técnica están completas. IM-Q7 e IM-Q2 se resolvieron el 2026-12-09. Quedan abiertas IM-Q3 (labels), BOQ-03 (línea base y meta) y los huecos HUE-01 a HUE-03.
 - **Aprobación humana G6:** pendiente. No aprobada por el agente.

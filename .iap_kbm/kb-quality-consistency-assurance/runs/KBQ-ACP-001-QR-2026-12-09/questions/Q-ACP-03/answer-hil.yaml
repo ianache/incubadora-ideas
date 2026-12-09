@@ -7,4 +7,8 @@ decision:
 rationale: Sin delegación en S1; human:ianache es el único aprobador. Elegida por
   el usuario en la sesión (HIL 1).
 decided_by: human:ianache
-approved: false
+approved: true
+approved_by: human:ianache
+approved_at: '2026-12-09'
+applied: true
+application_note: Delta aplicado a la KB, sin commit.

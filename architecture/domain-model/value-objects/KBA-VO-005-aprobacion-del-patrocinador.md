@@ -3,7 +3,7 @@ type: VO
 id: "KBA-VO-005"
 title: "Value Object — AprobacionDelPatrocinador"
 description: "Aprobación registrada para pasar a release o a main."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -35,7 +35,7 @@ related: ["KBA-BC-002"]
 
 ## Restricciones
 - Solo el patrocinador aprueba release y main ([BR-002](../../../business/rules/BR-002.md)).
-- La delegación no está decidida (RQ-05).
+- No hay delegación en S1 (RQ-05, decisión de human:ianache, 2026-12-09).
 
 ## Igualdad por valor
 Igual si aprobador, rama y fecha son iguales.
@@ -44,7 +44,7 @@ Igual si aprobador, rama y fecha son iguales.
 Inmutable: un cambio produce un valor nuevo.
 
 ## Preguntas abiertas
-RQ-05 / IM-Q7.
+Ninguna. RQ-05 / IM-Q7 resuelta el 2026-12-09.
 
 ## Trazabilidad
 Fuentes: [BR-002](../../../business/rules/BR-002.md), [US-005](../../../requirements/context-packs/user-stories/RCP-001-US-005.md).

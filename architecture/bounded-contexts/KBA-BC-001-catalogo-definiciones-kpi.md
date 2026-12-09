@@ -3,7 +3,7 @@ type: BC
 id: "KBA-BC-001"
 title: "Bounded Context — Catálogo de Definiciones de KPI"
 description: "Contexto Core que mantiene cada KPI como definición única con objetivo, medición, ejemplos y retirada con sustituto."
-version: "0.1.0"
+version: "0.1.1"
 status: draft
 owner: "team:bi-analytics"
 classification: internal
@@ -77,7 +77,7 @@ Previsto para T05: `DefinicionDeKpiRetirada`. Es un evento de dominio interno, n
 Se definen en el context map (T03). Hipótesis: [KBA-BC-002](KBA-BC-002-gobierno-cambios-definiciones.md), [KBA-BC-003](KBA-BC-003-verificacion-integridad.md) y [KBA-BC-004](KBA-BC-004-consulta-navegacion.md) dependen de este contexto.
 
 ## Preguntas abiertas
-1. ¿Un KPI tiene una o varias mediciones, y un objetivo puede tener varios KPI? (IM-Q2, human:ianache). Cambia el agregado.
+1. Resuelta el 2026-12-09 (human:ianache, IM-Q2): 1 objetivo y 1 medición por KPI; un objetivo agrupa N KPI.
 2. ¿`ObjetivoDeNegocio` pertenece a este contexto o es una referencia a la KB de negocio?
 3. ¿Qué ve quien consulta un KPI retirado? ([US-006](../../requirements/context-packs/user-stories/RCP-001-US-006.md), [US-001](../../requirements/context-packs/user-stories/RCP-001-US-001.md)).
 

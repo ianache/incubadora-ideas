@@ -79,4 +79,4 @@ sources:
 - G2 sigue en PROPOSED. Cambiar los documentos del modelo táctico y de eventos antes de G2 no reabre ningún gate.
 
 ## Estado de HIL 2
-Pendiente. Ningún delta se aplica hasta que una persona autorizada ponga `approved: true`.
+Aprobado y aplicado el 2026-12-09 por `human:ianache` (declaración en la sesión). Se editaron 9 documentos `stable` (versión +1 y estado `draft`: IMD-001, BR-002, BCP-001, BSN-001, RCP-001, DSP-001, US-005, US-002 y ADR-KBA-002), se creó TRM-020 y se regeneró CTLG-TRM (1.1.0). Se actualizaron también los documentos DDD en `draft` (BC-001, BC-002, AGG-001 a 003, EVT-003, EVT-005, VO-001, VO-002 y VO-005). No se editaron `domain-discovery.md`, el catálogo de BC ni el context map, para no reabrir G1; las preguntas 5 y 6 no tienen delta. Sin commit.
