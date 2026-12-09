@@ -1,0 +1,9 @@
+erDiagram
+    OBJETIVO_NEGOCIO ||--o{ KPI : "se mide con (inf.)"
+    KPI ||--|| DEFINICION_KPI : "se describe en"
+    DEFINICION_KPI }o--|| REPO_CENTRAL : "vive en"
+    KPI }o--o{ BI_ANALYST : "es consultado por"
+    KPI }o--o{ BUSINESS_USER : "es consultado por (inf.)"
+    EQUIPO_BI ||--o{ CAMBIO_DEFINICION : "propone"
+    PATROCINADOR ||--o{ CAMBIO_DEFINICION : "aprueba"
+    CAMBIO_DEFINICION }o--|| DEFINICION_KPI : "modifica"

@@ -3,7 +3,7 @@ type: IMP
 id: "IMP-KBA-S1-001"
 title: "Análisis de impacto funcional — KB de KPI trazable, incremento S1"
 description: "Superficie de cambio del incremento S1 sobre artefactos gobernados existentes (ideación, negocio, requisitos y experimentos), con grado de certeza por impacto. No analiza código de producto: no existe código de producto para S1."
-version: "0.1.0"
+version: "0.1.1"
 status: stable
 owner: "team:bi-analytics"
 classification: internal
@@ -52,14 +52,14 @@ Certeza: **confirmado** = verificado en el repositorio; **inferido** = deducido 
 
 | ID | Artefacto | Estado | Impacto | Certeza |
 |---|---|---|---|---|
-| I-01 | RCP-001 (stable), G-06 y preguntas RQ-01 y RQ-03 | stable | Dice que los umbrales y el repositorio de prueba están abiertos; las decisiones de RQ-01 y RQ-03 lo contradicen. Cambiarlo reabre G1 | confirmado |
-| I-02 | requirements-handoff.md (stable), líneas 72 y 74 | stable | Preguntas abiertas de umbrales y repositorio de prueba ya decididas | confirmado |
-| I-03 | handoff.yaml (ideación), línea 39 y `experiment_results: []` | no gobernado por OKF | Repite la pregunta de umbrales y declara vacíos los resultados de E3 y E4, ejecutados en sintético | confirmado |
-| I-04 | experiment-plan.md, línea 32 | draft (0.1.1) | "Ningún resultado existe todavía" contradice E3 y E4 ejecutados. Contradicción C-01 | confirmado |
+| I-01 | RCP-001 (stable), G-06 y preguntas RQ-01 y RQ-03 | stable | Dice que los umbrales y el repositorio de prueba están abiertos; las decisiones de RQ-01 y RQ-03 lo contradicen. Cambiarlo reabre G1 | confirmado. **Resuelto 2026-12-09** (RCP-001 0.1.1) |
+| I-02 | requirements-handoff.md (stable), líneas 72 y 74 | stable | Preguntas abiertas de umbrales y repositorio de prueba ya decididas | confirmado. **Resuelto 2026-12-09** |
+| I-03 | handoff.yaml (ideación), línea 39 y `experiment_results: []` | no gobernado por OKF | Repite la pregunta de umbrales y declara vacíos los resultados de E3 y E4, ejecutados en sintético | confirmado. **Resuelto 2026-12-09** |
+| I-04 | experiment-plan.md, línea 32 | draft (0.1.1) | "Ningún resultado existe todavía" contradice E3 y E4 ejecutados. Contradicción C-01 | confirmado. **Resuelto 2026-12-09** |
 | I-05 | US-004 y US-008 (stable desde G3) | stable | Cambios de DoR ya aplicados (0.1.1). Cualquier edición reabre G3 | confirmado |
-| I-06 | US-005 (stable) | stable | Su CA-3 y CA-4 dependen de RQ-05 / IM-Q7 y de IM-Q8 / RQ-06. Si se delega la aprobación, cambian el actor de BSN-001 pasos 3 y 4 y el T-DEFINICION-02 de IMD-001 | hipotético |
-| I-07 | IMD-001 (stable), T-DEFINICION-05 y R-15 | stable | Las inferencias se aceptan o rechazan según RQ-06. Un descarte nuevo cambia el modelo | hipotético |
-| I-08 | BSN-001 (stable), pasos 3, 4 y EXC-03 | stable | Mismo efecto que I-06 e I-07 | hipotético |
+| I-06 | US-005 (stable) | stable | Su CA-3 y CA-4 dependen de RQ-05 / IM-Q7 y de IM-Q8 / RQ-06. Si se delega la aprobación, cambian el actor de BSN-001 pasos 3 y 4 y el T-DEFINICION-02 de IMD-001. RQ-05 resuelta el 2026-12-09: sin delegación en S1, por lo que esos artefactos no cambian | confirmado (decisión humana); pendiente el mecanismo de imposición |
+| I-07 | IMD-001 (stable), T-DEFINICION-05 y R-15 | stable | Las inferencias se aceptan o rechazan según RQ-06. Un descarte nuevo cambia el modelo. RQ-06 resuelta el 2026-12-09: el MR cerrado sin aprobar es terminal y se descarta | confirmado (decisión humana); efecto sobre IMD-001 no re-verificado |
+| I-08 | BSN-001 (stable), pasos 3, 4 y EXC-03 | stable | Mismo efecto que I-06 e I-07 | confirmado (decisión humana); efecto no re-verificado |
 | I-09 | BCP-001 (stable), BRISK-02 e IM-Q7 | stable | La delegación cambia el riesgo BRISK-02 y su estado | hipotético |
 | I-10 | codebase/analitica-okf/experiments/e3_gobierno_mr.py y results/e3.json | código y resultados | Fuente de US-004, US-006 y US-007. Los merges son locales, sin MR de GitLab | confirmado |
 | I-11 | codebase/analitica-okf/experiments/e4_ejemplos_verificables.py y results/e4.json | código y resultados | Fuente de US-008 y US-009 | confirmado |
@@ -75,6 +75,8 @@ Certeza: **confirmado** = verificado en el repositorio; **inferido** = deducido 
 
 ## Trazabilidad y decisiones
 - Decisiones humanas aplicadas: RQ-01 (umbrales confirmados), RQ-03 (merges locales) ([kb-quality run KBQ-RCP-001-QR-2026-12-08]).
-- Pendientes: RQ-02, RQ-04, RQ-05 y RQ-06 ([kb-quality run]).
-- Impactos aceptados para S1: I-10 y I-11 como evidencia; I-06 a I-09 y I-14 quedan fuera del incremento hasta su decisión.
-- Recomendación: aplicar los cambios de I-01 a I-04 en un solo commit de gobierno, con reaprobación de G1 y G3 y actualización de log.md. Decisión humana, no del agente.
+- Decisiones humanas aplicadas el 2026-12-09 (human:ianache, run KBQ-ACP-001-QR-2026-12-09): RQ-05 / IM-Q7 (sin delegación de la aprobación de release y main en S1), RQ-06 / IM-Q8 (MR cerrado sin aprobar es terminal y se descarta) e IM-Q2 (1 objetivo y 1 medición por KPI).
+- Contradicciones I-01 a I-04: corregidas el 2026-12-09 en los documentos fuente (RCP-001 0.1.1, requirements-handoff.md, handoff.yaml, experiment-plan.md). Esta versión del IMP solo registra el estado; no se re-verificó el contenido de cada fuente.
+- Pendientes: RQ-02 y RQ-04 ([kb-quality run]); I-13 (formato de log.md) y BOQ-03.
+- Impactos aceptados para S1: I-10 y I-11 como evidencia; I-06 a I-08 con decisión humana aplicada; I-09 e I-14 quedan fuera del incremento hasta su decisión.
+- Cambios de I-01 a I-04 aplicados el 2026-12-09 (ver arriba).
