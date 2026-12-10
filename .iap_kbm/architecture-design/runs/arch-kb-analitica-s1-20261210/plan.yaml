@@ -1,0 +1,33 @@
+run_id: arch-kb-analitica-s1-20261210
+scenario: greenfield
+gates:
+  - id: G0
+    title: Approval of Scope & Scenario
+    phase: discovery
+    tasks: []
+  - id: G1
+    title: Context & Evidence
+    phase: design
+    skill: architecture-context-and-evidence-designer
+    tasks: []
+  - id: G2
+    title: ASR & Solutions
+    phase: design
+    skill: architecture-asr-and-solution-designer
+    tasks: []
+  - id: G3
+    title: Decisions
+    phase: design
+    skill: architecture-decision-governor
+    tasks: []
+  - id: G6
+    title: Development Handoff
+    phase: handoff
+    skill: architecture-development-handoff
+    tasks: []
+omitted_gates:
+  - G4
+  - G5
+omission_justification: >
+  Greenfield scenario: no baseline or existing code to assess (G4).
+  No evolution or drift detection required at this stage (G5).
