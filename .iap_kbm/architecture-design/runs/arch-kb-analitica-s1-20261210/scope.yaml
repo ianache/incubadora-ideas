@@ -1,0 +1,21 @@
+run_id: arch-kb-analitica-s1-20261210
+scenario: greenfield
+scale: platform
+product: KB Analytics
+increment: S1
+facts:
+  - Angular con Atomic Design para libreria de componentes
+  - BFF en NodeJS
+  - Microservicios en Python/FastAPI
+  - MySQL 8.4
+  - Redis para caching
+  - Keycloak v26.x con PKCE
+assumptions:
+  - Seguridad conforme OWASP y ISO 27001/27017
+  - Base de datos versionada
+  - Microfrontend con shell
+unknowns:
+  - Topologia exacta del microfrontend
+  - Esquema de bases de datos
+  - Estrategia de versionado
+  - Flujo de CI/CD
