@@ -8,3 +8,19 @@ G0:
       sha256: placeholder
     at: '2026-12-10T04:43:59.133271-05:00'
   at_risk: null
+G1:
+  status: PENDING_APPROVAL
+  proposal:
+    result: READY
+    checks:
+    - ACP contexto verificado
+    - C4 diagrama completo (C1, C2)
+    - Stakeholders identificados
+    - Escenarios de calidad definidos
+    - "Restricciones t\xE9cnicas mapeadas"
+    evidence_refs:
+    - architecture/context/ACP-kb-analitica-s1.md
+    - architecture/views/c4/C4-kb-analitica-s1.md
+    recorded_at: '2026-12-10T05:30:00-05:00'
+  decision: null
+  at_risk: null
