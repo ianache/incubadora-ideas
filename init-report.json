@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "platform": "github",
+  "files_created": [
+    ".github/workflows/kb-quality-gate.yml",
+    ".github/scripts/ci-check-drift.py"
+  ],
+  "files_modified": [],
+  "backups": [],
+  "message": "KB CI/CD workflows inicializados para GitHub",
+  "next_steps": [
+    "Revisar .github/workflows/kb-quality-gate.yml",
+    "git add .github/",
+    "git commit -m \"ci: inicializa workflows de validaci\u00f3n OKF\"",
+    "git push",
+    "Los workflows se ejecutar\u00e1n en push y PR a master"
+  ],
+  "timestamp": "2026-12-10T04:27:44.918481",
+  "workspace": "."
+}
