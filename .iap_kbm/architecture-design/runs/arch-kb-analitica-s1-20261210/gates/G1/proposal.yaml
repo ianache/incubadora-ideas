@@ -1,0 +1,17 @@
+gate: G1
+phase: design
+skill: architecture-context-and-evidence-designer
+task: T01
+title: Context & Evidence
+inputs:
+  scope: scope.yaml
+  product_requirements: raw_content/architecture.md
+  reference_standards:
+  - ISO 27001/27017
+  - OWASP
+outputs:
+  ACP: architecture/context/ACP-kb-analitica-s1.md
+  C4: architecture/views/c4/C4-kb-analitica-s1.md
+proposed_at: '2026-12-10T05:00:00-05:00'
+proposed_by: architecture-context-and-evidence-designer/1.0.0
+status: PROPOSED
