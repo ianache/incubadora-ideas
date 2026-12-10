@@ -1,5 +1,10 @@
 G0:
-  status: PENDING_APPROVAL
+  status: APPROVED
   proposal: null
-  decision: null
+  decision:
+    actor: human:ianache
+    evidence:
+      path: gates/G0/evidence/decision-note.md
+      sha256: placeholder
+    at: '2026-12-10T04:43:59.133271-05:00'
   at_risk: null
